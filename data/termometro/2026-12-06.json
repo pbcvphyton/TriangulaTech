@@ -1,0 +1,3539 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-06",
+ "analises": [
+  {
+   "id": "2f87042799f1",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/05/bolsonaro-recebe-alta-hospitalar-aps-15-dias-internado.ghtml",
+   "titulo": "Bolsonaro recebe alta hospitalar após 15 dias internado",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "bolsonaro-recebe-alta-hospitalar-apos-15-dias-in",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto noticia exclusivamente o estado de saúde e a alta hospitalar do ex-presidente Jair Bolsonaro, sem entrar em controvérsias ou debates de políticas públicas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 226 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 226,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Internação hospitalar prolongada de ex-presidente por complicações abdominais e pulmonares.",
+    "causa": "Obstrução intestinal e pneumonia leve.",
+    "vitima": "Jair Bolsonaro.",
+    "culpado": "nenhum",
+    "solucao": "Tratamento clínico e acompanhamento domiciliar pela equipe médica.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o paciente fosse uma figura de outro campo político, a estrutura de relato factual da alta hospitalar baseada no boletim médico permaneceria rigorosamente a mesma.",
+   "atores": [
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Michelle Bolsonaro",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "boletim médico divulgado na noite deste sábado (5)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    },
+    {
+     "rotulo": "senadora eleita Michelle Bolsonaro (PL-DF)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 27
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Segundo o boletim médico divulgado na noite deste sábado (5), Bolsonaro deve seguir acompanhamento domiciliar",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Atribuição factual neutra das informações médicas aos médicos responsáveis.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bcc7d987c630",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/restaurantes-e-padarias-da-capital-paulista-trocam-6x1-por-5x2-e-planejam-4x3.shtml",
+   "titulo": "Restaurantes e padarias da capital paulista trocam 6x1 por 5x2 e planejam 4x3",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "setores-produtivos-antecipam-jornada-reduzida-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata da substituição da jornada 6x1 por modelos 5x2 e 4x3, tema central do debate trabalhista contemporâneo no Brasil."
+   },
+   "estado": "ok",
+   "T": -15,
+   "rotulo": "Leve à esquerda",
+   "confianca": "media",
+   "motivos_confianca": [
+    "3 critérios concordantes em 2 famílias"
+   ],
+   "resumo": "Leve à esquerda (confiança média). Principais sinais: fontes e espaço (E1), premissas de fundo (E2) e contexto omitido (E3).",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1096,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -14.71,
+    "divergente": false
+   },
+   "por_eixo": {
+    "economico": -14.71
+   },
+   "criterios": {
+    "FONTES": -6.67,
+    "OMISSAO": -1.37,
+    "ENQUADRAMENTO": -6.67
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desgaste da escala 6x1 e alta rotatividade de funcionários no setor de alimentação.",
+    "causa": "Jornadas exaustivas que afastam profissionais e dificultam a retenção de talentos.",
+    "vitima": "Trabalhadores submetidos a escalas exaustivas e negócios que sofrem com rotatividade.",
+    "culpado": "Modelo tradicional de escala 6x1 e falta de modernização nos processos.",
+    "solucao": "Redução da jornada para 5x2 ou 4x3 combinada com ganho de produtividade e otimização operacional.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se a matéria abordasse o debate econômico geral sobre a PEC do fim do 6x1, haveria espaço obrigatório para entidades patronais que apontam aumento de custos operacionais e risco de fechamento de bares e restaurantes.",
+   "atores": [
+    {
+     "nome": "Defensores da redução da jornada / Trabalhadores",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Empresários favoráveis à transição (Diêgo Penido, Veronica Kim, Rodrigo Oliveira)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "empresário Diêgo Penido",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": false
+    },
+    {
+     "rotulo": "empresária Veronica Kim",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    },
+    {
+     "rotulo": "Renata de Aguiar, gerente da Kim Confeitaria",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "chef Rodrigo Oliveira",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 40,
+     "ultima": true
+    },
+    {
+     "rotulo": "Thais Joriatti, gerente do local",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A lista inclui estabelecimentos como o Mocotó e o Balaio IMS (Instituto Moreira Salles), a Kim Confeitaria e a padaria Na Fila do Pão.",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "A matéria seleciona exclusivamente exemplos de sucesso na transição de jornada, sem ouvir entidades patronais ou estabelecimentos que contestam a viabilidade da medida.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Defensores da redução da jornada / Trabalhadores",
+     "ressalva": "A reportagem é construída como um estudo de casos práticos de adaptação no setor."
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Os negócios não precisaram demitir funcionários para cobrir os custos de reorganizar as jornadas, conseguiram reter talentos e estão em expansão.",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "Enquadra a redução da jornada como benefício econômico inequívoco, contrapondo o argumento tradicional do mercado de que o fim da 6x1 gera demissões.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Defensores da redução da jornada / Trabalhadores"
+    },
+    {
+     "id": "E3",
+     "criterio": "OMISSAO",
+     "citacao": "mesmo sabendo que há custos e muitos pequenos negócios poderão fechar.",
+     "paragrafo": "P23",
+     "direcao": "esquerda",
+     "contribuicao": -1.37,
+     "explicacao": "O risco de fechamento de negócios é apenas mencionado de passagem por um chef favorável à medida, sem que associações do setor ou empresários em dificuldades sejam consultados.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "economico",
+     "favorece": "Defensores da redução da jornada / Trabalhadores"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "8402dfb7a6f4",
+   "url": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+   "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-mercosul-expoe-divisao-entre-lula-e-mi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Disputa diplomática e comercial de alto nível entre os presidentes dos países membros do Mercosul."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 922,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -2.61,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": -2.61
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Divisão interna no Mercosul causada por negociações unilaterais com terceiros países.",
+    "causa": "Violação das regras do bloco e busca por acordos bilaterais fora do consenso comum.",
+    "vitima": "A união aduaneira do bloco e os produtores da região.",
+    "culpado": "Sócios que negociam bilateralmente (Argentina sob Milei).",
+    "solucao": "Respeito ao Tratado de Assunção ou reciprocidade pelo Brasil negociando sozinho.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Em um veículo argentino cobrindo a mesma cúpula, a ênfase principal do título poderia ser a defesa de soberania comercial feita por Milei diante das ameaças tarifárias do Brasil.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Javier Milei",
+     "campo": "direita"
+    },
+    {
+     "nome": "Yamandú Orsi",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "presidente Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 277,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente Javier Milei",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente do Uruguai, Yamandú Orsi",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": true
+    },
+    {
+     "rotulo": "Tratado de Assunção",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 314,
+    "direita": 24
+   },
+   "falas": 22,
+   "evidencias": [
+    {
+     "id": "E2",
+     "criterio": "HIERARQUIA",
+     "citacao": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+     "paragrafo": "P0",
+     "direcao": "esquerda",
+     "contribuicao": -2.61,
+     "explicacao": "A matéria privilegia amplamente a fala e a ofensiva de Lula no título, na linha fina e na maior parte do texto, relegando Milei ao terço final.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "Luiz Inácio Lula da Silva",
+     "desfavorece": "Javier Milei",
+     "ressalva": "A fala do presidente brasileiro foi o fato principal indutor da cobertura do evento no veículo nacional."
+    }
+   ],
+   "descartadas": 1
+  },
+  {
+   "id": "503640e7ddfd",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml",
+   "titulo": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "petroleiro-pega-fogo-apos-atingir-mina-no-estrei",
+   "origem": "materia",
+   "data_publicacao": "2026-12-06",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "seguranca"
+    ],
+    "justificativa": "Incidente armado em rota estratégica global no contexto do conflito entre Irã e Estados Unidos/Israel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 70,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 306,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0,
+    "ROTULOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Navio-petroleiro atinge mina e pega fogo em área de conflito no Estreito de Ormuz.",
+    "causa": "Navegação em rota restrita e minas navais plantadas em meio a tensões militares.",
+    "vitima": "Navegação comercial e tripulações civis.",
+    "culpado": "indefinido",
+    "solucao": "Respeito às rotas designadas ou encerramento do conflito e bloqueio.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A notícia mantém a atribuição rigorosa e a menção a relatos conflitantes independentemente de qual dos lados do conflito emita o comunicado.",
+   "atores": [
+    {
+     "nome": "Governo / Exército do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos e aliados",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Exército do Irã",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "agência de notícias iraniana ISNA",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Agências de segurança marítima",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Agências de segurança marítima, contudo, têm relatado com frequência incidentes envolvendo navios na região, descrevendo-os como ataques por projéteis de origem desconhecida.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contrasta a versão oficial do exército iraniano com relatos de agências marítimas internacionais independentes.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca",
+     "desfavorece": "Governo / Exército do Irã"
+    },
+    {
+     "id": "E2",
+     "criterio": "ROTULOS",
+     "citacao": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+     "paragrafo": "P0",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Atribuição explícita no título ('diz Irã') demarca que a versão não é adotada como fato consumado pela redação.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "871897e56dfa",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
+   "titulo": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ibovespa-recua-3-6-na-semana-e-amarga-pior-desem",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Análise do mercado financeiro que relaciona a queda das ações à política fiscal e aos indicadores de atividade econômica sob o governo federal."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 916,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 3.14,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0,
+    "ENQUADRAMENTO": 3.14
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda acentuada do Ibovespa e desvalorização cambial em relação aos pares internacionais.",
+    "causa": "Incerteza fiscal, demora em anúncios de contenção de gastos e desaceleração de indicadores econômicos.",
+    "vitima": "Investidores e empresas focadas na economia doméstica.",
+    "culpado": "Incerteza fiscal do governo e perda de tração econômica.",
+    "solucao": "Definição célere do pacote de ajuste fiscal e controle de gastos públicos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Caso o governo fosse de centro-direita e adotasse política similar com reação negativa da bolsa, veículos especializados de finanças manteriam a mesma causalidade entre atraso fiscal e queda de ações.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Mercado financeiro / Investidores",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "XP",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Santander",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Caged",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O Produto Interno Bruto (PIB) do terceiro trimestre recuou 0,4% em relação aos três meses anteriores, resultado pior que o esperado pelo mercado.",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Contextualização dos dados estatísticos oficiais do PIB e Caged com base comparativa e período bem delimitado.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Falta de respostas sobre ajuste fiscal e dados negativos sobre a economia pressionaram o desempenho dos ativos brasileiros",
+     "paragrafo": "P1",
+     "direcao": "direita",
+     "contribuicao": 3.14,
+     "explicacao": "Adota o enquadramento prevalecente do mercado financeiro, responsabilizando a postura fiscal do governo pelo mau desempenho relativo da bolsa.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "desfavorece": "Governo Federal",
+     "ressalva": "Trata-se de coluna de finanças e cobertura setorial de mercado, onde a percepção dos agentes financeiros é o próprio objeto da apuração."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1d9ef1029de8",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/",
+   "titulo": "Warren Buffett é sepultado em Omaha; filho anuncia homenagem pública",
+   "veiculo": "CNN Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Texto factual sobre o sepultamento e homenagens póstumas ao investidor norte-americano Warren Buffett, sem debate político ou ideológico."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 319,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Morte e sepultamento de Warren Buffett em Omaha",
+    "causa": "Falecimento aos 96 anos",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Realização de homenagens privadas e públicas",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois se trata de cobertura fúnebre factual sem disputa política.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "bd64e2c76209",
+   "url": "https://www.moneytimes.com.br/small-caps-sobem-2045-em-novembro-tem-2a-maior-alta-da-historia-mas-ainda-perdem-em-2026/",
+   "titulo": "Small Caps sobem 20,45% em novembro, têm 2ª maior alta da história, mas ainda perdem em 2026",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Análise técnica e estritamente financeira sobre o desempenho histórico e a volatilidade do índice Small Cap da B3."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1028,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Volatilidade e perdas acumuladas em 2026 nas ações de menor capitalização",
+    "causa": "Dinâmica matemática de recuperação e oscilações do mercado de renda variável",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Análise de múltiplos horizontes temporais para avaliar investimentos",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica por se tratar de análise estatística de dados de mercado de capitais.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "45fc2fa2beb8",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
+   "titulo": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Boletim meteorológico e de serviço da Defesa Civil/Inmet sobre previsão de tempestades."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 437,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Previsão de tempestades com risco de alagamentos e deslizamentos",
+    "causa": "Atuação de cavados em diferentes níveis da atmosfera",
+    "vitima": "População de áreas vulneráveis",
+    "culpado": "nenhum",
+    "solucao": "Atenção especial e monitoramento nas regiões afetadas",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Não se aplica a boletim de previsão do tempo.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "088a752d656a",
+   "url": "https://www.bloomberglinea.com.br/negocios/fim-da-6x1-favorece-parques-mas-ibirapuera-fecha-a-conta-com-patrocinio-diz-ceo/",
+   "titulo": "Fim da 6x1 favorece parques, mas Ibirapuera fecha a conta com patrocínio, diz CEO",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "setores-produtivos-antecipam-jornada-reduzida-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda o impacto econômico e operacional da aprovação da PEC que extingue a jornada 6x1 em concessões de parques públicos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 193 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 193,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dificuldade de fechar as contas de parques públicos concedidos sem bilheteria ou com demanda abaixo do previsto diante do fim da escala 6x1",
+    "causa": "Aprovação constitucional do fim da jornada 6x1 e dependência de eventos e patrocínios",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Novo acordo de concessão com o governo paulista e busca de saídas com órgãos públicos",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A abordagem é puramente factual e descritiva dos impactos relatados pelo concessionário e dos parâmetros da legislação aprovada; a redação se manteria a mesma independentemente do viés.",
+   "atores": [
+    {
+     "nome": "Roberto Capobianco / Urbia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Roberto Capobianco, CEO da Urbia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "A PEC (Proposta de Emenda à Constituição) 221/2019 foi aprovada pelo Senado em 14 de outubro , por 75 votos a 1",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados institucionais precisos sobre a votação no Senado e os prazos legais da transição de jornada.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "74d0785997c7",
+   "url": "https://www.poder360.com.br/poder-congresso/deputado-jose-rocha-e-encontrado-depois-de-se-perder-em-trilha/",
+   "titulo": "Deputado José Rocha é encontrado depois de se perder em trilha",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-06",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Notícia sobre o resgate de um parlamentar federal que havia se perdido durante um passeio na zona rural, sem implicações ou disputas políticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 246 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 246,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desaparecimento temporário de parlamentar em trilha de quadriciclo",
+    "causa": "Perda de trajeto durante atividade em zona rural",
+    "vitima": "José Rocha",
+    "culpado": "nenhum",
+    "solucao": "Mobilização de equipes policiais e de resgate",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto descreve um fato cotidiano de resgate e notas de assessoria, sem variação de tom que dependesse do partido ou orientação do parlamentar.",
+   "atores": [
+    {
+     "nome": "José Rocha",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "assessoria",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 11
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "62d264df84d9",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-para-retirada-de-leso-no-brao-e-cirurgia-nas-plpebras-em-so-paulo.ghtml",
+   "titulo": "Lula faz procedimentos para retirada de lesão no braço e cirurgia nas pálpebras em São Paulo",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-retira-lesao-de-pele-no-braco-e-passa-por-c",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Informa sobre a realização de procedimentos médicos de rotina e cirurgia estética pelo presidente da República, sem controvérsia política ou debate ideológico."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 159 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 159,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Procedimentos cirúrgicos de rotina para remoção de lesão de pele e blefaroplastia no presidente.",
+    "causa": "Presença de lesão basocelular e excesso de pele nas pálpebras.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Repouso e acompanhamento médico com retorno previsto às atividades habituais.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Caso o procedimento médico envolvesse um chefe de Estado de oposição, a cobertura manteria o mesmo formato estritamente informativo baseado no boletim clínico.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "boletim médico da instituição de saúde",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "informou o boletim médico da instituição de saúde.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição factual e neutro para reportar boletim médico oficial.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "baf571d3371a",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/israel-diz-ter-matado-chefe-militar-do-hamas-em-ataque-na-faixa-de-gaza.shtml",
+   "titulo": "Israel diz ter matado chefe militar do Hamas em ataque na Faixa de Gaza",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "israel-afirma-ter-matado-chefe-do-braco-militar",
+   "origem": "materia",
+   "data_publicacao": "2026-12-06",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de ações militares, bombardeios e conflito geopolítico armado entre Israel e o grupo palestino Hamas na Faixa de Gaza."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 375,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 2.78,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": 2.78,
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Morte do chefe militar do Hamas em bombardeio aéreo israelense na Faixa de Gaza.",
+    "causa": "Ofensiva militar de Israel contra líderes do Hamas iniciada após os ataques de 7 de outubro de 2023.",
+    "vitima": "Civis afetados pelos bombardeios em território palestino em meio à guerra.",
+    "culpado": "Israel pela manutenção de bombardeios frequentes e Hamas pelas agressões de outubro de 2023.",
+    "solucao": "Cumprimento efetivo do cessar-fogo ou término das ações armadas na região.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Uma matéria alinhada aos palestinos qualificaria o Hamas como movimento de resistência e daria destaque principal à quebra do cessar-fogo e à devastação civil causada pelas forças israelenses.",
+   "atores": [
+    {
+     "nome": "Governo de Israel / Binyamin Netanyahu",
+     "campo": "direita"
+    },
+    {
+     "nome": "Hamas / Brigadas Al Qassam",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "gabinete do primeiro-ministro Binyamin Netanyahu",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": true
+    },
+    {
+     "rotulo": "Fontes próximas ao grupo palestino",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 11
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "grupo terrorista palestino Hamas",
+     "paragrafo": "P2",
+     "direcao": "direita",
+     "contribuicao": 2.78,
+     "explicacao": "Emprega na voz editorial o rótulo condenatório 'terrorista' ao se referir ao grupo palestino.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca",
+     "favorece": "Governo de Israel / Binyamin Netanyahu",
+     "desfavorece": "Hamas / Brigadas Al Qassam",
+     "ressalva": "A classificação do Hamas como organização terrorista é adotada por manuais de redação ocidentais e diversos governos."
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Fontes próximas ao grupo palestino confirmaram à agência de notícias AFP que Sabih, chefe das Brigadas Al Qassam em Gaza, foi morto",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Ouvir e registrar a confirmação da morte por fontes ligadas ao grupo atacado confere equilíbrio à informação oficial fornecida por Israel.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "36801591a057",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/05/luigi-mangione-que-assassinou-ceo-em-nova-york-pede-que-sentenca-nao-passe-de-25-anos-de-prisao.ghtml",
+   "titulo": "Luigi Mangione, que assassinou CEO em Nova York, pede que sentença não passe de 25 anos de prisão",
+   "veiculo": "g1",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "seguranca",
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Aborda o processo judicial e a dosimetria penal de assassinato de executivo corporativo que suscitou intenso debate público sobre o sistema privado de saúde americano."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 573,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Petição da defesa para limitar a condenação de Luigi Mangione a no máximo 25 anos de prisão.",
+    "causa": "Confissão de culpa na esfera federal e anulação de acusações estaduais por questões técnicas jurídicas.",
+    "vitima": "Brian Thompson, executivo assassinado a tiros em Nova York.",
+    "culpado": "Luigi Mangione, réu confesso pelo assassinato planejado.",
+    "solucao": "Fixação da sentença pela Justiça de Manhattan e da esfera federal.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Um texto enviesado em prol de seguradoras trataria o réu estritamente como terrorista doméstico, sem explicar as causas de seu apoio popular; já um texto pró-Mangione justificaria o ato violento como revolta contra a ganância do setor.",
+   "atores": [
+    {
+     "nome": "Luigi Mangione",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Brian Thompson / UnitedHealthcare",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Promotoria Federal / Justiça dos EUA",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "advogados de Mangione",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Autoridades públicas e comentaristas da mídia condenaram o uso da violência por parte de Mangione para fins políticos; contudo, seu crime repercutiu entre alguns americanos",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto equilibra o repúdio oficial ao ato violento com a contextualização do descontentamento popular contra práticas abusivas de seguradoras de saúde.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0b8d47bac0a9",
+   "url": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+   "titulo": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "costumes"
+    ],
+    "justificativa": "Discute a utilização de indultos e perdões presidenciais por Donald Trump, contrastando ato póstumo histórico com o perdão concedido a aliados políticos e réus do 6 de janeiro."
+   },
+   "estado": "ok",
+   "T": -7,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 473,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -6.67,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0,
+    "ENQUADRAMENTO": -6.67
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Concessão de perdões e comutações de pena por Donald Trump em volume elevado.",
+    "causa": "Uso da prerrogativa constitucional de clemência presidencial voltada a aliados políticos e figuras de destaque.",
+    "vitima": "Billie Holiday, historicamente perseguida por órgãos governamentais norte-americanos por seu ativismo e canções.",
+    "culpado": "O governo federal norte-americano da década de 1940 pelo processo e encarceramento de Holiday.",
+    "solucao": "Perdão póstumo formal emitido pela Casa Branca.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Uma matéria alinhada a Trump valorizaria enfaticamente a reparação histórica à cantora negra e aos direitos civis, sem associar o ato ao perdão controverso dos participantes da invasão do Capitólio.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Billie Holiday",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Departamento de Justiça",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Associated Press",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "As ações de clemência de Trump em seu segundo mandato foram direcionadas principalmente a um mix de amigos, aliados, figuras de destaque",
+     "paragrafo": "P11",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "Enquadra os atos de perdão do presidente com viés crítico ao ressaltar o favoritismo concedido a amigos e aliados pessoais.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Donald Trump",
+     "ressalva": "A observação decorre de contextualização factual com base no histórico de indultos registrados pelo Departamento de Justiça."
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Antes de quinta-feira, 3, Trump já havia emitido cerca de 220 perdões durante seu segundo mandato, além de um perdão geral",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados estatísticos consolidados e com fonte oficial do Departamento de Justiça para mensurar o volume de atos de clemência.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "42dc6e19d8f3",
+   "url": "https://www.seudinheiro.com/2026/internacional/bolsas-de-nova-york-entram-na-era-do-pregao-continuo-com-operacoes-por-23-horas-diarias-mlim/",
+   "titulo": "Bolsas de Nova York entram na era do pregão contínuo, com operações por 23 horas diárias",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria estritamente de mercado e infraestrutura financeira sobre ampliação do horário de negociação em bolsas de valores de Nova York."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 406,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Necessidade de adaptação da infraestrutura das bolsas ao aumento da demanda por transações financeiras fora do horário comercial.",
+    "causa": "Crescimento acelerado do volume de negociações noturnas em sistemas de pregão alternativos.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Abertura de sessões contínuas de negociação operando por 23 horas diárias.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, por se tratar de notícia puramente técnica sobre horários operacionais de bolsas de valores sem disputa político-ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "0a41255c6c48",
+   "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+   "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ibovespa-recua-3-6-na-semana-e-amarga-pior-desem",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "A matéria trata do fechamento semanal dos mercados financeiros (Ibovespa e dólar), correlacionando o desempenho a fatores fiscais do governo Lula e a dados econômicos locais e globais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 739,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda semanal do Ibovespa e desvalorização do real.",
+    "causa": "Incertezas fiscais no governo federal aliadas à desaceleração do PIB e tensões nos mercados externos.",
+    "vitima": "Investidores do mercado de ações brasileiro.",
+    "culpado": "Incerteza em torno do ajuste fiscal do governo e ventos contrários no exterior.",
+    "solucao": "Detalhamento e envio do pacote de ajuste fiscal e diálogo com o Congresso e mercado.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o governo fosse de centro-direita ou direita, a cobertura de fechamento de mercado seguiria estrutura equivalente, associando movimentos da bolsa a ruídos fiscais e indicadores macroeconômicos.",
+   "atores": [
+    {
+     "nome": "Governo Lula / Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "Mercado financeiro / Faria Lima",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Bruna Sene, analista de Renda Variável da Rico",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": true
+    },
+    {
+     "rotulo": "Secretaria de Comunicação do Palácio do Planalto (Secom)",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Em nota, divulgada na última quinta-feira (3), a Secretaria de Comunicação do Palácio do Planalto (Secom) afirmou que Lula em nenhum momento cogitou submeter",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto registra o posicionamento oficial da Secom do governo diante das discussões sobre gastos sociais e ajuste fiscal.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Governo Lula / Luiz Inácio Lula da Silva"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "o Produto Interno Bruto (PIB) brasileiro recuou 0,4% no terceiro trimestre de 2026 (3T26), segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dado econômico apresentado com fonte oficial, período e valor exato.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5d84a58a3e2b",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
+   "titulo": "Responsáveis por contratos de decoração de Natal em SP são afastados",
+   "veiculo": "Agência Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Notícia institucional sobre a investigação e o afastamento de servidores por contratos da prefeitura de São Paulo gerida por Ricardo Nunes."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 297 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 297,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "HIERARQUIA": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Irregularidades e precariedade na decoração natalina contratada pela prefeitura.",
+    "causa": "Falhas ou possíveis desvios na gestão e fiscalização de contratos públicos.",
+    "vitima": "População paulistana e os cofres municipais.",
+    "culpado": "Gestores de contratos sob suspeita e potenciais irregularidades na administração.",
+    "solucao": "Afastamento dos servidores, auditoria da CGM e inquérito civil do MPSP.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A notícia mantém tom formal e técnico de agência pública de notícias, reportando atos oficiais e inquéritos sem desvios de tratamento caso fosse outra prefeitura.",
+   "atores": [
+    {
+     "nome": "Ricardo Nunes / Prefeitura de São Paulo",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Ministério Público de São Paulo",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "prefeitura",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 28,
+     "ultima": true
+    },
+    {
+     "rotulo": "prefeito Ricardo Nunes",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 28
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Em nota, o prefeito Ricardo Nunes reafirmou seu compromisso com a transparência, o rigor na fiscalização dos recursos públicos e a adoção das medidas cabíveis",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta a manifestação do prefeito Ricardo Nunes em nota perante a apuração dos fatos.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Ricardo Nunes / Prefeitura de São Paulo"
+    },
+    {
+     "id": "E2",
+     "criterio": "HIERARQUIA",
+     "citacao": "No último dia 30, o Ministério Público de São Paulo abriu um inquérito civil para investigar os contratos para essa decoração.",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem complementa a versão oficial com o fato de que o Ministério Público abriu inquérito citando nominalmente o prefeito.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Ricardo Nunes / Prefeitura de São Paulo"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1f64d51bb4ca",
+   "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/google-e-mozilla-decidem-abandonar-padrao-criptografico/",
+   "titulo": "Google e Mozilla decidem abandonar padrão criptográfico",
+   "veiculo": "CNN Brasil",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "google-e-mozilla-anunciam-abandono-de-padrao-cri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto informativo focado em segurança digital e criptografia de navegadores na área tecnológica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 345,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Vulnerabilidade em padrão criptográfico amplamente usado (curva elíptica P-256).",
+    "causa": "Avanços em inteligência artificial capazes de quebrar a segurança matemática.",
+    "vitima": "Usuários e serviços da web que dependem de criptografia segura.",
+    "culpado": "Incerteza gerada por descobertas confidenciais de IA.",
+    "solucao": "Migração dos navegadores e da infraestrutura de rede para outros padrões criptográficos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Por se tratar de cobertura técnica internacional sobre algoritmos e cibersegurança, não há viés partidário ou ideológico.",
+   "atores": [
+    {
+     "nome": "Google e Mozilla",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Agência de Segurança Nacional dos EUA (NSA)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Agência de Segurança Nacional dos Estados Unidos",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": true
+    },
+    {
+     "rotulo": "Google",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "empresa Mozilla",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O Google não respondeu aos pedidos de comentário. A Mozilla afirmou que, embora não estivesse estabelecendo um prazo limite, estava trabalhando com autoridades certificadoras",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria explicita os contatos feitos com as empresas envolvidas e registra as respostas obtidas.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f7b7b25d7b24",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/05/tre-mantm-condenao-de-ciro-gomes-por-violncia-poltica-de-gnero-e-o-torna-inelegvel-cabe-recurso.ghtml",
+   "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "tre-do-ceara-confirma-condenacao-de-ciro-gomes-p",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "costumes"
+    ],
+    "justificativa": "Julgamento judicial de figura política nacional (Ciro Gomes) condenado por violência política de gênero contra prefeita do PT, com reflexos eleitorais diretos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 763,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Condenação eleitoral de líder político por declarações machistas e ofensivas a parlamentar.",
+    "causa": "Declarações públicas sexualizando a trajetória da ex-senadora Janaína Farias.",
+    "vitima": "Janaína Farias e a participação de mulheres na política.",
+    "culpado": "Ciro Gomes.",
+    "solucao": "Aplicação da legislação sobre violência política de gênero e inelegibilidade.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria apresenta os votos da relatora e da divergência, os argumentos da defesa nos autos e a fala da ofendida, seguindo o padrão de jornalismo judiciário sem distorção.",
+   "atores": [
+    {
+     "nome": "Ciro Gomes",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Janaína Farias",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "TRE-CE (Tribunal Regional Eleitoral do Ceará)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ciro Gomes em entrevista ao Jornal Jangadeiro",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 70,
+     "ultima": false
+    },
+    {
+     "rotulo": "defesa",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 28,
+     "ultima": false
+    },
+    {
+     "rotulo": "relatora Arsênia Parente Breckenfeld",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 76,
+     "ultima": false
+    },
+    {
+     "rotulo": "prefeita de Crateús",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 135,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A reportagem procurou a assessoria de imprensa de Ciro Gomes por mensagem e ligação, mas não obteve resposta. Nos autos, a defesa diz que ele utilizou",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem buscou a assessoria do político e, na falta de resposta, expôs os argumentos de sua defesa presentes nos autos.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "No voto divergente, o desembargador eleitoral Antônio Edilberto Oliveira Lima avaliou não ter ficado demonstrado que o acusado utilizou de humilhação discriminatória",
+     "paragrafo": "P10",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta o voto divergente no tribunal favorável à tese da defesa de Ciro Gomes.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Ciro Gomes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "eb285ec8701b",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-despenca-abaixo-de-us-42-mil-em-meio-a-temor-de-que-ia-possa-comprometer-sua-seguranca.shtml",
+   "titulo": "Bitcoin despenca abaixo de US$ 42 mil em meio a temor de que IA possa comprometer sua segurança",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "criptomoedas-perdem-mais-de-us-200-bilhoes-apos",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Cobertura sobre a queda de cotação do bitcoin e debates técnicos sobre vulnerabilidades de segurança diante da inteligência artificial."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1217,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda acentuada no valor do bitcoin devido ao risco de IA quebrar a criptografia do protocolo.",
+    "causa": "Alertas da NSA sobre o avanço de ferramentas de inteligência artificial sobre a criptografia de curvas elípticas.",
+    "vitima": "Investidores e detentores de bitcoins.",
+    "culpado": "Lentidão e falta de liderança centralizada para aprovar atualizações urgentes no protocolo.",
+    "solucao": "Consenso para atualização do código e migração para algoritmos de criptografia pós-quântica.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é uma reportagem sobre mercado financeiro de criptoativos e segurança de computação; não há polarização político-partidária envolvida.",
+   "atores": [
+    {
+     "nome": "Agência de Segurança Nacional dos EUA (NSA)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Comunidade e mercado de Bitcoin",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "NSA (Agência de Segurança Nacional dos Estados Unidos, na sigla em inglês)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": false
+    },
+    {
+     "rotulo": "Christian Papathanasiou, especialista em segurança cibernética e coautor da BIP 361",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": false
+    },
+    {
+     "rotulo": "Justin Drake, pesquisador de segurança do bitcoin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 39,
+     "ultima": false
+    },
+    {
+     "rotulo": "Jihan Wu, presidente-executivo da mineradora de criptomoedas Bitdeer",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michael Saylor, bilionário fundador da Strategy",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": false
+    },
+    {
+     "rotulo": "James Butterfill, chefe de pesquisa da gestora de criptoativos CoinShares",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    },
+    {
+     "rotulo": "Joe Burnett, vice-presidente de estratégia de bitcoin da empresa de tesouraria Strive",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 15,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Michael Saylor, bilionário fundador da Strategy, empresa conhecida por acumular grandes quantidades de bitcoin, afirmou: \"O bitcoin pode atualizar sua criptografia",
+     "paragrafo": "P21",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contrapõe o alarme catastrófico com a fala ponderada de investidor de destaque que minimiza risco imediato de ataque prático.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Comunidade e mercado de Bitcoin"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "O bitcoin chegou a cair 11,6% nas negociações da tarde de sexta-feira (4), para cerca de US$ 47.452, seu menor valor desde fevereiro de 2024",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Cotações e variações percentuais detalhadas com referências temporais claras.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e6184d8a2f99",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/segunda-maior-alta-mensal-da-historia-nao-foi-suficiente-para-apagar-as-perdas-das-small-caps-em-2026-mlim/",
+   "titulo": "Segunda maior alta mensal da história não foi suficiente para apagar as perdas das small caps em 2026",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "O texto aborda o desempenho financeiro de small caps na B3 ao longo de 2026, sem embates político-partidários diretos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 577,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda acumulada das small caps em 2026 apesar da forte alta recente",
+    "causa": "Tamanho acentuado do tombo que precedeu a recuperação do mercado",
+    "vitima": "Investidores e empresas de menor valor de mercado",
+    "culpado": "Volatilidade macroeconômica e do mercado de capitais",
+    "solucao": "Análise cautelosa e de longo prazo do horizonte temporal de investimentos",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre dados de mercado financeiro e não se aplica a divisões ideológicas.",
+   "atores": [
+    {
+     "nome": "Einar Rivero",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Einar Rivero, da Elos Ayta",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fa0c3586173e",
+   "url": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
+   "titulo": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
+   "veiculo": "InfoMoney",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-retira-lesao-de-pele-no-braco-e-passa-por-c",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata procedimentos médicos realizados pelo presidente Luiz Inácio Lula da Silva, sem embate político direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 224 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 91,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 224,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de procedimentos médicos do presidente",
+    "causa": "Questões de saúde (lesão de pele e flacidez nas pálpebras)",
+    "vitima": "Presidente Lula",
+    "culpado": "nenhum",
+    "solucao": "Realização de cirurgia e acompanhamento médico",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata boletim médico de rotina institucional e seria idêntico para qualquer autoridade.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "boletim médico",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "8f3eab97218d",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
+   "titulo": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-alcanca-cinco-votos-para-validar-a-lei-da-do",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata do julgamento no STF sobre a constitucionalidade da Lei da Dosimetria, afetando réus do 8 de janeiro e o ex-presidente Jair Bolsonaro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 754,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controvérsia jurídica sobre a constitucionalidade da Lei da Dosimetria",
+    "causa": "Alteração de critérios de cálculo de pena e progressão de regime para crimes contra a democracia",
+    "vitima": "Condenados por atos de 8 de janeiro",
+    "culpado": "nenhum",
+    "solucao": "Decisão do STF sobre a validade da norma aprovada pelo Congresso",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto apresenta tanto os argumentos do ministro quanto os das legendas autoras das ADIs de forma simétrica.",
+   "atores": [
+    {
+     "nome": "Kassio Nunes Marques",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Partidos de oposição (PSOL-Rede, PT-PV-PCdoB, PDT)",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Kassio Nunes Marques",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 146,
+     "ultima": false
+    },
+    {
+     "rotulo": "partidos e a associação que ingressaram no STF",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 2,
+    "direita": 146
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3ee574569b01",
+   "url": "https://www.moneytimes.com.br/justica-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores-do-brb-rens/",
+   "titulo": "Justiça mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "justica-do-distrito-federal-mantem-bloqueio-de-b",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Aborda bloqueio de bens de ex-gestores do BRB após prejuízos bilionários e operações fraudulentas investigadas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 397,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Prejuízos bilionários ao BRB devido a operações de crédito fraudulentas",
+    "causa": "Negociações irregulares e aquisição de carteiras de crédito do Banco Master",
+    "vitima": "Banco Regional de Brasília (BRB)",
+    "culpado": "Ex-executivos do banco",
+    "solucao": "Bloqueio judicial de bens e recomposição patrimonial",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria relata decisões judiciais e investigações oficiais de maneira objetiva e padrão.",
+   "atores": [
+    {
+     "nome": "Paulo Henrique Costa",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "BRB",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "atual gestão da instituição",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "relatório da Polícia Federal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f3fc77e52223",
+   "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
+   "titulo": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata da nova etapa do ajuste fiscal do governo federal, envolvendo corte de emendas parlamentares e negociações com o Congresso."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 71,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 491,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de cumprimento de metas fiscais e controle de despesas",
+    "causa": "Déficit e expansão de gastos obrigatórios nas contas públicas",
+    "vitima": "Contas públicas e estabilidade econômica",
+    "culpado": "nenhum",
+    "solucao": "Envio e tramitação de PEC de ajuste fiscal e corte de emendas",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto descreve a articulação política e técnica do governo com neutralidade informacional habitual.",
+   "atores": [
+    {
+     "nome": "Governo Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Congresso Nacional (Hugo Motta e Davi Alcolumbre)",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "fontes ouvidas pela CNN",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Planalto",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 25,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "627a6a9edc45",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/05/stf-j-tem-cinco-votos-para-validar-a-lei-da-dosimetria-que-pode-beneficiar-bolsonaro.ghtml",
+   "titulo": "STF já tem cinco votos para validar a Lei da Dosimetria, que pode beneficiar Bolsonaro",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-alcanca-cinco-votos-para-validar-a-lei-da-do",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Trata do julgamento no STF sobre a constitucionalidade da Lei da Dosimetria aprovada pelo Congresso, com impacto direto sobre as penas de Jair Bolsonaro e dos condenados pelo 8 de janeiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1208,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Julgamento da validade constitucional da Lei da Dosimetria e suas repercussões sobre penas de condenados pelo 8 de janeiro.",
+    "causa": "Aprovação da legislação pelo Congresso Nacional e ações diretas de inconstitucionalidade impetradas perante o STF.",
+    "vitima": "A segurança jurídica e o Estado Democrático de Direito.",
+    "culpado": "Indivíduos condenados por crimes contra as instituições democráticas.",
+    "solucao": "Validação com interpretação restritiva pelo STF, vedando anistia ampla ou irrestrita.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta estrutura estritamente factual e descritiva dos autos processuais e votos dos ministros, mantendo neutralidade idêntica independentemente do alinhamento partidário dos réus.",
+   "atores": [
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Alexandre de Moraes e STF",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro Kassio Nunes Marques",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro Alexandre de Moraes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 192,
+     "ultima": false
+    },
+    {
+     "rotulo": "advogada criminalista e doutora em direito penal Ilana Martins Luz",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 82,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 11
+   },
+   "falas": 11,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo a advogada criminalista e doutora em direito penal Ilana Martins Luz, a pena do ex-presidente deve cair para cerca de 22 anos e um mês.",
+     "paragrafo": "P19",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem recorre a uma especialista identificada com credenciais claras para calcular os impactos técnicos da lei de forma neutra.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Ao todo, 549 pessoas, entre réus e condenados, podem ser beneficiadas pela decisão.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dado quantitativo contextualizado com a base de beneficiários abrangidos pelo processo.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0d16a5543d4f",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-renomeia-floresta-e-manda-rebatizar-montanha-na-california-em-homenagem-a-john-wayne.ghtml",
+   "titulo": "Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "costumes",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda disputa entre Donald Trump e autoridades locais democratas da Califórnia sobre homenagens públicas e o legado controverso do ator John Wayne."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 501,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra cultural sobre nomeações de pontos geográficos e aeroportos em torno do legado histórico de John Wayne.",
+    "causa": "Declarações racistas feitas pelo ator em 1971 contrastadas com seu status de ícone cinematográfico americano.",
+    "vitima": "A memória coletiva e a identidade regional.",
+    "culpado": "Decisões unilaterais de autoridades locais versus intervenção do governo federal.",
+    "solucao": "Utilização de decretos federais para renomear parques e montanhas.",
+    "motor_moral": "lealdade"
+   },
+   "teste_inversao": "A matéria relata tanto a justificativa de Trump quanto as razões do Conselho de Orange County de maneira neutra e informativa.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Conselho de Supervisores do Condado de Orange",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "conselho",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "secretário de Transportes dos EUA, Sean Duffy",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo o conselho, a mudança dará ao aeroporto uma identidade regional mais ampla e ajudará a promover o condado como destino de negócios e turismo.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto expõe as motivações institucionais do conselho local após expor os decretos de Donald Trump.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "costumes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fda6bb792f9b",
+   "url": "https://www.seudinheiro.com/2026/economia/da-desaceleracao-a-recessao-economistas-veem-risco-crescente-para-a-economia-brasileira-em-2027-mlim/",
+   "titulo": "Da desaceleração à recessão? Economistas veem risco crescente para a economia brasileira em 2027",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "queda-de-0-4-do-pib-interrompe-expansao-historic",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de projeções macroeconômicas de desaceleração e recessão técnica para o Brasil em 2027 decorrentes de juros, inflação e endividamento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 861,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aumento do risco de desaceleração e possível recessão técnica da economia brasileira em 2027.",
+    "causa": "Combinação de juros altos, inflação persistente, endividamento das famílias e aperto no crédito.",
+    "vitima": "Famílias de menor renda e o consumo interno.",
+    "culpado": "Incertezas econômicas, choques de preços e efeitos cumulativos do aperto monetário.",
+    "solucao": "Ajuste macroeconômico e alívio das pressões inflacionárias.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A reportagem é construída com base em projeções técnicas de múltiplos economistas de mercado com identificação de vínculos e ponderação de cenários.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Mercado financeiro e analistas",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "economista Rodolfo Margato",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": false
+    },
+    {
+     "rotulo": "economista do Itaú Unibanco Julia Gottlieb",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "economista-chefe da gestora Asset 1, Luís Cezario",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": false
+    },
+    {
+     "rotulo": "economista Leonardo Mendes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 45,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A avaliação é de que aumentou o risco de uma recessão técnica - definida como dois trimestres consecutivos de retração do PIB -, embora este ainda não seja o cenário mais provável.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto pondera expressamente que a recessão ainda não é o cenário base, mantendo sobriedade diante de previsões divergentes.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Com base nas projeções enviadas ao Banco Central (BC), estima-se que quatro ou cinco instituições projetem contração de até 0,3% do PIB do ano que vem.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Utiliza como parâmetro os dados do relatório de mercado do Banco Central com quantificação precisa.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "b3ff6ceea5e2",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+   "titulo": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "queimadas-na-amazonia-acumulam-mais-de-400-inter",
+   "origem": "materia",
+   "data_publicacao": "2026-12-05",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Disputa jurídica e federativa perante o STF sobre as causas e responsabilidades pela poluição do ar decorrente de queimadas na Amazônia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 355,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Cobrança judicial do STF ao Estado do Amazonas pela persistência da crise de fumaça em Manaus.",
+    "causa": "Queimadas e transporte de massas de ar com fumaça geradas predominantemente no território do Pará.",
+    "vitima": "População amazonense exposta à poluição atmosférica.",
+    "culpado": "Focos de calor em estados vizinhos e falta de cooperação interestadual/federal suficiente.",
+    "solucao": "Ações integradas, cooperação federal e combate aos focos nas regiões emissoras de origem.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A cobertura segue o padrão de nota oficial sobre petições judiciais de entes públicos, com atribuição rigorosa aos órgãos de origem.",
+   "atores": [
+    {
+     "nome": "Governo do Estado do Amazonas",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Ministro Flávio Dino / STF",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Estado do Pará",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Procuradoria Geral do Estado (PGE-AM)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 77,
+     "ultima": true
+    },
+    {
+     "rotulo": "Secretaria de Comunicação do Amazonas",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "No documento, o governo representado pela Procuradoria Geral do Estado (PGE-AM) contesta a atribuição ao Amazonas da responsabilidade pela persistência da crise da fumaça.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria resume objetivamente a petição do Amazonas nos autos processuais em trâmite no STF.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Entre 1º e 25 de novembro, o Pará registrou 12.075 focos de calor, enquanto o Amazonas contabilizou 709 no mesmo período, diferença de cerca de 17 vezes",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Cita dados numéricos com especificação precisa de período e fonte técnica governamental.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "93e22fc246e4",
+   "url": "https://www.infomoney.com.br/business/global/fraudes-processos-e-data-centers-as-conexoes-do-homem-casado-com-alice-huang/",
+   "titulo": "Fraudes, processos e data centers: as conexões do homem casado com Alice Huang",
+   "veiculo": "InfoMoney",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-06",
+   "analisado_em": "2026-12-06",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Reportagem investigativa sobre disputas geopolíticas e comerciais entre EUA e China relativas a espionagem, sanções tecnológicas e chips de inteligência artificial da Nvidia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1281,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tentativa de burla a embargos tecnológicos dos EUA por meio de fraudes, empresas de fachada e conexões de inteligência na China.",
+    "causa": "Guerra comercial e tecnológica entre Washington e Pequim pelo domínio de inteligência artificial e semicondutores.",
+    "vitima": "Investidores enganados em fraudes financeiras e a segurança nacional dos países envolvidos.",
+    "culpado": "Financistas inescrupulosos que operam esquemas ilegais e redes de espionagem.",
+    "solucao": "Investigação, sanções e maior fiscalização sobre a cadeia de suprimentos de chips avançados.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria investigativa reproduzida do New York Times mantém a atribuição a fontes de inteligência americanas, aponta lacunas de dados e cita a negativa de Pequim.",
+   "atores": [
+    {
+     "nome": "Kang Wei e Alice Huang",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Autoridades de inteligência dos Estados Unidos",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério das Relações Exteriores da China",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    },
+    {
+     "rotulo": "Pequim",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A inteligência dos Estados Unidos não revelou quando Kang foi contatado pela primeira vez pelo Ministério da Segurança do Estado, uma das organizações mais sigilosas da China. Pequim negou as acusações de espionagem.",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria registra explicitamente a negativa formal de Pequim em relação às alegações das fontes de inteligência americanas.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Não foi possível entrar em contato com Kang nem com Alice Huang para comentar.",
+     "paragrafo": "P27",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Informa a tentativa de ouvir os investigados diretamente, conforme os preceitos de contraditório.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-06T10:53:23+00:00",
+   "provedor": "gemini → gemini_lite",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest",
+   "candidatos": 80,
+   "textos_curtos": 17,
+   "falhas": 30,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 45941,
+    "saida": 26074
+   },
+   "analises": [
+    "2f87042799f1",
+    "bcc7d987c630",
+    "8402dfb7a6f4",
+    "503640e7ddfd",
+    "871897e56dfa",
+    "1d9ef1029de8",
+    "bd64e2c76209",
+    "45fc2fa2beb8",
+    "088a752d656a",
+    "74d0785997c7",
+    "62d264df84d9",
+    "baf571d3371a",
+    "36801591a057",
+    "0b8d47bac0a9",
+    "42dc6e19d8f3",
+    "0a41255c6c48",
+    "5d84a58a3e2b",
+    "1f64d51bb4ca",
+    "f7b7b25d7b24",
+    "eb285ec8701b",
+    "e6184d8a2f99",
+    "fa0c3586173e",
+    "8f3eab97218d",
+    "3ee574569b01",
+    "f3fc77e52223",
+    "627a6a9edc45",
+    "0d16a5543d4f",
+    "fda6bb792f9b",
+    "b3ff6ceea5e2",
+    "93e22fc246e4"
+   ]
+  }
+ ]
+}
