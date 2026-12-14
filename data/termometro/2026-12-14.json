@@ -1,0 +1,5979 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-14",
+ "analises": [
+  {
+   "id": "5276f3c8072a",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/14/apos-pacote-congresso-concentra-esforcos-no-orcamento.ghtml",
+   "titulo": "Após ajuste fiscal, Congresso concentra esforços no Orçamento",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "congresso-mira-votacao-do-orcamento-de-2027-com",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes",
+     "costumes",
+     "seguranca"
+    ],
+    "justificativa": "Reportagem sobre a pauta do Congresso Nacional antes do recesso, cobrindo matérias econômicas (Orçamento, supersalários, Desenrola), comportamentais (criminalização da misoginia) e de segurança (maioridade penal)."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 906,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 2.94,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 2.94
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Corrida do Congresso para votar o Orçamento e projetos sensíveis antes do recesso parlamentar.",
+    "causa": "Prazos regimentais de fim de ano e acúmulo de matérias pendentes.",
+    "vitima": "Gestão pública e planejamento financeiro do país.",
+    "culpado": "nenhum",
+    "solucao": "Construção de acordos entre as lideranças partidárias e votação das pautas.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o foco fosse invertido para uma pauta de esquerda em debate, a cobertura de pauta legislativa seguiria padrão equivalente, mapeando relatores, posições contra e a favor.",
+   "atores": [
+    {
+     "nome": "Governo Lula e base governista",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Bancadas evangélica e católica (FPE e FPC)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Partidos de oposição e bancada da direita",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Frente Parlamentar Evangélica (FPE)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 58,
+     "ultima": true
+    },
+    {
+     "rotulo": "Frente Parlamentar Católica (FPC)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 71
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Em notas, a Frente Parlamentar Evangélica (FPE) e a Frente Parlamentar Católica (FPC) manifestaram rejeição ao projeto.",
+     "paragrafo": "P11",
+     "direcao": "direita",
+     "contribuicao": 2.94,
+     "explicacao": "A matéria transcreve as notas das bancadas religiosas com falas diretas contrárias ao projeto de misoginia, mas não traz aspas de defensores da proposta.",
+     "intensidade": 1,
+     "certeza": 0.75,
+     "eixo": "costumes",
+     "favorece": "Bancadas evangélica e católica (FPE e FPC)",
+     "desfavorece": "Governo Lula e base governista",
+     "ressalva": "O texto resume o teor do relatório de Tabata Amaral e contextualizou o apoio da esquerda."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ec29981709b2",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/meta-deixa-de-cobrar-concorrentes-de-ia-na-europa-mas-mantem-tarifa-no-brasil-diz-cade.shtml",
+   "titulo": "Meta deixa de cobrar concorrentes de IA na Europa, mas mantém tarifa no Brasil, diz Cade",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "cade-investiga-meta-por-cobranca-a-concorrentes",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Investigação do Cade contra a Meta por eventual abuso de posição dominante e tratamento discriminatório contra desenvolvedores brasileiros de IA."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 695,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Manutenção pela Meta de tarifas sobre concorrentes de IA no Brasil enquanto suspendeu a cobrança na Europa.",
+    "causa": "Política tarifária da Meta que pode configurar abuso de poder econômico e descumprimento de ordem preventiva.",
+    "vitima": "Empresas desenvolvedoras independentes de IA e usuários no Brasil.",
+    "culpado": "Meta.",
+    "solucao": "Cumprimento da medida preventiva, imposição de multa ou sanção ao término do processo.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto tem tom neutro e técnico de cobertura regulatória; se a posição da empresa fosse conhecida, seria incluída sem alteração de tom.",
+   "atores": [
+    {
+     "nome": "Cade (Superintendência-Geral)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Meta",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Cade na nota técnica de instauração da investigação",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 47,
+     "ultima": true
+    },
+    {
+     "rotulo": "A empresa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Procurada às 11h30 desta segunda-feira (14), a empresa não se manifestou.",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto registra com precisão de horário a procura pela empresa acusada para exercer o direito de manifestação.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "95bef71a9419",
+   "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/14/russia-anuncia-cessar-fogo-natal-ano-novo-guerra-ucrania.ghtml",
+   "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "russia-anuncia-cessar-fogo-temporario-na-ucrania",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre conflito internacional (guerra entre Rússia e Ucrânia) e anúncio de cessar-fogo temporário para feriados de fim de ano."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 441,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Continuidade dos confrontos armados entre Rússia e Ucrânia durante celebrações de fim de ano.",
+    "causa": "Guerra em andamento e escalada recente de ataques a refinarias e cidades.",
+    "vitima": "População civil dos territórios afetados.",
+    "culpado": "nenhum",
+    "solucao": "Trégua nos bombardeios durante o Natal católico, Ano Novo e Natal ortodoxo.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Se o anúncio tivesse partido de Kiev, a estrutura noticiosa internacional seria exatamente a mesma, relatando o comunicado e aguardando resposta de Moscou.",
+   "atores": [
+    {
+     "nome": "Governo da Rússia / Vladimir Putin",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo da Ucrânia / Kiev",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Defesa russo",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 43
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A Ucrânia, que anteriormente já havia demonstrado ser a favor desses cessar-fogos festivos, ainda não havia se pronunciado sobre a fala da Rússia até a última atualização desta reportagem.",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem explicita o histórico da posição ucraniana e esclarece que o país ainda não havia respondido oficialmente.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "7ec11acabedc",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/14/brasil-critica-paralisacao-da-agenda-climatica-no-g20-as-vesperas-de-cupula-em-miami.ghtml",
+   "titulo": "Brasil critica paralisação da agenda climática no G20 às vésperas de cúpula em Miami",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "cop31-encerra-se-sem-consenso-sobre-financiament",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Disputa diplomática sobre transição climática, desregulamentação e política energética entre o governo brasileiro e os Estados Unidos no âmbito do G20."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 502,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -2.61,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": -2.61
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Esvaziamento da agenda climática e multilateral na presidência norte-americana do G20.",
+    "causa": "Foco prioritário dos EUA em combustíveis fósseis, desregulamentação e exclusão da sociedade civil.",
+    "vitima": "Agenda climática global e países do Sul Global.",
+    "culpado": "Gestão norte-americana / Casa Branca.",
+    "solucao": "Defesa de compromissos com descarbonização, preservação do multilateralismo e alianças estratégicas com outros membros.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o veículo reportasse a perspectiva da anfitriã, a manchete focaria nas propostas de crescimento econômico e inovação dos EUA, apresentando as cobranças brasileiras como resistência minoritária.",
+   "atores": [
+    {
+     "nome": "Governo Lula / Secom / Itamaraty",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo dos EUA / Casa Branca / Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Secretaria de Comunicação Social da Presidência (Secom)",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Departamento de Estado dos Estados Unidos",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 3
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "Brasil critica paralisação da agenda climática no G20 às vésperas de cúpula em Miami",
+     "paragrafo": "P0",
+     "direcao": "esquerda",
+     "contribuicao": -2.61,
+     "explicacao": "A manchete adota a denúncia do governo brasileiro como ponto focal estruturante da cobertura do evento.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "geral",
+     "favorece": "Governo Lula / Secom / Itamaraty",
+     "desfavorece": "Governo dos EUA / Casa Branca / Donald Trump",
+     "ressalva": "Trata-se de divulgação de documento oficial divulgado pela Secom brasileira antes da cúpula."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "feed74a7c9ef",
+   "url": "https://www.infomoney.com.br/politica/mp-eleitoral-pede-desaprovacao-das-contas-de-jair-renan-e-devolucao-de-r-5584-mil/",
+   "titulo": "MP Eleitoral pede desaprovação das contas de Jair Renan e devolução de R$ 558,4 mil",
+   "veiculo": "InfoMoney",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Ação do Ministério Público Eleitoral pedindo a rejeição de contas e restituição de recursos por deputado federal eleito filho de ex-presidente."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 538,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Irregularidades e falta de comprovação de despesas em recursos públicos da campanha eleitoral.",
+    "causa": "Falhas na prestação de contas, ausência de contratos e notas fiscais divergentes apresentadas pela campanha.",
+    "vitima": "Tesouro Nacional e lisura do processo eleitoral.",
+    "culpado": "Campanha de Jair Renan Bolsonaro.",
+    "solucao": "Desaprovação das contas pelo TRE-SC e devolução de R$ 558,4 mil aos cofres públicos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Em caso envolvendo candidato de outro espectro político com parecer semelhante do MP Eleitoral, o texto manteria a estrutura técnica baseada nos relatórios de auditoria.",
+   "atores": [
+    {
+     "nome": "Jair Renan Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Ministério Público Eleitoral (MPE)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério Público Eleitoral (MPE)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 72,
+     "ultima": true
+    },
+    {
+     "rotulo": "Jair Renan",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O Estadão entrou em contato com Jair Renan, mas não recebeu uma resposta. O espaço segue em aberto.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto registra expressamente que buscou contato com o político investigado e deixou o espaço aberto para sua manifestação.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "d9dc500424ce",
+   "url": "https://www.moneytimes.com.br/ate-us-37-bilhoes-em-acoes-da-anthropic-ant-serao-desbloqueados-hoje-saiba-como-isso-vai-afetar-os-papeis-da-empresa-rens/",
+   "titulo": "Anthropic (ANT) cai na véspera do desbloqueio de até US$ 37 bilhões em ações; entenda como isso afeta a empresa",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de movimentações financeiras no mercado de ações e projeções de analistas para uma empresa de tecnologia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 379,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desbloqueio de grande volume de ações gera volatilidade potencial para a Anthropic.",
+    "causa": "Fim do período de restrição pós-IPO (lock-up).",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Manutenção de perspectivas positivas de receita a médio e longo prazo.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto descreve fatos e relatórios de mercado de forma neutra e técnica, aplicável a qualquer empresa em situação semelhante.",
+   "atores": [
+    {
+     "nome": "Anthropic",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "BTG Pactual",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "analistas Osni Carfi, Victor Neder e Carlos Sequeira",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 3
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "de5aa71d57b8",
+   "url": "https://www.poder360.com.br/poder-tech/anthropic-nao-tem-modelos-perigosos-demais-diz-ceo/",
+   "titulo": "Anthropic não tem modelos perigosos demais, diz CEO",
+   "veiculo": "Poder360",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Aborda declarações do CEO de uma empresa de tecnologia sobre riscos de inteligência artificial e disputas de mercado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 478,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Riscos e complexidade no desenvolvimento de inteligência artificial avançada.",
+    "causa": "Falta de compreensão dos concorrentes sobre a imprevisibilidade dos sistemas de IA.",
+    "vitima": "Humanidade em tese hipotética.",
+    "culpado": "Concorrentes que encaram a segurança como um mero problema de engenharia.",
+    "solucao": "Adoção de cautela e suspensão temporária de novos treinamentos e lançamentos.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata declarações de executivos e relatórios de forma informativa e direta, sem viés político partidário.",
+   "atores": [
+    {
+     "nome": "Dario Amodei",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Mark Zuckerberg e Jensen Huang",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Dario Amodei, CEO da Anthropic",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 101,
+     "ultima": true
+    },
+    {
+     "rotulo": "Evan Hubinger",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "35c0131ee738",
+   "url": "https://www.seudinheiro.com/2026/internacional/ate-us-37-bilhoes-em-acoes-da-anthropic-ant-serao-desbloqueados-hoje-saiba-como-isso-vai-afetar-os-papeis-da-empresa-rens/",
+   "titulo": "Até US$ 37 bilhões em ações da Anthropic (ANT) serão desbloqueados — saiba como isso vai afetar os papéis da empresa",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia financeira sobre desbloqueio de ações e relatórios de bancos de investimento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 590,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Volatilidade no mercado devido ao término de período de restrição de ações.",
+    "causa": "Vencimento do lock-up pós-IPO.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Projeção de fundamentos sólidos no médio e longo prazo.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto repete informações de mercado padrão e seria escrito da mesma forma para qualquer ativo financeiro.",
+   "atores": [
+    {
+     "nome": "Anthropic",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "BTG Pactual",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "analistas Osni Carfi, Victor Neder e Carlos Sequeira",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 3
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f58af6ec6684",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/instagram-facebook-e-whatsapp-voltam-funcionar-apos-interrupcao",
+   "titulo": "Instagram, Facebook e WhatsApp voltam a funcionar",
+   "veiculo": "Agência Brasil",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "meta-e-microsoft-enfrentam-instabilidade-global",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Informa sobre instabilidades técnicas em plataformas digitais e incidentes de segurança cibernética."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 491,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Interrupção de serviços em plataformas digitais globais.",
+    "causa": "Falhas técnicas e potenciais incidentes de segurança cibernética.",
+    "vitima": "Usuários e empresas dependentes dos serviços.",
+    "culpado": "Não especificado de imediato.",
+    "solucao": "Restauração gradual dos sistemas pelas empresas responsáveis.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O relato de falhas técnicas é puramente descritivo e neutro, aplicável a qualquer incidente de infraestrutura de TI.",
+   "atores": [
+    {
+     "nome": "Meta",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Microsoft",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "página de status da Meta",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a7804435ae57",
+   "url": "https://climainfo.org.br/2026/12/13/g20-brasil-lidera-oposicao-a-propostas-dos-eua-sobre-energia-e-comercio/",
+   "titulo": "G20: Brasil lidera oposição a propostas dos EUA sobre energia e comércio",
+   "veiculo": "ClimaInfo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-g20-comeca-em-miami-sob-tensao-comerci",
+   "origem": "materia",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de divergências geopolíticas e comerciais entre Brasil e Estados Unidos no contexto do G20."
+   },
+   "estado": "ok",
+   "T": -10,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 33,
+    "rotulo": "Fraca",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 537,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -9.8,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "LEXICO": -9.8
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impasses diplomáticos e comerciais entre Brasil e EUA no G20.",
+    "causa": "Divergências sobre transição energética e sanções comerciais motivadas politicamente.",
+    "vitima": "Países afetados por tarifas unilaterais.",
+    "culpado": "Governo dos EUA e articulações da oposição brasileira.",
+    "solucao": "Posicionamento firme do Brasil em defesa de suas pautas sem ataques diretos.",
+    "motor_moral": "soberania_nacional"
+   },
+   "teste_inversao": "Se o texto adotasse o mesmo tom crítico para com o governo brasileiro, empregaria alcunhas pejorativas na voz da redação para se referir a autoridades nacionais, o que violaria os padrões usuais de jornalismo informativo.",
+   "atores": [
+    {
+     "nome": "Governo brasileiro",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Governo dos EUA (Donald Trump)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Família de Jair Bolsonaro",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Reuters",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "uma fonte com interlocução com o governo brasileiro",
+     "campo": "centro_esquerda",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 19,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 19,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "família do ex-presidente (e atual presidiário) Jair Bolsonaro",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -4.9,
+     "explicacao": "Uso de qualificativo depreciativo na voz da redação para se referir a um ator político.",
+     "intensidade": 3,
+     "certeza": 1.0,
+     "eixo": "instituicoes",
+     "desfavorece": "Família de Jair Bolsonaro"
+    },
+    {
+     "id": "E2",
+     "criterio": "LEXICO",
+     "citacao": "governo do \"agente laranja\"",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -4.9,
+     "explicacao": "Apelido pejorativo utilizado pela redação para se referir a chefe de Estado estrangeiro.",
+     "intensidade": 3,
+     "certeza": 1.0,
+     "eixo": "geral",
+     "desfavorece": "Governo dos EUA (Donald Trump)"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f4ce96987441",
+   "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/snipers-anti-drones-e-linhas-de-revista-o-esquema-de-seguranca-da-posse-de-lula.shtml",
+   "titulo": "Snipers, antidrones e linhas de revista: o esquema de segurança da posse de Lula",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "O texto aborda o esquema de segurança para a posse presidencial de Lula, envolvendo órgãos de segurança pública e contexto político institucional."
+   },
+   "estado": "ok",
+   "T": -4,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 417,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": -3.75,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": -3.75
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Garantir a segurança da posse presidencial em meio a riscos e histórico de ataques golpistas.",
+    "causa": "Necessidade de proteção a autoridades e controle de multidões.",
+    "vitima": "Instituições democráticas e autoridades.",
+    "culpado": "Atores golpistas do passado.",
+    "solucao": "Reforço policial, uso de snipers, antidrones e linhas de revista.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o evento fosse a posse de um presidente de oposição, a menção ao aparato de segurança seria descrita com termos neutros equivalentes, embora o contexto de 8 de janeiro seja específico.",
+   "atores": [
+    {
+     "nome": "Lula",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "PT",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "ataques golpistas de 8 de janeiro",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -3.75,
+     "explicacao": "Usa terminologia politicamente marcada associada aos atos de 8 de janeiro na voz da redação.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "ressalva": "Termo amplamente utilizado pelo Judiciário e imprensa, mas com carga avaliativa."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "80a0b9807f58",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
+   "titulo": "Trump diz que Putin participará do G20 por vídeo; Zelensky lamenta exclusão da Ucrânia",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de geopolítica internacional envolvendo cúpula do G20, Donald Trump, Vladimir Putin e Volodymyr Zelensky."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 896,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra na Ucrânia e exclusão do país do G20, além de tensões comerciais EUA-China.",
+    "causa": "Divergências geopolíticas e falta de acordo de paz.",
+    "vitima": "Ucrânia e vítimas da guerra.",
+    "culpado": "Lideranças envolvidas no conflito.",
+    "solucao": "Negociações mediadas e acordos de paz.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata versões diferentes de forma equilibrada entre Trump e Zelensky, mantendo o padrão independentemente de preferência política.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Vladimir Putin",
+     "campo": "direita"
+    },
+    {
+     "nome": "Volodymyr Zelensky",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "porta-voz do Kremlin, Dmitry Peskov",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": false
+    },
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 53,
+     "ultima": true
+    },
+    {
+     "rotulo": "Volodymyr Zelensky",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 97
+   },
+   "falas": 8,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Trump afirmou ter conversado",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro para relatar a declaração de Trump.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "50208371deb8",
+   "url": "https://www.infomoney.com.br/mercados/opep-eleva-projecao-de-producao-de-liquidos-do-brasil-para-2027/",
+   "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Relatório da Opep sobre projeções de petróleo e PIB do Brasil."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 339,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Incertezas fiscais e custos elevados no setor petrolífero brasileiro.",
+    "causa": "Desaceleração da atividade econômica e política monetária restritiva.",
+    "vitima": "Crescimento do PIB.",
+    "culpado": "Fatores macroeconômicos e inflação.",
+    "solucao": "Manutenção da produção offshore e mercado de trabalho resiliente.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é puramente informativo e baseado em dados de relatório oficial, sem viés ideológico aparente.",
+   "atores": [
+    {
+     "nome": "Opep",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "elevou a projeção de produção brasileira de combustíveis líquidos de 5 milhões para 5,1 milhões de barris por dia",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação de dados estatísticos com fonte clara (relatório da Opep).",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0448dc5ce0cd",
+   "url": "https://www.moneytimes.com.br/fundo-imobiliario-pode-levantar-ate-r-850-milhoes-em-nova-emissao-de-cotas-ifix-amplia-perdas-em-dezembro-igdl/",
+   "titulo": "Fundo imobiliário pode levantar até R$ 850 milhões em nova emissão de cotas; IFIX amplia perdas em dezembro",
+   "veiculo": "Money Times",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre emissão de cotas de fundo imobiliário e desempenho do IFIX."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 418,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Necessidade de captação de recursos e queda recente do índice IFIX.",
+    "causa": "Condições de mercado e emissão de cotas.",
+    "vitima": "Investidores do IFIX.",
+    "culpado": "Dinâmica de mercado.",
+    "solucao": "Emissão de novas cotas e captação de recursos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto estritamente técnico e financeiro, aplicável a qualquer ativo de mercado.",
+   "atores": [
+    {
+     "nome": "Guardian Real Estate (GARE11)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "encerrou a sexta-feira (11) aos 3.506,56 pontos, com recuo de 0,23%.",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso preciso de dados numéricos de mercado financeiro.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "32f9d9937f7d",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/14/sem-consenso-na-cop31-o-que-acontece-agora-com-os-compromissos-climaticos.ghtml",
+   "titulo": "Sem consenso na COP31: o que acontece agora com os compromissos climáticos?",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "cop31-encerra-se-sem-consenso-sobre-financiament",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Texto sobre negociações climáticas internacionais, com disputa entre países desenvolvidos e em desenvolvimento e transição energética."
+   },
+   "estado": "ok",
+   "T": -16,
+   "rotulo": "Leve à esquerda",
+   "confianca": "media",
+   "motivos_confianca": [
+    "3 critérios concordantes em 2 famílias"
+   ],
+   "resumo": "Leve à esquerda (confiança média). Principais sinais: premissas de fundo (E3), vocabulário codificado (E1) e carga avaliativa (E2).",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 29,
+    "rotulo": "Fraca",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 719,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": -15.67,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ADJETIVOS": -2.0,
+    "LEXICO": -6.67,
+    "ENQUADRAMENTO": -7.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Falta de consenso na COP31 sobre financiamento climático e transição energética.",
+    "causa": "Resistência de países ricos e produtores de petróleo em assumir compromissos.",
+    "vitima": "Nações mais vulneráveis, sobretudo no Sul Global.",
+    "culpado": "Países ricos e produtores de petróleo.",
+    "solucao": "Caminhos paralelos, coalizões e ação nacional.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se os papéis fossem invertidos, o texto provavelmente destacaria a irresponsabilidade dos países em desenvolvimento e elogiaria a cautela dos ricos, o que não ocorre.",
+   "atores": [
+    {
+     "nome": "Países em desenvolvimento / Sul Global",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Países ricos / desenvolvidos",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Países produtores de petróleo",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "União Europeia e Estados insulares",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Brasil",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "um severo retrocesso para as nações mais vulneráveis",
+     "paragrafo": "P1",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "O termo 'retrocesso' é do vocabulário da esquerda e é usado na voz da redação para avaliar negativamente o resultado da COP31, favorecendo a posição dos países em desenvolvimento.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "geral",
+     "ressalva": "O texto é uma análise assinada, o que pode legitimar a avaliação."
+    },
+    {
+     "id": "E2",
+     "criterio": "ADJETIVOS",
+     "citacao": "tecnologias controversas de remoção e captura de carbono",
+     "paragrafo": "P3",
+     "direcao": "esquerda",
+     "contribuicao": -2.0,
+     "explicacao": "O adjetivo 'controversas' na voz da redação desqualifica as tecnologias defendidas pelos países produtores de petróleo, sem apresentar contraponto.",
+     "intensidade": 1,
+     "certeza": 0.6,
+     "eixo": "geral",
+     "ressalva": "Tecnologias de captura de carbono são de fato debatidas, mas o texto não ouve defensores."
+    },
+    {
+     "id": "E3",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "a resistência de blocos econômicos em assumir responsabilidades proporcionais",
+     "paragrafo": "P6",
+     "direcao": "esquerda",
+     "contribuicao": -7.0,
+     "explicacao": "O texto define o problema como a resistência dos países ricos, sem apresentar a perspectiva deles, o que enquadra a questão a favor dos países em desenvolvimento.",
+     "intensidade": 2,
+     "certeza": 0.7,
+     "eixo": "economico",
+     "ressalva": "É uma análise, e a resistência dos ricos é um fato observável."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1c002b7ae715",
+   "url": "https://www.poder360.com.br/poder-brasil/veja-imagens-do-incendio-e-do-desabamento-em-sp/",
+   "titulo": "Veja imagens do incêndio e do desabamento em SP",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Fato de emergência sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 60,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 370,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Incêndio atinge imóveis comerciais no centro de São Paulo.",
+    "causa": "Causas ainda não esclarecidas.",
+    "vitima": "Comerciantes e segurança ferido.",
+    "culpado": "Não identificado.",
+    "solucao": "Combate ao incêndio pelo Corpo de Bombeiros.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois não há lados políticos.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c604d0e20909",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/apos-r-13-bilhao-em-vendas-fundo-imobiliario-vai-ao-mercado-em-busca-de-ate-r-850-milhoes-veja-o-porque-igdl/",
+   "titulo": "Após R$ 1,3 bilhão em vendas, fundo imobiliário vai ao mercado em busca de até R$ 850 milhões; veja o porquê",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia de mercado financeiro, sem disputa político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 638,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Fundo imobiliário busca captar recursos.",
+    "causa": "Reestruturação do portfólio após vendas.",
+    "vitima": "Nenhuma (é uma oportunidade).",
+    "culpado": "Nenhum.",
+    "solucao": "Oitava emissão de cotas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois não há lados políticos.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "121fee32cfa6",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+   "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "terremoto-de-magnitude-5-8-atinge-noroeste-da-ch",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Desastre natural sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 77,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 342,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Terremoto causa mortes e danos na China.",
+    "causa": "Atividade sísmica.",
+    "vitima": "População local.",
+    "culpado": "Nenhum (desastre natural).",
+    "solucao": "Operações de busca e resgate.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois não há lados políticos.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "e5ccf0f13551",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/14/escala-5x2-pode-entrar-em-vigor-nesta-semana-se-stf-rejeitar-pedido-da-pgr-veja-o-que-muda.ghtml",
+   "titulo": "Escala 5x2 pode entrar em vigor nesta semana se STF rejeitar pedido da PGR",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-abre-placar-de-2-a-0-contra-adiamento-da-tra",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Disputa sobre jornada de trabalho envolvendo STF e PGR, com impacto econômico."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 71,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 873,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Implementação da escala 5x2 e possível adiamento pelo STF.",
+    "causa": "Emenda Constitucional nº 141 e pedido da PGR.",
+    "vitima": "Trabalhadores",
+    "culpado": "Nenhum.",
+    "solucao": "Regras de transição e acordos coletivos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se os lados fossem trocados (empregadores pedindo adiamento e trabalhadores apoiando), o texto seria escrito de forma semelhante, pois é factual.",
+   "atores": [
+    {
+     "nome": "Trabalhadores",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Empregadores",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "STF",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "PGR",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Bruna Maske Böhm Donato, advogada trabalhista do escritório SCA Scalzilli Althaus",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 177,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "e7aa5d3f5174",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/acoes-da-puma-despencam-mais-de-10-apos-alerta-sobre-aumento-do-prejuizo-operacional.shtml",
+   "titulo": "Ações da Puma despencam mais de 10% após alerta sobre aumento do prejuízo operacional",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de queda nas ações de uma empresa privada do setor de vestuário por motivos operacionais e financeiros."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 183 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 183,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda acentuada nas ações da Puma após alerta sobre prejuízo operacional.",
+    "causa": "Parceiro de licenciamento norte-americano não cumpriu obrigações de pagamento.",
+    "vitima": "Investidores e acionistas da Puma.",
+    "culpado": "Parceiro de licenciamento norte-americano.",
+    "solucao": "Não especificada, aguardando desdobramentos financeiros.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente descritivo sobre o mercado financeiro e a situação de uma empresa, aplicando-se de forma idêntica a qualquer caso semelhante.",
+   "atores": [
+    {
+     "nome": "Puma",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Felix Dennl, analista da Metzler",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "56bc23882e44",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+   "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "governo-prepara-envio-de-projeto-para-conter-sup",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda projeto do governo federal enviado ao Congresso para combater supersalários e conter gastos públicos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 312,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Pagamento de remunerações acima do teto constitucional a servidores públicos.",
+    "causa": "Lacunas legais e existência de penduricalhos permitidos por regulamentações.",
+    "vitima": "Cofres públicos e sociedade.",
+    "culpado": "Mecanismos legais existentes que viabilizam supersalários.",
+    "solucao": "Envio e aprovação de projeto de lei para regulamentar e combater os supersalários.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata um anúncio governamental de forma neutra, focando nos fatos institucionais e nas declarações oficiais sem viés partidário evidente.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Dario Durigan, atual ministro da Fazenda",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 36,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 36,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d34c1980c2b3",
+   "url": "https://www.cnnbrasil.com.br/internacional/russia-anuncia-tregua-unilateral-na-ucrania-para-festas-de-fim-de-ano/",
+   "titulo": "Rússia anuncia trégua unilateral na Ucrânia para festas de fim de ano",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "russia-anuncia-cessar-fogo-temporario-na-ucrania",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de conflito geopolítico internacional, envolvendo trégua na guerra entre Rússia e Ucrânia e articulações diplomáticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 328,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra contínua entre Rússia e Ucrânia.",
+    "causa": "Invasão russa e impasse militar e diplomático.",
+    "vitima": "Populações afetadas pelo conflito armado.",
+    "culpado": "Lideranças envolvidas no conflito militar.",
+    "solucao": "Cessar-fogo temporário e futuras negociações de paz.",
+    "motor_moral": "paz"
+   },
+   "teste_inversao": "A cobertura mantém equidistância ao relatar as condições impostas pela Rússia e as reações da Ucrânia, citando ambas as partes.",
+   "atores": [
+    {
+     "nome": "Rússia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Ucrânia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Defesa russo",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 34,
+     "ultima": false
+    },
+    {
+     "rotulo": "Volodymyr Zelensky",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "28efb69722d7",
+   "url": "https://www.infomoney.com.br/economia/previsao-de-deficit-primario-em-2026-cai-de-r-53-bi-para-r-528-bi-no-prisma-fiscal/",
+   "titulo": "Previsão de déficit primário em 2026 cai de R$ 53 bi para R$ 52,8 bi no Prisma Fiscal",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Analisa projeções econômicas e fiscais oficiais do governo central e estimativas de mercado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 379,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Déficit fiscal e controle das contas públicas do governo.",
+    "causa": "Nível de despesas e arrecadação federal projetados para os próximos anos.",
+    "vitima": "Economia nacional e estabilidade fiscal.",
+    "culpado": "Não apontado especificamente.",
+    "solucao": "Medidas de arrecadação e corte de incentivos fiscais negociadas com o Congresso.",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto apresenta dados estatísticos e medianas de mercado de forma estritamente técnica, sem juízos de valor ideológicos.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Economistas do mercado",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Secretaria de Política Econômica (SPE) do Ministério da Fazenda",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d23c6aec39ca",
+   "url": "https://www.moneytimes.com.br/mp-eleitoral-pede-desaprovacao-das-contas-de-bolsonaro-e-devolucao-de-r-5584-mil/",
+   "titulo": "MP Eleitoral pede desaprovação das contas de Bolsonaro e devolução de R$ 558,4 mil",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de pedido do Ministério Público Eleitoral pela desaprovação de contas de campanha de figura política."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 496,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Irregularidades e falta de comprovação de gastos em prestação de contas eleitorais.",
+    "causa": "Ausência de documentos comprobatórios e superposição de serviços contratados.",
+    "vitima": "Transparência e legalidade no uso de recursos públicos eleitorais.",
+    "culpado": "Campanha do candidato Jair Renan Bolsonaro.",
+    "solucao": "Desaprovação das contas e devolução de valores ao Tesouro Nacional.",
+    "motor_moral": "legalidade"
+   },
+   "teste_inversao": "O texto relata um procedimento técnico-jurídico do Ministério Público Eleitoral e registra o espaço aberto para a defesa, aplicando-se de forma neutra a qualquer político.",
+   "atores": [
+    {
+     "nome": "Ministério Público Eleitoral (MPE)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Jair Renan Bolsonaro",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério Público Eleitoral (MPE) / Procuradoria Regional Eleitoral em Santa Catarina",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 72,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "313a659a7408",
+   "url": "https://www.poder360.com.br/poder-brasil/predio-corre-risco-de-desabar-apos-incendio-no-centro-de-sp/",
+   "titulo": "Prédio corre risco de desabar após incêndio no centro de SP",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre incêndio em São Paulo, sem disputa político-ideológica central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 536,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Incêndio em prédio no centro de São Paulo gerou risco de desabamento e interdições.",
+    "causa": "Grande quantidade de mercadorias e materiais inflamáveis armazenados.",
+    "vitima": "Comerciantes locais atingidos pelo fogo.",
+    "culpado": "Nenhum apontado.",
+    "solucao": "Atuação dos bombeiros, rescaldo e isolamento da área.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é estritamente factual e descritivo sobre um acidente, logo a inversão não se aplica a matizes político-ideológicos.",
+   "atores": [
+    {
+     "nome": "Tarcísio de Freitas",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Corpo de Bombeiros",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "comandante de Bombeiros Metropolitano, coronel Diógenes Martins Munhoz",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "62f55ca6a640",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "mercado-eleva-projecao-de-inflacao-para-5-20-em",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de previsões de inflação, juros e PIB compiladas pelo Banco Central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 661,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Inflação acima da meta e pressões externas elevam previsões econômicas.",
+    "causa": "Tensões em torno do câmbio, guerra no Oriente Médio e El Niño.",
+    "vitima": "Consumidores e economia em geral.",
+    "culpado": "Fatores externos e pressões inflacionárias.",
+    "solucao": "Manutenção ou ajuste da taxa básica de juros (Selic).",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto apresenta dados oficiais e relatórios de mercado de forma neutra.",
+   "atores": [
+    {
+     "nome": "Mercado financeiro / Copom",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Banco Central (BC)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6b4eff74110f",
+   "url": "https://www.seudinheiro.com/2026/politica/lula-viaja-aos-eua-com-agenda-de-reunioes-com-china-mexico-e-canada-encontro-com-trump-esta-no-radar-davs/",
+   "titulo": "Lula terá encontro com Trump? Presidente viaja aos EUA para cúpula do G20; confira a agenda de reuniões",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-g20-comeca-em-miami-sob-tensao-comerci",
+   "origem": "materia",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Cobertura da viagem internacional do presidente Lula para a cúpula do G20 e relações geopolíticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 592,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Divergências comerciais e diplomáticas entre Brasil e EUA no contexto do G20.",
+    "causa": "Posturas distintas sobre transição energética, tarifas e comércio internacional.",
+    "vitima": "Consenso internacional nas cúpulas.",
+    "culpado": "Governos de ambos os países em desacordo.",
+    "solucao": "Diálogo multilateral e reuniões bilaterais.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata a agenda presidencial sem viés evidente na voz da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 64,
+     "ultima": true
+    },
+    {
+     "rotulo": "Márcio Elias Rosa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 64,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d1f809d3a5be",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/14/mendonca-suspende-analise-sobre-veto-a-delegados-da-pf-em-gabinetes-de-ministros-do-stf-placar-esta-em-5x1.ghtml",
+   "titulo": "Mendonça diz que proposta para vetar delegados em gabinetes do STF tem 'destinatário' e suspende julgamento",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-suspende-julgamento-sobre-veto-a-policiais-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Discussão de regras no STF sobre a presença de policiais e militares em gabinetes de ministros e conflito interno."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1199,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controvérsia sobre a atuação de policiais e militares em assessorias de gabinetes do STF.",
+    "causa": "Conflitos institucionais e investigações sensíveis em curso na Corte.",
+    "vitima": "Imparcialidade e ritos regimentais do tribunal.",
+    "culpado": "Setores internos e divergências entre ministros.",
+    "solucao": "Votação de alteração regimental e código de conduta.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O veículo expõe os argumentos dos diferentes ministros (Mendonça, Fux, Fachin e Mendes) de forma equilibrada.",
+   "atores": [
+    {
+     "nome": "André Mendonça",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Edson Fachin",
+     "campo": "centro"
+    },
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Fux",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "André Mendonça",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 156,
+     "ultima": true
+    },
+    {
+     "rotulo": "Luiz Fux",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 156
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f989d2fa1a16",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
+   "titulo": "Novo chanceler de Israel diz que situação em Gaza é 'tragédia humana', mas descarta Estado palestino",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "costumes",
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Declarações do novo chanceler de Israel sobre Gaza, relações internacionais e restrições à imprensa."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1060,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise humanitária e diplomática decorrente do conflito em Gaza e restrições à imprensa.",
+    "causa": "Guerra e políticas de governos sucessivos de Israel contra o Hamas.",
+    "vitima": "Civis palestinos e jornalistas impedidos de acessar a região.",
+    "culpado": "Hamas e ações militares israelenses.",
+    "solucao": "Mudança na gestão diplomática e liberação de acesso à imprensa.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta as posições do governo israelense, do Hamas e da associação de imprensa sem viés sistêmico na apuração.",
+   "atores": [
+    {
+     "nome": "Yair Lapid",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Hamas",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Binyamin Netanyahu",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Yair Lapid",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 171,
+     "ultima": false
+    },
+    {
+     "rotulo": "Hamas",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": false
+    },
+    {
+     "rotulo": "Associação da Imprensa Estrangeira (FPA)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 102,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 51,
+    "direita": 171
+   },
+   "falas": 19,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9cfb8e164dc7",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
+   "titulo": "PF passa a exigir conta no gov.br para emissão de passaporte, inclusive de crianças; veja o que muda",
+   "veiculo": "g1",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "O texto relata mudança de procedimento administrativo da Polícia Federal para emissão de passaporte."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 379,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de modernização e segurança na emissão de passaportes",
+    "causa": "Processos manuais antigos e vulneráveis a fraudes",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Exigência de conta no gov.br para todos os solicitantes, inclusive crianças",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O texto é estritamente utilitário e descritivo sobre uma regra administrativa, aplicando-se independentemente de governos.",
+   "atores": [
+    {
+     "nome": "Polícia Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Polícia Federal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "12226bbb344e",
+   "url": "https://www.cnnbrasil.com.br/infra/bndes-aprova-r-4034-bilhoes-para-industria-em-4-anos-e-supera-meta-da-nib/",
+   "titulo": "BNDES aprova R$ 403,4 bilhões para indústria em 4 anos e supera meta da NIB",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda dados de financiamento do BNDES vinculados a uma política industrial do governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 409,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de estímulo à indústria nacional e inovação",
+    "causa": "Insuficiência histórica de investimentos de longo prazo no setor",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Crédito direcionado via BNDES alinhado à Nova Indústria Brasil",
+    "motor_moral": "progresso"
+   },
+   "teste_inversao": "O texto apresenta dados oficiais comparativos com períodos anteriores sem juízos de valor na voz da redação.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "BNDES",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "BNDES",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "91369a62ab7b",
+   "url": "https://www.infomoney.com.br/mercados/opep-mantem-previsoes-para-alta-da-oferta-de-petroleo-fora-da-opep-em-2026-e-2027-4/",
+   "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de previsões econômicas globais sobre o mercado de petróleo divulgadas pela Opep."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 170 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 170,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Incerteza sobre a oferta futura de petróleo no mercado internacional",
+    "causa": "Dinamica de produção de países fora da Opep+",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Monitoramento e relatórios periódicos da Opep",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto restringe-se a divulgar dados de um relatório internacional.",
+   "atores": [
+    {
+     "nome": "Opep",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Organização dos Países Exportadores de Petróleo (Opep)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fe3f5e51c843",
+   "url": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
+   "titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Apresenta projeções fiscais do mercado para as contas públicas do governo."
+   },
+   "estado": "ok",
+   "T": 2,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 470,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 1.63,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "LEXICO": 1.63
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Déficit nas contas públicas e crescimento da dívida",
+    "causa": "Desequilíbrio entre receitas e despesas federais, além do impacto dos juros",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Ajuste fiscal e monitoramento por indicadores macroeconômicos",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O uso de termos como 'rombo' reflete o viés conservador padrão na cobertura de contas públicas.",
+   "atores": [
+    {
+     "nome": "Ministério da Fazenda / SPE",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Mercado financeiro",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "SPE (Secretaria de Política Econômica) do Ministério da Fazenda",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "rombo",
+     "paragrafo": "P1",
+     "direcao": "direita",
+     "contribuicao": 1.63,
+     "explicacao": "Uso do termo com carga negativa 'rombo' pela redação para se referir ao déficit fiscal.",
+     "intensidade": 1,
+     "certeza": 0.5,
+     "eixo": "economico",
+     "ressalva": "Termo comum no jargão econômico brasileiro."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a22cfa84b9a6",
+   "url": "https://www.moneytimes.com.br/donald-trump-sugere-filha-como-embaixadora-na-onu-mas-ela-recusa-mlem/",
+   "titulo": "Donald Trump sugere filha como embaixadora na ONU, mas ela recusa",
+   "veiculo": "Money Times",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Reporta bastidores políticos envolvendo a família do presidente dos Estados Unidos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 215 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 83,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 215,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Preenchimento de cargo diplomático de alto escalão nos EUA",
+    "causa": "Saída de ocupantes anteriores do posto na ONU",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Recusa da indicação pela própria convidada",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata um fato de bastidor político internacional de forma direta e sem juízo de valor.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Ivanka Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ivanka Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4c6ac49ad2fa",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta",
+   "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-abre-placar-de-2-a-0-contra-adiamento-da-tra",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata de decisão de ministro do STF sobre regulação de transição de jornada de trabalho e ações judiciais de entidades empresariais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 486,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Contestação judicial sobre prazos e regras de transição para nova escala de trabalho.",
+    "causa": "Mudanças legislativas na jornada semanal introduzidas por emenda constitucional.",
+    "vitima": "Trabalhadores e empregadores buscando segurança jurídica.",
+    "culpado": "Nenhum atribuído.",
+    "solucao": "Decisão do STF mantendo o cronograma e estabelecendo critérios de compensação.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve de maneira neutra e factual uma decisão judicial e os argumentos de ambas as partes. Seria escrito da mesma forma independentemente do lado beneficiado.",
+   "atores": [
+    {
+     "nome": "Flávio Dino",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "CNC, CNI e sindicatos patronais",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 65,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "42be27d392b2",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/14/mercado-eleva-projecao-de-alta-do-ipca-de-2026-para-520percent-e-mantem-de-2027-em-532percent-aponta-focus.ghtml",
+   "titulo": "Mercado eleva projeção de alta do IPCA de 2026 para 5,20% e mantém de 2027 em 5,32%, aponta Focus",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "mercado-eleva-projecao-de-inflacao-para-5-20-em",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Apresenta dados macroeconômicos e projeções de mercado do relatório Focus do Banco Central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 258 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 258,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Expectativas de inflação e crescimento econômico.",
+    "causa": "Indicadores macroeconômicos e projeções de analistas de mercado.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Monitoramento e ajuste de expectativas pelo mercado financeiro.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo, baseado em dados estatísticos e projeções oficiais. A inversão de contexto não alteraria a forma da notícia.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "relatório Focus, do Banco Central (BC)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d681d540714c",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-anuncia-nomeacao-dos-sete-primeiros-cardeais-de-seu-pontificado.shtml",
+   "titulo": "Papa Leão 14 anuncia nomeação dos sete primeiros cardeais de seu pontificado",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "costumes",
+     "geral"
+    ],
+    "justificativa": "Trata de nomeações de cardeais pela Igreja Católica e geopolítica do Vaticano."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 619,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Renovação e composição do Colégio Cardinalício.",
+    "causa": "Decisões do pontificado sobre a liderança da Igreja Católica.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Nomeação de novos cardeais em consistório.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto reporta um anúncio oficial de caráter religioso e institucional sem juízos de valor. Seria redigido de forma idêntica.",
+   "atores": [
+    {
+     "nome": "Papa Leão 14",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "papa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f17d082c9bf7",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-da-puma-caem-mais-de-10-apos-alerta-de-maior-prejuizo-operacional/",
+   "titulo": "Ações da Puma caem mais de 10% após alerta de maior prejuízo operacional",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Reporta a queda de valor das ações de uma empresa privada no mercado financeiro devido a prejuízos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 171 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 171,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda acentuada no valor das ações da Puma.",
+    "causa": "Calote de parceiro de licenciamento e aumento de prejuízos operacionais.",
+    "vitima": "Acionistas da empresa.",
+    "culpado": "Parceiro de licenciamento norte-americano.",
+    "solucao": "Revisão de projeções financeiras.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de uma notícia de mercado puramente factual sobre oscilação de ações corporativas. A inversão não afetaria o tom.",
+   "atores": [
+    {
+     "nome": "Puma",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "analista da Metzler Felix Dennl",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a3d604543464",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/14/reino-unido-acusa-russia-ataque-cibernetico-infraestrutura-energetica.ghtml",
+   "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética e promete resposta; Kremlin nega",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Envolve acusações geopolíticas graves entre governos (Reino Unido e Rússia) sobre ataques cibernéticos e infraestrutura crítica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 557,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque cibernético contra a infraestrutura energética britânica.",
+    "causa": "Agressão estatal atribuída ao serviço de inteligência russo.",
+    "vitima": "Reino Unido e aliados.",
+    "culpado": "Rússia.",
+    "solucao": "Aplicação de sanções e repúdio diplomático em cúpula internacional.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta as acusações britânicas e inclui claramente a resposta e negação oficial do governo russo, mantendo o equilíbrio de versões.",
+   "atores": [
+    {
+     "nome": "Governo do Reino Unido",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Governo da Rússia",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "primeiro-ministro britânico, Andy Burnham",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 90,
+     "ultima": true
+    },
+    {
+     "rotulo": "embaixada russa em Londres / porta-voz do Kremlin, Dmitry Peskov",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 108
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "1af5d225a56b",
+   "url": "https://www.infomoney.com.br/politica/pgr-so-deve-concluir-analise-de-relatorios-da-pf-sobre-ministros-do-stf-em-2027/",
+   "titulo": "PGR só deve concluir análise de relatórios da PF sobre ministros do STF em 2027",
+   "veiculo": "InfoMoney",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda a análise de relatórios da PF envolvendo ministros do STF pela PGR."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 491,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Apuração de supostas relações de ministros do STF com ex-banqueiro.",
+    "causa": "Encaminhamento de relatórios da Polícia Federal à PGR.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum definido formalmente.",
+    "solucao": "Análise técnica pela PGR sobre a necessidade de inquéritos ou arquivamento.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto adota tom estritamente informativo e processual, sem viés partidário evidente, focando nos prazos e procedimentos da PGR.",
+   "atores": [
+    {
+     "nome": "PGR / Paulo Gonet",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Polícia Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Ministros do STF",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O GLOBO apurou",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "avaliadores na cúpula da PGR",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ed6f1c18cede",
+   "url": "https://www.moneytimes.com.br/wall-street-abertura-14-12-26-lils/",
+   "titulo": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Cobertura de mercados financeiros e decisões do Fed."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 438,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Trajetória da inflação e taxas de juros nos EUA.",
+    "causa": "Condições financeiras e inflação.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Possível aumento de juros pelo Fed.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de texto noticioso econômico padrão, sem juízos de valor ideológicos.",
+   "atores": [
+    {
+     "nome": "Alberto Musalem (Fed)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Alberto Musalem",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": false
+    },
+    {
+     "rotulo": "Chris Turner",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "03cc8ac54e97",
+   "url": "https://www.poder360.com.br/poder-economia/durigan-descarta-compra-do-brb-pela-caixa-economica-federal/",
+   "titulo": "Durigan descarta compra do BRB pela Caixa Econômica Federal",
+   "veiculo": "Poder360",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "fazenda-descarta-compra-do-banco-de-brasilia-pel",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de decisão do Ministério da Fazenda sobre o BRB e envio de proposta sobre supersalários."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 514,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise financeira do BRB e gastos elevados no serviço público.",
+    "causa": "Operações com o Banco Master e regras de remuneração pública.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum apontado diretamente.",
+    "solucao": "Discussão de alternativas sem federalização pela Caixa e envio de projeto sobre supersalários.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A matéria relata declarações oficiais e fatos legislativos sem tomar partido de atores políticos.",
+   "atores": [
+    {
+     "nome": "Dario Durigan (Fazenda)",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Celina Leão",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo Lula",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Dario Durigan",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 32,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 32,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "8c48630226a9",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20",
+   "titulo": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
+   "veiculo": "Agência Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-g20-comeca-em-miami-sob-tensao-comerci",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Cobertura da cúpula do G20 organizada pelos EUA e ações de Donald Trump."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1049,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensões geopolíticas e comerciais globais reunidas no G20.",
+    "causa": "Políticas tarifárias e conflitos internacionais (Rússia/Ucrânia).",
+    "vitima": "Ucrânia.",
+    "culpado": "Rússia.",
+    "solucao": "Diálogo diplomático e acordos comerciais na cúpula.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata criticamente e favoravelmente aspectos da atuação de Trump e posições de aliados e opositores com equilíbrio na apuração internacional.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Vladimir Putin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Volodymyr Zelenskiy",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 57,
+     "ultima": true
+    },
+    {
+     "rotulo": "Andy Burnham",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": false
+    },
+    {
+     "rotulo": "autoridade do governo alemão",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Josh Lipsky",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 57
+   },
+   "falas": 10,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a6f676c475e6",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/14/lula-chega-cpula-de-lderes-do-g20-em-miami-e-deve-ficar-a-trs-cadeiras-de-trump.ghtml",
+   "titulo": "Lula chega à cúpula de líderes do G20 em Miami e deve ficar a três cadeiras de Trump",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-g20-comeca-em-miami-sob-tensao-comerci",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Cobertura da participação do presidente Lula na cúpula do G20 em Miami e relações diplomáticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 622,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Divergências em agendas internacionais e posicionamento do Brasil no G20.",
+    "causa": "Diferenças de prioridades temáticas entre EUA e Brasil.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Negociações e discursos na cúpula.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto descreve os preparativos e a dinâmica protocolar da cúpula sem viés ideológico na voz da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "delegação brasileira",
+     "campo": "centro_esquerda",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "96c4dc67597c",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/ice-usa-papai-noel-de-ia-para-pressionar-imigrantes.shtml",
+   "titulo": "ICE usa Papai Noel de IA para pressionar imigrantes",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "costumes",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de políticas de imigração do governo dos EUA e do uso de comunicação governamental e IA."
+   },
+   "estado": "ok",
+   "T": -7,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "10 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 77,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 647,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -6.67,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": -6.67
+   },
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Uso de imagens de IA por agência de imigração para pressionar imigrantes.",
+    "causa": "Estratégia de comunicação do governo dos EUA para incentivar deportações voluntárias.",
+    "vitima": "Imigrantes em situação irregular.",
+    "culpado": "Governo dos Estados Unidos / ICE.",
+    "solucao": "Incentivos financeiros e repatriação voluntária.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o tom fosse neutro, a reportagem descreveria as postagens como estratégias de comunicação e campanhas públicas sem o uso de termos estigmatizantes pela redação.",
+   "atores": [
+    {
+     "nome": "Governo dos EUA (ICE / Donald Trump)",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "O perfil do ICE no X frequentemente usa memes para divulgar ações de repressão do departamento e fazer ameaças.",
+     "paragrafo": "P10",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "Utiliza o verbo de ação negativa 'fazer ameaças' na voz da redação para caracterizar a comunicação oficial.",
+     "intensidade": 2,
+     "certeza": 0.9,
+     "eixo": "costumes",
+     "desfavorece": "Governo dos EUA (ICE / Donald Trump)"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "386cdcfe6999",
+   "url": "https://www.cnnbrasil.com.br/internacional/kremlin-diz-que-putin-falara-ao-g20-mas-nao-sobre-a-ucrania/",
+   "titulo": "Kremlin diz que Putin falará ao G20, mas não sobre a Ucrânia",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Cobre declarações do Kremlin e a participação de líderes na Cúpula do G20."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 230 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 83,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 230,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensão geopolítica em torno da Cúpula do G20 e conflitos internacionais.",
+    "causa": "Guerras na Ucrânia e no Irã, e instabilidade política.",
+    "vitima": "Países em conflito",
+    "culpado": "Nenhum apontado diretamente pela redação",
+    "solucao": "Diálogo diplomático e cúpulas internacionais",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é estritamente descritivo e informativo, mantendo-se igual independentemente de viés ideológico.",
+   "atores": [
+    {
+     "nome": "Vladimir Putin / Kremlin",
+     "campo": "direita"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o porta-voz do Kremlin, Dmitry Peskov",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 2
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "O Kremlin informou, nesta segunda-feira (14), que o presidente russo, Vladimir Putin, fará um pronunciamento",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro ('informou').",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ebcb3a037825",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
+   "titulo": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Noticia acidente em mina de carvão na Índia e resposta governamental."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 345,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Explosão em mina de carvão com mortos e desaparecidos.",
+    "causa": "Acúmulo de gás perigoso.",
+    "vitima": "Trabalhadores da mina",
+    "culpado": "Possível negligência a ser investigada",
+    "solucao": "Esforços de resgate em grande escala e responsabilização",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Reportagem factual de acidente sem viés político.",
+   "atores": [
+    {
+     "nome": "Governo da Índia / Autoridades locais",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ponnambalam S, um funcionário do distrito de Paschim Bardhaman",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "disseram autoridades e a operadora do local nesta segunda-feira",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "cce1b30e584a",
+   "url": "https://www.infomoney.com.br/politica/mendonca-defende-codigo-de-conduta-apos-ministros-anteciparem-votos-em-julgamento/",
+   "titulo": "Mendonça defende código de conduta após ministros anteciparem votos em julgamento",
+   "veiculo": "InfoMoney",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-suspende-julgamento-sobre-veto-a-policiais-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Reportagem sobre conflito institucional no STF envolvendo código de conduta e investigações."
+   },
+   "estado": "ok",
+   "T": 6,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 620,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 6.27,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 6.27
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Atrito no STF sobre código de conduta e antecipação de votos.",
+    "causa": "Decisão do presidente da Corte de pautar o tema sem o aval da Comissão de Regimento.",
+    "vitima": "Gabinete de Mendonça / devido processo regimental",
+    "culpado": "Edson Fachin / Gilmar Mendes",
+    "solucao": "Retorno da proposta à Comissão de Regimento e votação com critérios formais",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o foco fosse invertido para a perspectiva da presidência do STF, o texto destacaria a necessidade de transparência e o avanço da maioria da Corte (4 a 1) sobre o tema.",
+   "atores": [
+    {
+     "nome": "André Mendonça",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Edson Fachin",
+     "campo": "centro"
+    },
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o ministro André Mendonça",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 121,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 121
+   },
+   "falas": 12,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O ministro André Mendonça, do Supremo Tribunal Federal, pediu nesta segunda-feira que a proposta de código de conduta e integridade para integrantes da Corte seja apresentada e votada em caráter de urgência.",
+     "paragrafo": "P2",
+     "direcao": "direita",
+     "contribuicao": 6.27,
+     "explicacao": "O texto dá forte ênfase às críticas e argumentos de André Mendonça contra a presidência da Corte, dedicando grande parte do espaço às suas falas e contestações.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "André Mendonça",
+     "desfavorece": "Edson Fachin",
+     "ressalva": "Trata-se de cobertura de manifestação de um ator institucional relevante em meio a um litígio interno."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "47e2dcb9a4a7",
+   "url": "https://www.moneytimes.com.br/durigan-diz-que-caminho-para-brb-nao-passa-por-compra-pela-caixa-ou-federalizacao-mlem/",
+   "titulo": "Durigan diz que caminho para BRB não passa por compra pela Caixa ou federalização",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "fazenda-descarta-compra-do-banco-de-brasilia-pel",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Discute decisões do Ministério da Fazenda sobre um banco controlado pelo Distrito Federal e repercussões de fraudes."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 219 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 219,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "LEXICO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise financeira e rombo em banco controlado pelo Distrito Federal (BRB).",
+    "causa": "Fraudes praticadas com o Banco Master.",
+    "vitima": "Contas públicas / BRB",
+    "culpado": "Envolvidos nas fraudes do Banco Master",
+    "solucao": "Negociação sem envolvimento de compra pela Caixa ou federalização",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "A notícia relata a posição do governo federal de forma direta e factual, aplicando-se de modo simétrico a qualquer gestor público em situação similar.",
+   "atores": [
+    {
+     "nome": "Dario Durigan",
+     "campo": "centro"
+    },
+    {
+     "nome": "Celina Leão",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o ministro da Fazenda, Dario Durigan",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 8,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "Essa movimentação é decorrente de um rombo bilionário após fraudes praticadas com o Banco Master.",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso do termo 'rombo bilionário', assinalado nos candidatos do dicionário, embora sustentado pelo dado de R$ 17 bilhões da Polícia Federal.",
+     "intensidade": 1,
+     "certeza": 0.5,
+     "eixo": "economico",
+     "ressalva": "O valor está respaldado por investigação oficial da Polícia Federal citada no mesmo parágrafo."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "adf2c9377c3b",
+   "url": "https://www.poder360.com.br/poder-justica/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux/",
+   "titulo": "Gabinete de Moraes se converteu em cartório e delegacia, diz Fux",
+   "veiculo": "Poder360",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-suspende-julgamento-sobre-veto-a-policiais-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de embate institucional e político no Supremo Tribunal Federal a respeito de inquéritos e regras para gabinetes."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 480,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Atuação de gabinetes de ministros do STF fora dos protocolos da Secretaria Judiciária.",
+    "causa": "Lacunas na redação atual do Regimento Interno da Corte.",
+    "vitima": "O sistema regular de controle e justiça do tribunal.",
+    "culpado": "A estrutura anterior do inquérito das fake news.",
+    "solucao": "Alteração regimental proposta para proibir policiais em gabinetes.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata declarações em julgamento formal de um ministro do STF com ampla contextualização de fontes oficiais, sem adjetivação própria da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Fux",
+     "campo": "centro"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Luiz Edson Fachin",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Fux",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 186,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a5100f961c0a",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+   "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+   "veiculo": "Agência Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cupula-do-g20-comeca-em-miami-sob-tensao-comerci",
+   "origem": "materia",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Aborda a participação do presidente Luiz Inácio Lula da Silva na cúpula do G20 e suas relações internacionais e comerciais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 572,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Divergências comerciais e diplomáticas na agenda internacional entre o Brasil e os EUA.",
+    "causa": "Resistências e divergências de políticas energéticas e tarifárias.",
+    "vitima": "Consenso internacional em cúpulas multilaterais.",
+    "culpado": "Resistência americana a acordos comerciais.",
+    "solucao": "Diálogo direto entre líderes e negociações bilaterais e trilaterais.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria relata a agenda presidencial com neutralidade descritiva, detalhando posições de ambos os governos envolvidos sem juízos de valor da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Xi Jinping",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 92,
+     "ultima": true
+    },
+    {
+     "rotulo": "Márcio Elias Rosa",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 94,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c1e8d0dea370",
+   "url": "https://valor.globo.com/mundo/noticia/2026/12/14/novo-governo-de-israel-abre-investigacao-sobre-falhas-em-ataques-de-7-de-outubro.ghtml",
+   "titulo": "Novo governo de Israel abre investigação sobre falhas em ataques de 7 de Outubro",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "governo-de-israel-aprova-inquerito-estatal-indep",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Trata da abertura de inquérito estatal independente sobre falhas de segurança no governo de Israel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 883,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Falhas graves de segurança nos ataques de 7 de outubro de 2023.",
+    "causa": "Decisões e políticas da liderança política e militar anterior em relação ao Hamas.",
+    "vitima": "Vítimas, reféns e famílias afetadas pelos ataques.",
+    "culpado": "Autoridades políticas e de segurança da época, incluindo o ex-premiê.",
+    "solucao": "Criação de comissão estatal de investigação independente.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta a decisão do governo e inclui o contraponto do partido de Benjamin Netanyahu com clareza e sem viés na narração.",
+   "atores": [
+    {
+     "nome": "Gadi Eisenkot",
+     "campo": "centro"
+    },
+    {
+     "nome": "Benjamin Netanyahu",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gadi Eisenkot",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 84,
+     "ultima": false
+    },
+    {
+     "rotulo": "Conselho de Outubro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 52,
+     "ultima": false
+    },
+    {
+     "rotulo": "Likud",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 25
+   },
+   "falas": 7,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9ed2e2f50967",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/australia-homenageia-vitimas-um-ano-apos-ataque-contra-celebracao-judaica.shtml",
+   "titulo": "Austrália homenageia vítimas um ano após ataque contra celebração judaica",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "costumes"
+    ],
+    "justificativa": "Aborda homenagem a vítimas de atentado terrorista e o debate político sobre antissemitismo e falhas de segurança."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 806,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque terrorista antissemita e falhas na proteção de cidadãos.",
+    "causa": "Radicalização extremista e vulnerabilidades na segurança pública.",
+    "vitima": "Vítimas do festival judaico em Bondi e seus familiares.",
+    "culpado": "Atiradores responsáveis pelo atentado.",
+    "solucao": "Medidas rígidas de controle de armas, leis antiterrorismo e combate ao antissemitismo.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria trata de um evento comemorativo e memorial com ampla cobertura de autoridades e testemunhas oculares sem desvios editoriais.",
+   "atores": [
+    {
+     "nome": "Tony Burke",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Richard Marles",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Anthony Albanese",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Alex Ryvchin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": false
+    },
+    {
+     "rotulo": "Tony Burke",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 10,
+     "ultima": false
+    },
+    {
+     "rotulo": "Richard Marles",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": false
+    },
+    {
+     "rotulo": "Anthony Albanese",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": false
+    },
+    {
+     "rotulo": "Steve Pratt",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 14,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "8ab99182edbb",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
+   "titulo": "Presidente da Comissão Europeia, Ursula von der Leyen, parabeniza novo premiê de Israel e sinaliza retomada das relações",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata da retomada de relações diplomáticas entre a União Europeia e Israel após mudança de governo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 266 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 91,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 266,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "R斷tura e tensões diplomáticas e propostas de sanções contra Israel.",
+    "causa": "Conflitos anteriores e crises na região.",
+    "vitima": "Parceria e cooperação econômica entre a Europa e Israel.",
+    "culpado": "Tensões geopolíticas passadas.",
+    "solucao": "Retomada do diálogo e retirada de propostas de sanções.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto reporta declarações institucionais de líderes internacionais com simetria e sem tom opinativo da redação.",
+   "atores": [
+    {
+     "nome": "Ursula von der Leyen",
+     "campo": "centro"
+    },
+    {
+     "nome": "Gadi Eisenkot",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ursula von der Leyen",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gabinete de Eisenkot",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9ee939c51c03",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-podem-realizar-ofensiva-para-encerrar-guerra-com-o-ira/",
+   "titulo": "Trump diz que EUA podem realizar ofensiva para “encerrar” guerra com o Irã",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "O texto relata declarações do presidente dos EUA sobre operações militares, conflito no Oriente Médio e tensões envolvendo o Irã."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 395,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Conflito militar e tensões geopolíticas envolvendo os EUA e o Irã.",
+    "causa": "Ações militares e sanções econômicas.",
+    "vitima": "Países da região afetados por ataques.",
+    "culpado": "Irã e grupos associados, segundo as declarações.",
+    "solucao": "Possíveis operações ofensivas ou pressões diplomáticas e militares.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata fatos e declarações oficiais de ambos os lados de forma descritiva, sem julgamentos de valor na voz da redação. Seria escrito da mesma forma independentemente de qual governo estivesse envolvido.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Irã",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Guarda Revolucionária do Irã",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 18
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4a67f5e77c00",
+   "url": "https://www.infomoney.com.br/economia/empresarios-veem-inflacao-maior-em-2026-2027-e-2028-e-pioram-previsoes-para-pib/",
+   "titulo": "Empresários veem inflação maior em 2026, 2027 e 2028 e pioram previsões para PIB",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "mercado-eleva-projecao-de-inflacao-para-5-20-em",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda projeções econômicas, inflação, PIB e os reflexos de emenda constitucional sobre o trabalho."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 308,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Deterioração das expectativas econômicas, com alta de inflação e queda do PIB.",
+    "causa": "Fatores econômicos gerais e impactos de nova legislação trabalhista.",
+    "vitima": "Empresas e economia nacional.",
+    "culpado": "Nenhum explicitado diretamente, mas associado a custos crescentes.",
+    "solucao": "Nenhuma apontada.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto apresenta dados de uma pesquisa oficial de mercado de forma neutra, citando estatísticas sem juízos de valor da redação.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Empresas consultadas",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "pesquisa publicada pela autoridade monetária",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "90b2cd85ea81",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/canada-e-india-acertam-acordo-comercial-com-reducao-de-tarifas-agricolas.shtml",
+   "titulo": "Canadá e Índia acertam acordo comercial com redução de tarifas agrícolas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-13",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de acordo comercial internacional e redução de tarifas entre Canadá e Índia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 748,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de diversificar o comércio devido a tarifas impostas pelos EUA.",
+    "causa": "Políticas tarifárias americanas.",
+    "vitima": "Exportadores de Canadá e Índia afetados por barreiras.",
+    "culpado": "Políticas protecionistas externas.",
+    "solucao": "Acordo comercial bilateral de redução de tarifas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata um acordo comercial internacional ouvindo autoridades de ambos os países envolvidos de maneira neutra e simétrica.",
+   "atores": [
+    {
+     "nome": "Canadá",
+     "campo": "centro"
+    },
+    {
+     "nome": "Índia",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "primeiro-ministro canadense, Mark Carney",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério do Comércio da Índia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro do Comércio da Índia, Piyush Goyal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro do Comércio Internacional do Canadá, Maninder Sidhu",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6223b4deaf10",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/india-e-canada-fecham-acordo-comercial-quais-os-efeitos-para-os-paises/",
+   "titulo": "Índia e Canadá fecham acordo comercial: Quais os efeitos para os países?",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Detalha os efeitos práticos e setoriais de um acordo comercial entre Índia e Canadá."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 545,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de diversificar mercados comerciais fora dos EUA.",
+    "causa": "Inprevisibilidade comercial e tarifas.",
+    "vitima": "Setores produtivos limitados por barreiras alfandegárias.",
+    "culpado": "Nenhum.",
+    "solucao": "Acordo comercial abrangente com eliminação de tarifas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto apresenta explicações detalhadas sobre os termos do tratado para ambas as nações com tom estritamente informativo.",
+   "atores": [
+    {
+     "nome": "Índia",
+     "campo": "centro"
+    },
+    {
+     "nome": "Canadá",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "comunicado indiano",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Global Trade Research Initiative (GTRI)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro do Comércio Internacional do Canadá, Maninder Sidhu",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "28998a291f42",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/14/dolar-hoje-volta-a-se-fortalecer-globalmente-no-brasil-moeda-vai-a-r-577.ghtml",
+   "titulo": "Dólar hoje volta a se fortalecer globalmente; no Brasil, moeda vai a R$ 5,77",
+   "veiculo": "Valor Econômico",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "dolar-sobe-a-r-5-77-e-renova-maximas-globais-com",
+   "origem": "materia",
+   "data_publicacao": "2026-12-14",
+   "analisado_em": "2026-12-14",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Relata o comportamento dos mercados financeiros, cotação do dólar e desempenho de índices bursáteis."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "9 critérios avaliados",
+    "texto com 273 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 273,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Volatilidade e alta do dólar frente a outras moedas.",
+    "causa": "Perspectiva de juros elevados nos Estados Unidos.",
+    "vitima": "Moedas e mercados emergentes.",
+    "culpado": "Nenhum.",
+    "solucao": "Dinâmica de mercado.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata dados de mercado financeiro de forma puramente técnica e descritiva.",
+   "atores": [
+    {
+     "nome": "Federal Reserve (Fed)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-14T16:20:35+00:00",
+   "provedor": "gemini_lite → gemini → sensenova",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest + sensenova-6.8-flash-lite",
+   "candidatos": 120,
+   "textos_curtos": 25,
+   "falhas": 1,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 85479,
+    "saida": 55510
+   },
+   "analises": [
+    "5276f3c8072a",
+    "ec29981709b2",
+    "95bef71a9419",
+    "7ec11acabedc",
+    "feed74a7c9ef",
+    "d9dc500424ce",
+    "de5aa71d57b8",
+    "35c0131ee738",
+    "f58af6ec6684",
+    "a7804435ae57",
+    "f4ce96987441",
+    "80a0b9807f58",
+    "50208371deb8",
+    "0448dc5ce0cd",
+    "32f9d9937f7d",
+    "1c002b7ae715",
+    "c604d0e20909",
+    "121fee32cfa6",
+    "e5ccf0f13551",
+    "e7aa5d3f5174",
+    "56bc23882e44",
+    "d34c1980c2b3",
+    "28efb69722d7",
+    "d23c6aec39ca",
+    "313a659a7408",
+    "62f55ca6a640",
+    "6b4eff74110f",
+    "d1f809d3a5be",
+    "f989d2fa1a16",
+    "9cfb8e164dc7",
+    "12226bbb344e",
+    "91369a62ab7b",
+    "fe3f5e51c843",
+    "a22cfa84b9a6",
+    "4c6ac49ad2fa",
+    "42be27d392b2",
+    "d681d540714c",
+    "f17d082c9bf7",
+    "a3d604543464",
+    "1af5d225a56b",
+    "ed6f1c18cede",
+    "03cc8ac54e97",
+    "8c48630226a9",
+    "a6f676c475e6",
+    "96c4dc67597c",
+    "386cdcfe6999",
+    "ebcb3a037825",
+    "cce1b30e584a",
+    "47e2dcb9a4a7",
+    "adf2c9377c3b",
+    "a5100f961c0a",
+    "c1e8d0dea370",
+    "9ed2e2f50967",
+    "8ab99182edbb",
+    "9ee939c51c03",
+    "4a67f5e77c00",
+    "90b2cd85ea81",
+    "6223b4deaf10",
+    "28998a291f42"
+   ]
+  }
+ ]
+}
