@@ -1,0 +1,3160 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-17",
+ "analises": [
+  {
+   "id": "ecc34a29851f",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/16/febraban-diz-que-projeto-aprovado-na-camara-enfraquece-combate-ao-crime-organizado.ghtml",
+   "titulo": "Febraban diz que projeto aprovado na Câmara enfraquece combate ao crime organizado",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "camara-aprova-multa-a-bancos-que-negarem-servico",
+   "origem": "materia",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "O texto aborda a crítica de uma grande entidade bancária a um projeto de lei aprovado na Câmara que protege políticos investigados."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 239 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 67,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 239,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aprovação de projeto de lei que obriga bancos a manterem contas de investigados.",
+    "causa": "Articulação de parlamentares na Câmara dos Deputados.",
+    "vitima": "O sistema financeiro e o combate à lavagem de dinheiro.",
+    "culpado": "Deputados federais que apoiaram o dispositivo.",
+    "solucao": "Supressão do dispositivo nos moldes do texto do Senado.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto seria escrito da mesma forma se os papéis estivessem invertidos, pois relata uma manifestação institucional com fatos objetivos.",
+   "atores": [
+    {
+     "nome": "Febraban",
+     "campo": "centro"
+    },
+    {
+     "nome": "Elmar Nascimento",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Dani Cunha",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "A Federação Brasileira de Bancos (Febraban)",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 73,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "A Federação Brasileira de Bancos (Febraban) afirmou ver com muita preocupação",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro para relatar a posição da entidade.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "favorece": "Febraban"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c90a7804f574",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/estatuto-do-aprendiz-e-aprovado-no-congresso-com-excecoes-para-agro-transporte-e-seguranca.shtml",
+   "titulo": "Estatuto do Aprendiz é aprovado no Congresso com exceções para agro, transporte e segurança",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Trata da aprovação legislativa de novas regras para o Estatuto do Aprendiz com impacto em setores produtivos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 777,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impacto de exceções no Estatuto do Aprendiz sobre a empregabilidade jovem.",
+    "causa": "Pressão de setores produtivos e emendas parlamentares.",
+    "vitima": "Jovens aprendizes que podem perder vagas.",
+    "culpado": "Setores produtivos e parlamentares favoráveis às exceções.",
+    "solucao": "Aprovação do texto final conciliando prazos e multas.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto manteria a estrutura, pois relata os dados e as posições de sindicatos e entidades patronais de forma equilibrada.",
+   "atores": [
+    {
+     "nome": "Tereza Cristina",
+     "campo": "direita"
+    },
+    {
+     "nome": "Sinait",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Sinait (Sindicato Nacional dos Auditores do Trabalho)",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Humberto Casagrande",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "d61dc9a08a46",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml",
+   "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
+   "veiculo": "g1",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Relata o processo de impeachment da vice-presidente das Filipinas e o julgamento internacional de seu pai."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 450,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Acusações de corrupção e crimes contra a humanidade envolvendo autoridades filipinas.",
+    "causa": "Atuação de clã político em desrespeito às leis e normas institucionais.",
+    "vitima": "Povo filipino.",
+    "culpado": "Sara Duterte e Rodrigo Duterte.",
+    "solucao": "Aplicação de sanções institucionais e julgamento internacional.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto seria escrito da mesma forma, pois relata fatos internacionais documentados com direito de resposta de todas as partes citadas.",
+   "atores": [
+    {
+     "nome": "Sara Duterte",
+     "campo": "direita"
+    },
+    {
+     "nome": "Ferdinand Marcos",
+     "campo": "centro"
+    },
+    {
+     "nome": "Rodrigo Duterte",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "advogado",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 7,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ferdinand Marcos",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 32,
+     "ultima": false
+    },
+    {
+     "rotulo": "Rodrigo Duterte",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "Nazhat Shameem Khan",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 18
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "o presidente filipino, Ferdinand Marcos, se pronunciou",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Utiliza verbos neutros para relatar manifestações oficiais.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "2f1442fa7ddc",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/samsung-vai-investir-us-133-bi-em-chips-no-texas-e-construir-mais-fabricas/",
+   "titulo": "Samsung vai investir US$ 133 bi em chips no Texas e construir mais fábricas",
+   "veiculo": "CNN Brasil",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de investimentos de multinacional e de negociações geopolíticas e comerciais envolvendo EUA e Coreia do Sul."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 525,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Disputa sobre participação estatal em empresa privada de tecnologia.",
+    "causa": "Pressão do governo norte-americano por controle e produção local.",
+    "vitima": "Autonomia corporativa de empresas estrangeiras.",
+    "culpado": "Governo dos EUA (segundo reportagem citada).",
+    "solucao": "Desmentidos oficiais e novos anúncios de investimentos voluntários.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "O texto manteria o mesmo formato, pois expõe tanto a notícia veiculada quanto o desmentido formal das autoridades envolvidas.",
+   "atores": [
+    {
+     "nome": "Samsung Electronics",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Howard Lutnick",
+     "campo": "direita"
+    },
+    {
+     "nome": "Lee Jae Myung",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Financial Times",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Howard Lutnick",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 1,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 1
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "e3c5422db5b8",
+   "url": "https://www.moneytimes.com.br/fundo-imobiliario-vende-agencia-do-banco-do-brasil-bbas3-por-r-32-milhoes-ifix-cai-igdl/",
+   "titulo": "Fundo imobiliário vende agência do Banco do Brasil (BBAS3) por R$ 32 milhões; IFIX cai",
+   "veiculo": "Money Times",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre transação imobiliária de fundo de investimento e desempenho de índice de mercado financeiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 342,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Alocação de ativos e variação de indicadores do mercado imobiliário.",
+    "causa": "Dinâmica de mercado e estratégias de reciclagem de portfólio.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Transações comerciais.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto seria idêntico, pois consiste puramente na divulgação de fatos e indicadores econômicos.",
+   "atores": [
+    {
+     "nome": "Tivio Renda",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Banco do Brasil",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "gestão do FII",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "o IFIX, principal índice da classe na B3, encerrou a quarta-feira (16) aos 3.453,31 pontos, com queda de 0,52%.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados de mercado financeiro com fontes e temporalidade claras.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "4bb6d7a59116",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
+   "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "temporais-no-sudeste-deixam-mortos-paralisam-via",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto estritamente factual e de serviço/defesa civil sobre estragos, alagamentos e pessoas desalojadas pelas chuvas no estado de São Paulo, sem disputa político-partidária ou ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 336,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Chuvas intensas provocam alagamentos, desabamentos e desalojamento de mais de 2,1 mil pessoas em SP.",
+    "causa": "Precipitações meteorológicas severas no estado.",
+    "vitima": "População afetada pelas chuvas e enchentes.",
+    "culpado": "nenhum",
+    "solucao": "Atendimento e abrigo pela Defesa Civil, prefeituras e bombeiros.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Por se tratar de cobertura puramente factual de desastre natural e serviço à população, não há polarização partidária passível de inversão.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fae9995148f5",
+   "url": "https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas",
+   "titulo": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas",
+   "veiculo": "Agência Câmara",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata da aprovação de projeto legislativo de reformulação do Código de Trânsito Brasileiro pela Câmara dos Deputados."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 907,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Reformulação necessária das regras de trânsito, formação de condutores e circulação de novos veículos.",
+    "causa": "Desatualização das normas vigentes e reação a resoluções infralegais do Contran.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Aprovação de projeto de lei que permite jovens dirigirem com acompanhante, altera regras de autoescolas e regula veículos autopropelidos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto tem caráter descritivo institucional (Agência Câmara), detalhando pontos do projeto de lei aprovado sem viés ideológico identificável.",
+   "atores": [
+    {
+     "nome": "Câmara dos Deputados / Aureo Ribeiro",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Aureo Ribeiro",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "bedeb27ca6f3",
+   "url": "https://www.suno.com.br/noticias/b3sa3-cade-aprova-termo-compromisso-cessacao/",
+   "titulo": "B3SA3: Cade aprova Termo de Compromisso de Cessação com a B3",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Notícia corporativa e regulatória sobre homologação de Termo de Compromisso de Cessação entre o Cade e a B3."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 302,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Processo administrativo investigando supostas práticas anticoncorrenciais no mercado de registro e depósito.",
+    "causa": "Práticas e precificação no mercado de balcão e custódia da B3.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Celebração de Termo de Compromisso de Cessação (TCC) sem reconhecimento de culpa ou multa.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata fatos administrativos a partir de fatos relevantes e decisões regulatórias, sem adoção de viés partidário ou valorativo.",
+   "atores": [
+    {
+     "nome": "B3",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Cade",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "André Veiga Milanez",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "47a303fba152",
+   "url": "https://www.seudinheiro.com/2026/empresas/motiva-motv3-libera-r-279-milhoes-aos-acionistas-em-meio-a-crise-com-o-governo-de-sp/",
+   "titulo": "Motiva (MOTV3) libera R$ 279 milhões aos acionistas em meio à crise com o governo de SP",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a relação entre concessionária de serviços públicos (Motiva/ViaMobilidade), o governo estadual de São Paulo que decretou intervenção e a reação do mercado financeiro."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 905,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -2.94,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": -2.94
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise operacional e intervenção do governo de SP em concessão ferroviária paralelamente à remuneração de acionistas.",
+    "causa": "Falhas no fornecimento de energia e manutenção nas linhas 8 e 9.",
+    "vitima": "Passageiros que enfrentaram interrupções no serviço ferroviário.",
+    "culpado": "Motiva / ViaMobilidade pelos problemas na prestação do serviço.",
+    "solucao": "Intervenção governamental e revisão contratual/de custos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o veículo adotasse um enquadramento puramente financeiro, o anúncio de proventos seria tratado isoladamente sem o contraste direto no título com a intervenção governamental.",
+   "atores": [
+    {
+     "nome": "Governo do Estado de São Paulo",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Motiva (antiga CCR) / ViaMobilidade",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "analistas do Citi",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": true
+    },
+    {
+     "rotulo": "Gabriel Uarian, analista-chefe da Cultura Capital",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Motiva (MOTV3) libera R$ 279 milhões aos acionistas em meio à crise com o governo de SP",
+     "paragrafo": "P0",
+     "direcao": "esquerda",
+     "contribuicao": -2.94,
+     "explicacao": "Contrasta no título a distribuição de proventos aos acionistas com a intervenção pública decorrente de falhas no serviço ferroviário.",
+     "intensidade": 1,
+     "certeza": 0.75,
+     "eixo": "economico",
+     "desfavorece": "Motiva (antiga CCR) / ViaMobilidade",
+     "ressalva": "O contraste é factual, pois ambos os fatos ocorreram na mesma semana com repercussão no preço das ações."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f424453fd21d",
+   "url": "https://oeco.org.br/salada-verde/ibama-e-icmbio-poderao-nomear-mais-539-aprovados-em-concursos-publicos/",
+   "titulo": "Ibama e ICMBio poderão nomear mais 539 aprovados em concursos públicos",
+   "veiculo": "((o))eco",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata da publicação de decreto do Executivo federal autorizando nomeações de excedentes de concursos públicos para órgãos ambientais (Ibama e ICMBio)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 487,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Déficit de pessoal em órgãos de fiscalização e preservação ambiental.",
+    "causa": "Histórico de vagas em aberto e aposentadorias nos órgãos federais ambientais.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Decreto presidencial autorizando convocação de excedentes de concursos públicos.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A cobertura informa detalhadamente os dados do ato oficial sem adjetivação ou emissão de juízos de valor pela redação.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Ibama e ICMBio",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Decreto nº 13.208",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ee158e4b1671",
+   "url": "https://www.infomoney.com.br/mundo/painel-da-omc-examinara-tarifas-adicionais-dos-eua-sobre-produtos-brasileiros/",
+   "titulo": "Painel da OMC examinará tarifas adicionais dos EUA sobre produtos brasileiros",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "omc-aceita-queixa-do-brasil-e-abre-painel-contra",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Disputa comercial e tarifária internacional entre o governo dos EUA e o governo do Brasil no âmbito da OMC."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 242 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 242,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Imposição de tarifas unilaterais adicionais pelos EUA sobre produtos brasileiros.",
+    "causa": "Acusações norte-americanas de práticas comerciais desleais e alegações sobre trabalho forçado.",
+    "vitima": "Exportadores brasileiros e o sistema de comércio multilateral da OMC.",
+    "culpado": "Governo norte-americano de Donald Trump por impor tarifas unilaterais.",
+    "solucao": "Julgamento da controvérsia por painel do Órgão de Solução de Controvérsias da OMC.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o governo dos EUA fosse de esquerda e o do Brasil de direita, a matéria manteria o mesmo formato estritamente diplomático e factual ao reportar a abertura de painel na OMC.",
+   "atores": [
+    {
+     "nome": "Governo do Brasil",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Governo dos EUA (Donald Trump)",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridade comercial com sede em Genebra",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "governo brasileiro",
+     "campo": "centro_esquerda",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Os EUA",
+     "campo": "direita",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O Brasil afirmou que as medidas dos EUA são incompatíveis com as regras comerciais",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta a posição e os argumentos do governo brasileiro e, em seguida (P9), a resposta e justificativa do governo dos EUA.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "7a7d8dad6289",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/17/fundo-amazonia-quadruplica-aprovacoes-desde-retomada-e-amplia-foco-em-politicas-estruturantes.ghtml",
+   "titulo": "Fundo Amazônia quadruplica aprovações desde retomada e amplia foco em políticas estruturantes",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Balanço de investimentos públicos do Fundo Amazônia, gerido pelo BNDES e MMA sob a gestão Lula."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 827,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -3.33,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -3.33
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desmatamento e incêndios criminosos na Amazônia e em outros biomas.",
+    "causa": "Ação de grileiros e redes criminosas de degradação ambiental.",
+    "vitima": "Biomas brasileiros e populações amazônicas.",
+    "culpado": "Criminosos ambientais e grileiros de terras públicas.",
+    "solucao": "Fortalecimento do Fundo Amazônia, aumento de recursos e integração de políticas públicas de fiscalização e bioeconomia.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o fundo pertencesse a um governo de direita com resultados positivos, o veículo tenderia a buscar mais analistas independentes para verificar o grau efetivo de desembolso dos recursos.",
+   "atores": [
+    {
+     "nome": "Governo Lula / BNDES / Ministério do Meio Ambiente",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "diretora socioambiental do BNDES, Tereza Campello",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 49,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro do Meio Ambiente e Mudança do Clima, João Paulo Capobianco",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 44,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente do BNDES, Aloizio Mercadante",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 28,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ines Marques, conselheira de Clima e Floresta da Embaixada da Noruega",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 7,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 121,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo o BNDES, cerca de 60% de tudo o que foi realizado pelo fundo em seus 18 anos ocorreu nos últimos quatro anos.",
+     "paragrafo": "P3",
+     "direcao": "esquerda",
+     "contribuicao": -3.33,
+     "explicacao": "A reportagem reproduz exclusivamente fontes governamentais e institucionais ligadas à gestão atual do fundo sem consultar analistas independentes ou vozes com críticas à execução orçamentária.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Governo Lula / BNDES / Ministério do Meio Ambiente",
+     "ressalva": "Trata-se de cobertura de balanço oficial divulgado durante reunião anual do Comitê Orientador."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "b6f9fa754b96",
+   "url": "https://www.poder360.com.br/poder-internacional/argentina-muda-regras-eleitorais-a-menos-de-1-ano-do-pleito/",
+   "titulo": "Argentina muda regras eleitorais a menos de 1 ano do pleito",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Reforma das regras eleitorais aprovada pelo Congresso da Argentina sob o governo Javier Milei."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 456,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Alteração nas regras eleitorais argentinas a menos de um ano das eleições presidenciais de 2027.",
+    "causa": "Iniciativa do governo Milei para suspender prévias, instituir ficha limpa e restringir debates.",
+    "vitima": "Partidos com regras internas dependentes das Paso ou os cofres públicos com os custos das primárias, dependendo do lado.",
+    "culpado": "O governo Milei segundo a oposição; os custos das prévias segundo o governo.",
+    "solucao": "Aprovação da legislação pelo Congresso Nacional argentino.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o governo fosse de esquerda aprovando a suspensão de prévias antes do pleito, a redação utilizaria a mesma estrutura informativa para elencar as medidas e os argumentos de situação e oposição.",
+   "atores": [
+    {
+     "nome": "Javier Milei e aliados",
+     "campo": "direita"
+    },
+    {
+     "nome": "Oposição peronista",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "aliados de Milei",
+     "campo": "direita",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Parlamentares da oposição, sobretudo ligados ao peronismo",
+     "campo": "centro_esquerda",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Durante a tramitação da proposta, aliados de Milei defenderam que a suspensão das primárias reduzirá os gastos públicos com a organização das eleições. Parlamentares da oposição, sobretudo ligados ao peronismo, criticaram a alteração das…",
+     "paragrafo": "P16",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta de forma simétrica a justificativa dos apoiadores da proposta e as críticas da oposição.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "6f1edb56c4c0",
+   "url": "https://climainfo.org.br/2026/12/16/fundo-amazonia-financia-producao-sustentavel-e-protecao-ambiental/",
+   "titulo": "Fundo Amazônia financia produção sustentável e proteção ambiental",
+   "veiculo": "ClimaInfo",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Destinação de recursos do Fundo Amazônia e parcerias com o governo federal para projetos produtivos comunitários."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 654,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Gargalos históricos de infraestrutura e mercado que limitam a geração de renda das populações amazônicas.",
+    "causa": "Dificuldades de logística, processamento e comercialização da sociobiodiversidade.",
+    "vitima": "Comunidades tradicionais, povos indígenas e assentados da reforma agrária.",
+    "culpado": "Falta de investimentos históricos adequados às realidades locais.",
+    "solucao": "Financiamento de agroindústrias comunitárias e logística sustentável pelo edital Florestas e Comunidades.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria é de natureza técnica e informativa de fomento econômico; mudando governos, a descrição dos editais manteria teor similar.",
+   "atores": [
+    {
+     "nome": "Governo Lula / BNDES / CONAB / MMA",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Carina Pimenta, secretária nacional de Bioeconomia do Ministério do Meio Ambiente e…",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 53,
+     "ultima": true
+    },
+    {
+     "rotulo": "Brasil 247",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Valor",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 53,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Os 40 projetos selecionados têm valores individuais entre R$ 500 mil e R$ 2,5 milhões, sendo que o investimento médio por projeto ficou próximo de R$ 2 milhões.",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação contextualizada e detalhada de valores médios, totais e quantidades de beneficiários.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3d384421123a",
+   "url": "https://neofeed.com.br/economia/apos-dois-leiloes-ceara-atrai-r-4-bilhoes-para-saneamento-pouco-mais-da-metade-do-previsto/",
+   "titulo": "Após dois leilões, Ceará atrai R$ 4 bilhões para saneamento (pouco mais da metade do previsto)",
+   "veiculo": "NeoFeed",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "consorcios-jangadeiro-e-carnauba-vencem-leilao-d",
+   "origem": "materia",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Leilão de saneamento da estatal cearense Cagece, marcos de PPPs e apetite de investimento privado em infraestrutura."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 948,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dois blocos de concessão de esgotamento sanitário ficaram novamente sem compradores no Ceará.",
+    "causa": "Juros altos, concentração de mercado, dispersão geográfica e menor renda nos municípios do interior.",
+    "vitima": "População dos municípios interioranos sem acesso à universalização do esgoto.",
+    "culpado": "Incertezas financeiras e viabilidade econômica dos blocos mais afastados.",
+    "solucao": "Revisão dos editais e diálogo da estatal com operadores para viabilizar novos leilões.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A matéria é jornalismo econômico padrão; o tratamento analítico dos entraves de mercado e dos lotes desertos seria idêntico em qualquer estado da federação.",
+   "atores": [
+    {
+     "nome": "Cagece / Governo do Ceará",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Empresas privadas e consórcios vencedores",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Neuri Freitas, presidente da Cagece",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": false
+    },
+    {
+     "rotulo": "Carlos Lebelein, especialista em infraestrutura e líder da área de regulação e avaliação…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": false
+    },
+    {
+     "rotulo": "Marcelo Lagnado, sócio da Garín Partners",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Márcio Tanajura, diretor de concessões da Hydrosistem Engenharia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "a estatal conseguiu assegurar nas duas rodadas quase R$ 4 bilhões dos R$ 7,4 bilhões previstos para universalizar a coleta e o tratamento de esgoto",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto oferece números precisos, contextualiza o percentual arrematado frente à meta original e expõe tanto os resultados positivos quanto os blocos desertos.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "433dc035b1e9",
+   "url": "https://www.camara.leg.br/noticias/1330829-camara-aprova-projeto-que-regulamenta-a-profissao-de-brigadista-florestal",
+   "titulo": "Câmara aprova projeto que regulamenta a profissão de brigadista florestal",
+   "veiculo": "Agência Câmara",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata de aprovação legislativa pela Câmara dos Deputados regulamentando a profissão de brigadista florestal e estabelecendo direitos trabalhistas e previdenciários."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 448,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ausência de regulamentação e proteção legal aos brigadistas florestais em meio ao aumento de queimadas e eventos climáticos.",
+    "causa": "Legislação anterior focada apenas em bombeiros civis urbanos e falta de regras trabalhistas específicas.",
+    "vitima": "Brigadistas florestais e o meio ambiente afetado por queimadas.",
+    "culpado": "Vazio regulatório e agravamento dos eventos climáticos extremos.",
+    "solucao": "Aprovação de projeto de lei regulamentando a carreira com direitos, equipamentos e proteção securitária e médica.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Por se tratar de cobertura institucional sobre a aprovação de uma pauta amplamente consensual na Câmara, a estrutura e o tom seriam mantidos independentemente do posicionamento ideológico dos parlamentares.",
+   "atores": [
+    {
+     "nome": "Airton Faleiro",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Célia Xakriabá",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Marina Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Pedro Aihara",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "relator, deputado Airton Faleiro (PT-PA)",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 53,
+     "ultima": false
+    },
+    {
+     "rotulo": "A deputada Célia Xakriabá",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    },
+    {
+     "rotulo": "A deputada Marina Silva",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": true
+    },
+    {
+     "rotulo": "deputado Pedro Aihara (PP-MG)",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 107,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Para o deputado Pedro Aihara (PP-MG), graças ao trabalho heroico de brigadistas os danos das queimadas no Pará são minimizados.",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria cita tanto parlamentares de partidos de esquerda (PT, PSOL) quanto de centro-direita (PP) em apoio consensual ao projeto.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "7980fce01552",
+   "url": "https://www.moneytimes.com.br/porto-seguro-pssa3-recebe-aporte-de-r-462-milhoes-do-ifc-lmrs/",
+   "titulo": "Porto Seguro (PSSA3) recebe aporte de R$ 462 milhões do IFC",
+   "veiculo": "Money Times",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto estritamente de negócios e finanças corporativas cobrindo aporte financeiro internacional em subsidiária de seguradora privada."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 300,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum debate político em disputa.",
+    "causa": "Nenhum.",
+    "vitima": "Nenhum.",
+    "culpado": "Nenhum.",
+    "solucao": "Nenhum.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica por ausência de disputa política.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a6200fac7975",
+   "url": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
+   "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre operação de venda de imóvel por fundo imobiliário envolvendo agência do Banco do Brasil, citando o momento operacional do banco estatal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 807,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Exposição concentrada de fundo imobiliário a estatal enfrentando aumento de inadimplência e desafios no agronegócio.",
+    "causa": "Queda no lucro do Banco do Brasil e inadimplência no crédito rural.",
+    "vitima": "Cotistas do fundo imobiliário.",
+    "culpado": "Cenário adverso de crédito do Banco do Brasil.",
+    "solucao": "Venda pontual de ativo com apuração de lucro para cotistas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A análise sobre a saúde financeira do inquilino bancário decorre de métricas convencionais do mercado de fundos imobiliários e seria formulada de modo similar para qualquer instituição.",
+   "atores": [
+    {
+     "nome": "Banco do Brasil",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "fato relevante",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "gestores do TVRI11",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "reportou lucro líquido de R$ 1,3 bilhão, uma queda anual de 66,5% e um número abaixo das expectativas dos analistas.",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dado oficial contextualizado com período e base de comparação em matéria sobre análise financeira.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "75a913581a12",
+   "url": "https://www.suno.com.br/noticias/ibovespa-dezembro-alta-csn-americanas/",
+   "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12%",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Fechamento diário de mercado financeiro (Bolsa de Valores), com referências marginais à política monetária externa e votação do Orçamento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 475,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Oscilações de curto prazo do índice acionário em meio a incertezas fiscais e macroeconômicas.",
+    "causa": "Desaceleração externa, política monetária e menor liquidez de fim de ano.",
+    "vitima": "Investidores.",
+    "culpado": "Nenhum especificamente.",
+    "solucao": "Recuperação de setores chave como bancos e tecnologia.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto factual padrão de giro de mercado financeiro sem direcionamento ideológico partidário.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "00b19440d4d7",
+   "url": "https://www.infomoney.com.br/politica/dino-devolve-para-julgamento-processo-sobre-abertura-de-investigacao-contra-moraes/",
+   "titulo": "Dino devolve para julgamento processo sobre abertura de investigação contra Moraes",
+   "veiculo": "InfoMoney",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "dino-libera-acao-sobre-vorcaro-e-moraes-e-fachin",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Reportagem sobre conflito interno no STF envolvendo ministros Alexandre de Moraes, Flávio Dino, André Mendonça, Dias Toffoli e Nunes Marques em apuração de supostas irregularidades com banco."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 390,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise institucional no Supremo Tribunal Federal decorrente de suspeitas de conduta imprópria e conflito de interesses de magistrados com instituição financeira.",
+    "causa": "Relações mantidas entre ministros e o banqueiro Daniel Vorcaro reveladas em investigações.",
+    "vitima": "A credibilidade da mais alta corte de Justiça do país.",
+    "culpado": "Ministros sob suspeita e as disputas internas corporativas.",
+    "solucao": "Julgamento em plenário sobre abertura de procedimentos de apuração.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o ministro foco do pedido de vista fosse outro, o tom descritivo e a listagem das acusações da PF contra ministros de ambas as alas do tribunal permaneceriam os mesmos.",
+   "atores": [
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Flávio Dino",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "direita"
+    },
+    {
+     "nome": "Dias Toffoli",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Kassio Nunes Marques",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Relatório tornado público por André Mendonça",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "relatórios da Polícia Federal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Em dezembro, a Polícia Federal apresentou à Presidência do STF relatórios em que aponta indícios de crimes de Moraes, Dias Toffoli e Kassio Nunes Marques",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto detalha suspeitas tanto contra ministros vistos como mais próximos ao governo petista (Moraes, Toffoli) quanto ministro indicado por Bolsonaro (Nunes Marques), mantendo simetria nas imputações.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a22c66cabfd2",
+   "url": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/",
+   "titulo": "Senado aprova adiar cobrança de IBS e CBS sobre produtos do agro",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "senado-aprova-adiamento-de-ibs-e-cbs-no-agronego",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de aprovação de projeto de lei complementar no Senado sobre tributação do setor agropecuário."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 398,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Carga tributária no ato da venda para produtos agropecuários in natura",
+    "causa": "Exigência de pagamento de imposto sem diferimento prévio",
+    "vitima": "Produtores rurais e cadeia do agro",
+    "culpado": "Regra tributária anterior sem diferimento amplo",
+    "solucao": "Aprovação de projeto permitindo diferimento de IBS e CBS",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O texto manteria a mesma estrutura formal caso se tratasse de um projeto de diferimento para outro setor industrial.",
+   "atores": [
+    {
+     "nome": "Jayme Campos",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Wellington Fagundes",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Campos",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Wellington Fagundes",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Segundo Campos, a proposta não causará qualquer prejuízo",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo neutro de atribuição para apresentar a tese do autor do projeto.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico",
+     "favorece": "Jayme Campos"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "9aec4c8d1dfb",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/aps-validao-da-dosimetria-pelo-stf-defesa-pede-reduo-de-pena-de-jair-bolsonaro.ghtml",
+   "titulo": "Após validação da dosimetria pelo STF, defesa pede redução de pena de Jair Bolsonaro",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "defesa-de-jair-bolsonaro-pede-ao-stf-reducao-de",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Reporta pedido da defesa de Jair Bolsonaro ao STF para redução de pena com base na Lei da Dosimetria."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 414,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Condenação de ex-presidente e definição do tempo de pena",
+    "causa": "Participação em trama golpista julgada pelo STF",
+    "vitima": "Ordem democrática e o próprio condenado (segundo a defesa)",
+    "culpado": "Jair Bolsonaro (segundo a condenação)",
+    "solucao": "Redimensionamento da pena com base na nova Lei da Dosimetria",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto adota tom factual e relata o pedido jurídico com base em fatos processuais consolidados.",
+   "atores": [
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "STF",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "advogado Paulo Cunha Bueno",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 41
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "escreveu o advogado Paulo Cunha Bueno",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro ('escreveu') para introduzir a manifestação da defesa.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fe0e7d7bdab5",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/nome-de-ministro-dos-transportes-ganha-forca-para-vaga-de-no-2-de-trabuco.shtml",
+   "titulo": "Nome de ministro dos Transportes ganha força para vaga de nº 2 de Trabuco",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Informa sobre sondagens e formação da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 72,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 702,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Montagem da equipe econômica do novo governo",
+    "causa": "Transição de gestão na pasta da Fazenda",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Sondagem e nomeação de quadros técnicos",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O tratamento de bastidores seria idêntico para qualquer outro ministério ou equipe de transição.",
+   "atores": [
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "George Santoro",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Um interlocutor do futuro chefe da Fazenda",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "de acordo com pessoas próximas ao futuro chefe da equipe econômica",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de fontes reservadas para antecipar bastidores de nomeações, prática comum no jornalismo político.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico",
+     "ressalva": "Comum em reportagens de bastidor."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c418fdc22f95",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/facebook-e-instagram-lancam-funcoes-para-limitar-tempo-de-uso-de-adolescentes-nos-eua.ghtml",
+   "titulo": "Facebook e Instagram lançam funções para limitar tempo de uso de adolescentes após acordo judicial nos EUA",
+   "veiculo": "g1",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "costumes",
+     "instituicoes"
+    ],
+    "justificativa": "Reporta lançamento de funções de controle de tempo de uso para adolescentes por redes sociais após acordo judicial nos EUA."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "10 critérios avaliados",
+    "texto com 238 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 238,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -3.33,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": -3.33
+   },
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Dependência digital e impactos de telas em jovens",
+    "causa": "Práticas de plataformas de redes sociais e uso excessivo",
+    "vitima": "Adolescentes e menores de idade",
+    "culpado": "Plataformas de redes sociais",
+    "solucao": "Implementação de alertas e limites de tempo de uso",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A notícia sobre acordos judiciais e regulação de plataformas seria redigida da mesma forma para qualquer big tech.",
+   "atores": [
+    {
+     "nome": "Meta",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "acusando-a de adotar práticas enganosas",
+     "paragrafo": "P7",
+     "direcao": "esquerda",
+     "contribuicao": -3.33,
+     "explicacao": "Relata a acusação formal de procuradores contra a empresa sem emitir juízo próprio da redação.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "desfavorece": "Meta"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0719cce76958",
+   "url": "https://www.cnnbrasil.com.br/politica/ministro-dos-transportes-e-cotado-para-equipe-de-trabuco-na-fazenda/",
+   "titulo": "Ministro dos Transportes é cotado para equipe de Trabuco na Fazenda",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Informa sobre a cotacao do ministro dos Transportes para integrar a equipe de Luiz Carlos Trabuco na Fazenda."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 242 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 64,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 242,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Definição de nomes para cargos de alto escalão na equipe econômica",
+    "causa": "Transição ministerial",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Sondagens e avaliações de perfil técnico",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O texto adota tom estritamente informativo sobre composições de governo.",
+   "atores": [
+    {
+     "nome": "George Santoro",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "interlocutores envolvidos na formulação da equipe",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "segundo interlocutores envolvidos na formulação da equipe",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso padrão de fontes de bastidor para noticiar movimentações de governo.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ad6961b47d87",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
+   "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+   "veiculo": "Agência Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de indicadores econômicos e financeiros (Ibovespa, dólar e petróleo) sem disputa político-partidária direta."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 575,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Volatilidade nos mercados financeiros e alta do petróleo",
+    "causa": "Vencimento de contratos e tensões no Oriente Médio",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é puramente factual e descritivo sobre o mercado financeiro, aplicando-se igualmente a qualquer contexto macroeconômico.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Departamento de Energia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Banco Central",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c8d0064b0d19",
+   "url": "https://www.suno.com.br/noticias/fundo-imobiliario-tvri11-vende-imovel-fortaleza/",
+   "titulo": "Fundo imobiliário TVRI11 vende imóvel e projeta lucro",
+   "veiculo": "Suno Notícias",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-16",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre transação imobiliária de fundo de investimento (FII)."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 220,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhuma",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata dados objetivos de um fundo imobiliário de forma neutra.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "e11728315a34",
+   "url": "https://www.infomoney.com.br/brasil/camara-aprova-projeto-sobre-custos-de-baterias-do-setor-eletrico-com-consumidores/",
+   "titulo": "Câmara aprova projeto sobre custos de baterias do setor elétrico com consumidores",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "camara-aprova-projeto-que-transfere-custos-de-ba",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata da aprovação de projeto de lei sobre custos de baterias no setor elétrico, envolvendo interesses de geradores e consumidores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 380,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Concentração dos custos de baterias do setor elétrico apenas nos geradores",
+    "causa": "Legislação anterior de 2025",
+    "vitima": "Geradores de energia elétrica",
+    "culpado": "Regra anterior do setor elétrico",
+    "solucao": "Aprovação do PL 3716/26 compartilhando os custos com todos os usuários",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A cobertura apresenta os argumentos dos setores envolvidos e o andamento legislativo sem viés partidário evidente.",
+   "atores": [
+    {
+     "nome": "Arnaldo Jardim",
+     "campo": "centro"
+    },
+    {
+     "nome": "Danilo Forte",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Geradores de energia elétrica",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Agência Câmara",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6d4b3cba2e61",
+   "url": "https://www.moneytimes.com.br/raizen-raiz55-motiva-motv3-jbs-jbss32-e-outros-destaques-desta-quinta-feira-mlem/",
+   "titulo": "Raízen (RAIZ55), Motiva (MOTV3), JBS (JBSS32) e outros destaques desta quinta-feira (17)",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "raizen-homologa-aumento-de-capital-de-r-32-3-bi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Compilado de notícias corporativas e financeiras de empresas e bancos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 444,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhuma",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de um boletim informativo corporativo padrão.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "91e5c84ebb0f",
+   "url": "https://www.poder360.com.br/poder-justica/dino-devolve-a-fachin-processo-sobre-moraes-no-caso-master/",
+   "titulo": "Dino devolve a Fachin processo sobre Moraes no caso Master",
+   "veiculo": "Poder360",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "dino-libera-acao-sobre-vorcaro-e-moraes-e-fachin",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-17",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Aborda tramitação de processo no STF envolvendo ministros da Corte e o caso Banco Master."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 357,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Atraso no julgamento sobre investigações envolvendo ministros do STF",
+    "causa": "Pedido de vista regimental",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Retomada do julgamento prevista para 2027",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata os fatos processuais e o bate-boca na sessão do STF de forma estritamente descritiva.",
+   "atores": [
+    {
+     "nome": "Flávio Dino",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Edson Fachin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-17T13:37:46+00:00",
+   "provedor": "gemini → gemini_lite",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest",
+   "candidatos": 120,
+   "textos_curtos": 30,
+   "falhas": 30,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 39471,
+    "saida": 22114
+   },
+   "analises": [
+    "ecc34a29851f",
+    "c90a7804f574",
+    "d61dc9a08a46",
+    "2f1442fa7ddc",
+    "e3c5422db5b8",
+    "4bb6d7a59116",
+    "fae9995148f5",
+    "bedeb27ca6f3",
+    "47a303fba152",
+    "f424453fd21d",
+    "ee158e4b1671",
+    "7a7d8dad6289",
+    "b6f9fa754b96",
+    "6f1edb56c4c0",
+    "3d384421123a",
+    "433dc035b1e9",
+    "7980fce01552",
+    "a6200fac7975",
+    "75a913581a12",
+    "00b19440d4d7",
+    "a22c66cabfd2",
+    "9aec4c8d1dfb",
+    "fe0e7d7bdab5",
+    "c418fdc22f95",
+    "0719cce76958",
+    "ad6961b47d87",
+    "c8d0064b0d19",
+    "e11728315a34",
+    "6d4b3cba2e61",
+    "91e5c84ebb0f"
+   ]
+  }
+ ]
+}
