@@ -1,0 +1,4337 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-18",
+ "analises": [
+  {
+   "id": "150d11a46781",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml",
+   "titulo": "Congresso aprova Orçamento com recorde de R$ 68,7 bilhões em emendas parlamentares",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "congresso-aprova-orcamento-de-2027-com-recorde-d",
+   "origem": "materia",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata da aprovação da LOA e LDO para 2027 pelo Congresso Nacional, aumento de emendas parlamentares, ajuste fiscal e concessão de reajustes salariais."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1116,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 3.14,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 3.14,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aumento recorde das emendas parlamentares e concessão de reajustes que pressionam o ajuste fiscal.",
+    "causa": "Resistência do Congresso em cortar seus próprios recursos e pressão por gastos e emendas.",
+    "vitima": "As contas públicas e o equilíbrio fiscal do país.",
+    "culpado": "O Congresso Nacional e concessões do Executivo.",
+    "solucao": "Ativação de gatilhos fiscais e maior rigor na articulação do governo.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto apresenta um formato factual de cobertura orçamentária do Valor Econômico, com espaço para a posição dos relatores e para a reação do mercado financeiro.",
+   "atores": [
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Governo Lula / Poder Executivo",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Sergio Vale e Gabriel Leal de Barros (Economistas de mercado)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Sergio Vale, economista-chefe e sócio da consultoria MB Associados",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gabriel Leal de Barros, economista-chefe da ARX Investimentos",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 10,
+     "ultima": true
+    },
+    {
+     "rotulo": "senador Eduardo Braga (MDB-AM)",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 30
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Para o economista-chefe e sócio da consultoria MB Associados, Sergio Vale, o Congresso colabora para aumentar a crise fiscal",
+     "paragrafo": "P9",
+     "direcao": "direita",
+     "contribuicao": 3.14,
+     "explicacao": "A reportagem busca a avaliação analítica exclusivamente junto a economistas do mercado financeiro que criticam a expansão de gastos.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "desfavorece": "Congresso Nacional",
+     "ressalva": "É praxe econômica ouvir consultorias para avaliar o orçamento da União."
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "destinou R$ 68,7 bilhões ao pagamento de emendas parlamentares, quase R$ 8 bilhões mais do que o valor deste ano.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Os números orçamentários são detalhados com valores precisos e comparados ao ano anterior.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5c55c880bd08",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/exclusivo-brasil-extremos-1000-cidades-chuva-seca.ghtml",
+   "titulo": "EXCLUSIVO: Brasil dos extremos: quase mil cidades têm chuva recorde em 29 anos, enquanto outras 145 enfrentam seca histórica",
+   "veiculo": "g1",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "cemaden-aponta-mais-de-1-1-mil-cidades-com-recor",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Reportagem sobre extremos meteorológicos (chuvas e secas provocadas pelo El Niño) baseada em dados técnicos do Cemaden."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1389,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ocorrência recorde simultânea de chuvas no Centro-Sul e seca no Norte.",
+    "causa": "O fenômeno climático El Niño e o aquecimento oceânico.",
+    "vitima": "População brasileira afetada por desastres, enchentes e secas.",
+    "culpado": "Fenômenos climáticos naturais/extremos.",
+    "solucao": "Preparação e enfrentamento por parte do poder público aos desastres climáticos.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Sendo um texto eminentemente científico e descritivo sobre meteorologia, não há polarização partidária ou ideológica em disputa.",
+   "atores": [
+    {
+     "nome": "Cemaden",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ana Paula Cunha, pesquisadora do Cemaden",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 117,
+     "ultima": true
+    },
+    {
+     "rotulo": "pesquisador Marcelo Seluchi, do Cemaden",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "971 municípios tiveram, entre setembro e novembro, a primavera mais chuvosa dos últimos 29 anos. Isso significa que mais de 59 milhões de pessoas foram impactadas.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem explicita a base metodológica e períodos de comparação da série histórica.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1e610df7b309",
+   "url": "https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml",
+   "titulo": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Derrubada de veto presidencial pelo Congresso envolvendo a Lei de Responsabilidade Fiscal e repasses a municípios."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 507,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Permissão para repasse de verbas federais a municípios que estão inadimplentes.",
+    "causa": "Derrubada de veto pelo Congresso por pressão de lideranças municipais.",
+    "vitima": "O rigor fiscal da Lei de Responsabilidade Fiscal.",
+    "culpado": "O Congresso Nacional ao afrouxar as regras.",
+    "solucao": "Manutenção das exigências de certidões e regularidade fiscal.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria mantém tom factual neutro e dá espaço aos argumentos do governo (ao justificar o veto) e do relator da matéria no Congresso.",
+   "atores": [
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Presidente Lula / Presidência da República",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Isnaldo Bulhões",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "liderança da minoria no Congresso",
+     "campo": "direita",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Presidência da República",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 15,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Em 2021, sob Jair Bolsonaro (PL), a Presidência também vetou brecha semelhante para municípios com até 50 mil habitantes, e o Congresso derrubou o veto.",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contextualiza que veto semelhante ocorreu sob a gestão Bolsonaro, demonstrando um padrão institucional do Congresso e não um conflito partidário isolado.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Presidente Lula / Presidência da República"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "b1dbaada56d9",
+   "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/vini-jr-mostra-simpatia-e-cumprimenta-torcedores-rivais-apos-gol-pelo-real-madrid-veja.ghtml",
+   "titulo": "Vini Jr. mostra simpatia e cumprimenta torcedores rivais após gol pelo Real Madrid; veja",
+   "veiculo": "ge",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia exclusivamente esportiva sobre partida de futebol entre Real Madrid e Real Ávila pela Copa do Rei."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 226,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "nenhum",
+    "causa": "nenhum",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "nenhum",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica a textos sem relevância político-ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c9c885c13e27",
+   "url": "https://www.cnnbrasil.com.br/internacional/conselho-de-paz-de-trump-firma-acordo-para-treinar-forca-policial-em-gaza/",
+   "titulo": "Conselho de Paz de Trump firma acordo para treinar força policial em Gaza",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Política internacional sobre acordo envolvendo os EUA (sob Trump), Egito, Israel e forças palestinas para Gaza."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 489,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Vácuo de segurança e administração civil na Faixa de Gaza em transição do poder do Hamas.",
+    "causa": "Conflito em Gaza e a necessidade de arranjos pós-guerra.",
+    "vitima": "A população civil da Faixa de Gaza.",
+    "culpado": "Hamas / instabilidade militar.",
+    "solucao": "Treinamento de uma força policial palestina no Egito sob supervisão do conselho criado pelos EUA.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve de maneira sóbria os passos de política internacional envolvendo múltiplos atores, explicitando condicionantes e incertezas.",
+   "atores": [
+    {
+     "nome": "Governo Donald Trump / Conselho para a Paz",
+     "campo": "direita"
+    },
+    {
+     "nome": "Hamas",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo de Israel (Gadi Eisenkot)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Duas fontes de segurança egípcias",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Nickolay Mladenov, alto representante para Gaza",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Nem o Hamas nem o gabinete do primeiro-ministro de Israel responderam prontamente aos pedidos de comentário.",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem declara a tentativa frustrada de contato e registra formalmente o pedido de contraponto.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "80571345e314",
+   "url": "https://www.moneytimes.com.br/australia-aprova-parceria-da-jbsjbss32-com-danantara-da-indonesia-fets/",
+   "titulo": "Austrália aprova parceria da JBS(JBSS32) com Danantara, da Indonésia",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto estritamente factual de negócios sobre aprovação regulatória de parceria societária da JBS na Austrália, sem disputa político-partidária ou debate de políticas públicas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 182,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Conclusão de parceria societária internacional dependente de aprovação governamental.",
+    "causa": "Investimento da Danantara na subsidiária australiana da JBS.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Aprovação regulatória pelo órgão consultivo australiano (Firb).",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois o texto trata de fatos corporativos e regulatórios sem viés político identificável.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "47a5f2cb7b04",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/17/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas.ghtml",
+   "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Cobertura factual de defesa civil e serviço público sobre desalojados e estragos causados por chuvas em São Paulo, sem disputa política ou atribuição de culpa a agentes públicos."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 311,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Alagamentos, deslizamentos e desalojamento de moradores pelas fortes chuvas.",
+    "causa": "Temporais que atingiram o estado e a capital paulista.",
+    "vitima": "População desalojada e desabrigada nas cidades afetadas.",
+    "culpado": "Fenômeno climático extremo.",
+    "solucao": "Atuação da Defesa Civil e acolhimento em abrigos públicos.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Não se aplica por ser registro objetivo de ocorrências meteorológicas e de socorro da Defesa Civil.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "caf04be3f7ff",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp",
+   "titulo": "STM mantém penas de militares por furto de armas do Exército em SP",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Cobertura de julgamento penal militar no STM sobre furto de armamento militar destinado a facções criminosas, com foco técnico-jurídico e institucional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 623,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desvio de 22 metralhadoras e armas do Exército entregues a facções criminosas.",
+    "causa": "Ação criminosa de ex-cabos facilitada por falhas na fiscalização interna da unidade militar.",
+    "vitima": "A segurança pública e a instituição militar.",
+    "culpado": "Ex-cabos, tenente-coronel negligente e civis receptadores/comerciantes de armas.",
+    "solucao": "Manutenção das condenações e penas pelo Superior Tribunal Militar.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve de maneira neutra e procedimental os votos e penas decididos pelo STM, mantendo o mesmo padrão descritivo independentemente de quais fossem as partes envolvidas.",
+   "atores": [
+    {
+     "nome": "Superior Tribunal Militar (STM)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Militares e civis réus no processo",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Superior Tribunal Militar (STM)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "15c457e6851c",
+   "url": "https://maquinadoesporte.com.br/apostas/ibjr-vai-a-justica-cobrar-de-abras-sobre-impacto-da-proibicao-das-bets-em-vendas-no-varejo/",
+   "titulo": "IBJR vai à Justiça cobrar da Abras sobre o impacto da proibição das bets em vendas no varejo",
+   "veiculo": "Máquina do Esporte",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Disputa judicial e de narrativa entre o setor de apostas e o setor varejista em torno dos efeitos econômicos da regulação/proibição das bets."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 431,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Alegação pública sem comprovação metodológica ligando a proibição de apostas ao aumento das vendas no varejo alimentar.",
+    "causa": "Declarações e projeções apresentadas pela Abras em debates públicos e no STF.",
+    "vitima": "O setor de apostas e a transparência no debate regulatório.",
+    "culpado": "Abras, por apresentar causalidade não demonstrada entre restrição a bets e consumo nos supermercados.",
+    "solucao": "Interpelação judicial para apresentação de dados comprobatórios ou retratação.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se fosse a Abras interpelando o setor de bets sobre dados de mercado, a estrutura da reportagem noticiando o ingresso da ação e registrando a busca pelo contraponto seria idêntica.",
+   "atores": [
+    {
+     "nome": "Instituto Brasileiro de Jogo Responsável (IBJR)",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Associação Brasileira de Supermercados (Abras)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Instituto Brasileiro de Jogo Responsável (IBJR)",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Abras",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Procurada pela Máquina do Esporte para comentar o assunto, a Abras não se manifestou. Essa reportagem será atualizada caso a associação de supermercados se pronuncie.",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem buscou ouvir o outro lado interpelado na ação judicial e registrou explicitamente a procura e a ausência de resposta.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a5f09f135120",
+   "url": "https://www.seudinheiro.com/2026/carreiras/fim-da-6x1-pode-reduzir-vale-transporte-vale-refeicao-e-vale-alimentacao-para-alguns-profissionais-entenda-as-regras-giov/",
+   "titulo": "Fim da 6×1 pode reduzir vale-transporte, refeição e alimentação para alguns profissionais; entenda as regras",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata dos desdobramentos práticos da aprovação da emenda do fim da escala 6x1 sobre benefícios trabalhistas, confrontando interpretações legais de advogados e a posição do ministro do Trabalho."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1095,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Possibilidade de redução no valor total mensal de vale-transporte e alimentação devido à redução de dias trabalhados após o fim da 6x1.",
+    "causa": "A Emenda Constitucional blindou a redução salarial, mas não regulamentou expressamente benefícios calculados por dia útil.",
+    "vitima": "Trabalhadores que contam com o valor integral dos auxílios.",
+    "culpado": "Lacuna da legislação e decisões empresariais de recalcular benefícios por dia útil.",
+    "solucao": "Respeito às convenções coletivas e negociação sindical para manutenção dos patamares.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Caso a ênfase fosse patronal, o texto enfatizaria a economia de custos ou sustentabilidade corporativa; no modelo adotado, equilibra serviço explicativo aos trabalhadores e a fala crítica do ministro.",
+   "atores": [
+    {
+     "nome": "Luiz Marinho / Ministério do Trabalho",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Empregadores / Empresas",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Trabalhadores",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Jonas Figueiredo, advogado trabalhista da Figueiredo Sociedade de Advogados",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": false
+    },
+    {
+     "rotulo": "advogado trabalhista Bruno Medeiros Durão",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    },
+    {
+     "rotulo": "ministro do Trabalho, Luiz Marinho",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 54,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 54,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Apesar da lei do fim da 6x1 não ter definido regras sobre os benefícios trabalhistas, o ministro do Trabalho, Luiz Marinho, criticou a possibilidade de redução dos valores por parte das empresas.",
+     "paragrafo": "P26",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria equilibra a explicação técnica/jurídica dos advogados sobre a legalidade do recálculo diário com o posicionamento político e protetivo do ministro do Trabalho.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "19e45e740d0a",
+   "url": "https://climainfo.org.br/2026/12/17/manchas-de-oleo-surgem-em-praias-do-nordeste-e-relembram-desastre-de-2019/",
+   "titulo": "Manchas de óleo surgem em praias do Nordeste e relembram desastre de 2019",
+   "veiculo": "ClimaInfo",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto informativo sobre contaminação por óleo em praias do Nordeste e orientações sanitárias à população, sem embate político-partidário ativo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 438,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Reaparecimento de manchas de óleo em diversas praias de estados nordestinos.",
+    "causa": "Origem do material desconhecida e sob investigação.",
+    "vitima": "Banhistas, pescadores, trabalhadores costeiros e o ecossistema marinho.",
+    "culpado": "Desconhecido até o momento.",
+    "solucao": "Atuação conjunta dos órgãos ambientais e precauções recomendadas aos banhistas e trabalhadores.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Sendo uma cobertura factual de incidente ambiental e saúde pública, a narrativa se manteria a mesma independentemente de posicionamento político.",
+   "atores": [
+    {
+     "nome": "Órgãos ambientais e governos locais",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "supervisor-geral de fiscalização ambiental da Secretaria Municipal de Meio Ambiente e…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Até o momento, 13 praias foram atingidas pelo óleo, cuja origem ainda está sendo investigada.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dado factual de praias atingidas apresentado com contextualização temporal e ressalva de investigação em curso.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "2a4784d48218",
+   "url": "https://www.camara.leg.br/noticias/1330888-projeto-aprovado-estabelece-regras-de-formacao-e-contratacao-de-brigadistas-florestais",
+   "titulo": "Projeto aprovado estabelece regras de formação e contratação de brigadistas florestais",
+   "veiculo": "Agência Câmara",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral",
+     "economico"
+    ],
+    "justificativa": "Relato legislativo sobre aprovação de marco regulatório da profissão de brigadista florestal e diretrizes para comunidades tradicionais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 405,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Ausência de regulamentação formal e proteção à atividade de brigadista florestal.",
+    "causa": "Falta de arcabouço normativo que defina formação, cargos e direitos.",
+    "vitima": "Brigadistas florestais e o meio ambiente exposto a incêndios.",
+    "culpado": "nenhum",
+    "solucao": "Aprovação de marco legal regulamentando requisitos, carreira e segurança profissional.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Por se tratar de cobertura institucional estritamente descritiva da Agência Câmara, o formato seria mantido com qualquer autor de proposta legislativa.",
+   "atores": [
+    {
+     "nome": "Airton Faleiro",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Célia Xakriabá",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Weliton Prado",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f3d0723bf8ee",
+   "url": "https://neofeed.com.br/economia/minas-rio-estreia-novo-modelo-ferroviario-sem-concorrencia-e-com-riscos-elevados/",
+   "titulo": "Minas-Rio estreia novo modelo ferroviário sem concorrência e com riscos elevados",
+   "veiculo": "NeoFeed",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "consorcio-minas-angra-arremata-ferrovia-minas-ri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre política de transportes e infraestrutura ferroviária federal, abordando modelo de concessão, regulação e concorrência."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1262,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 2.61,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "HIERARQUIA": 2.61
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Baixa concorrência e riscos de viabilidade no primeiro leilão de ferrovias sob o modelo de autorização.",
+    "causa": "Trechos ferroviários de viabilidade negativa e necessidade de aportes vultosos para recuperação.",
+    "vitima": "Eficiência da infraestrutura logística e malha ferroviária nacional.",
+    "culpado": "Histórico de entraves regulatórios e incertezas econômicas do setor.",
+    "solucao": "Combinar investimentos públicos e privados com o amadurecimento e teste do novo modelo regulatório.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Em qualquer governo que promovesse leilão com proposta única a lance simbólico, a cobertura econômica enfatizaria o dilema entre viabilizar malhas inoperantes e a ausência de disputa de mercado.",
+   "atores": [
+    {
+     "nome": "Governo federal / Ministério dos Transportes",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Consórcio Logístico Integrado Minas Angra",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro dos Transportes, George Santoro",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": false
+    },
+    {
+     "rotulo": "Joyce Andrews, diretora-executiva jurídica, de relações governamentais e de GRC da VLI",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": false
+    },
+    {
+     "rotulo": "Marcus Quintella, diretor executivo da FGV Transportes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": false
+    },
+    {
+     "rotulo": "Paulo Resende, diretor do Núcleo de Logística, Supply Chain e Infraestrutura da Fundação…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 13,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "Minas-Rio estreia novo modelo ferroviário sem concorrência e com riscos elevados",
+     "paragrafo": "P0",
+     "direcao": "direita",
+     "contribuicao": 2.61,
+     "explicacao": "O título realça a falta de disputa e o risco elevado do certame antes de expor a justificativa governamental de reativação de ativos ociosos.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "desfavorece": "Governo federal / Ministério dos Transportes",
+     "ressalva": "A presença de uma única proposta e a constatação de riscos são dados factuais confirmados pelo certame e corroborados por especialistas."
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Para Marcus Quintella, diretor executivo da FGV Transportes, a viabilidade do corredor dependerá principalmente da existência de demanda robusta",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem busca analistas técnicos e acadêmicos independentes para ponderar o discurso governamental e o da concessionária.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0d20dc63b748",
+   "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/",
+   "titulo": "Futuros de Nova York caem após projeção da Micron decepcionar investidores",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Boletim de mercado financeiro internacional focado em cotações de índices futuros, resultados de fabricantes de semicondutores e commodities."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 325,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Queda nos índices futuros em Nova York e desaceleração de ganhos em bolsas internacionais.",
+    "causa": "Projeção de receita da Micron Technology abaixo do esperado por investidores.",
+    "vitima": "Investidores dos mercados de ações.",
+    "culpado": "nenhum",
+    "solucao": "nenhum",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Sendo uma cobertura padronizada de abertura de mercados e índices diários, não há influência ideológica na estruturação do texto.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2fe395422c03",
+   "url": "https://www.gazetaesportiva.com/times/real-madrid/endrick-afirma-que-quer-sair-do-real-madrid-quero-ter-mais-minutos/",
+   "titulo": "Endrick afirma que quer sair do Real Madrid: “Quero ter mais minutos”",
+   "veiculo": "Gazeta Esportiva",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto de cobertura esportiva sobre declarações de jogador de futebol e seu treinador acerca de tempo de jogo e especulações de transferência."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 335,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Insatisfação de jogador de futebol com poucas oportunidades em campo no clube.",
+    "causa": "Decisões do corpo técnico e diretoria quanto à escalação.",
+    "vitima": "Endrick",
+    "culpado": "José Mourinho",
+    "solucao": "Transferência do atleta para outro clube ou renegociação de minutos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Matéria rotineira do noticiário futebolístico internacional, sem aplicabilidade de eixos políticos ou partidários.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "90ba5bc8cc71",
+   "url": "https://placar.com/futebol-europeu/real-madrid-vence-real-avila-por-3-a-1-na-copa-do-rei/",
+   "titulo": "Com assistência de Endrick e gol de Vini, Real Madrid avança na Copa do Rei",
+   "veiculo": "Placar",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Relato puramente esportivo sobre uma partida de futebol entre Real Madrid e Real Ávila pela Copa do Rei, sem repercussão ou dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 250,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Disputa de uma eliminatória de futebol na Copa do Rei.",
+    "causa": "Confronto oficial de futebol entre duas equipes.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Vitória em campo por 3 a 1 e classificação para as oitavas de final.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, por se tratar de crônica esportiva sem disputa política.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "e4ec9a968c20",
+   "url": "https://www.poder360.com.br/poder-economia/ajuste-deveria-ter-sido-mais-rapido-e-com-mais-forca-diz-durigan/",
+   "titulo": "Ajuste deveria ter sido mais rápido e com mais força, diz Durigan",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de declarações do ministro da Fazenda sobre ajuste fiscal, resistência de setores do governo (PT/esquerda) e lobbies corporativos."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 364,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 3.14,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 3.14
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dificuldade e lentidão para implementar um ajuste fiscal mais profundo.",
+    "causa": "Lobbies privados, corporativismo e resistência da esquerda e do PT em rever despesas obrigatórias.",
+    "vitima": "As contas públicas e as futuras gerações de brasileiros.",
+    "culpado": "Lobbies empresariais e a ala da esquerda que trava reformas de despesas.",
+    "solucao": "Manutenção da consistência da agenda de esforço fiscal nos próximos mandatos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o texto tratasse de um dirigente do PT criticando a política fiscal da Fazenda, o veículo tenderia a publicar as críticas em molde semelhante, mas idealmente buscaria a resposta da equipe econômica.",
+   "atores": [
+    {
+     "nome": "Dario Durigan",
+     "campo": "centro"
+    },
+    {
+     "nome": "Ala da esquerda e PT",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O ministro da Fazenda, Dario Durigan",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 222,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 11,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "disse em entrevista a Adriana Fernandes, Bruno Boghossian e Idiana Tomazelli, do jornal Folha de S.Paulo, publicada nesta 6ª feira",
+     "paragrafo": "P2",
+     "direcao": "direita",
+     "contribuicao": 3.14,
+     "explicacao": "O texto repercute com exclusividade declarações críticas do ministro sem buscar a manifestação do PT ou da ala partidária criticada.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "favorece": "Dario Durigan",
+     "desfavorece": "Ala da esquerda e PT",
+     "ressalva": "É uma nota de repercussão de entrevista concedida a outro veículo (Folha de S.Paulo)."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ccec172db051",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-17-dezembro-alta-yduqs-dolar/",
+   "titulo": "Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "dolar-recua-para-r-5-67-e-ibovespa-retoma-165-mi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Resumo diário de fechamento de mercados financeiros (Ibovespa, câmbio, commodities e bolsas americanas), com menção pontual à taxa Selic e atividade econômica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 480,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Desempenho volátil dos mercados financeiros e perdas acumuladas em dezembro.",
+    "causa": "Oscilações de juros futuros, cenário corporativo externo e preços de commodities.",
+    "vitima": "Investidores e empresas pressionadas por juros ou câmbio.",
+    "culpado": "nenhum",
+    "solucao": "Recuperação pontual de ativos puxada pelo exterior e alívio na curva de juros.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto segue o padrão habitual de coberturas de fechamento de pregão financeiro, pautado puramente em números e variações de ativos.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Ibovespa avançou 0,87%, aos 165.026,19 pontos, impulsionado pela recuperação de Wall Street, pela disparada do petróleo e pelo desempenho das empresas sensíveis aos juros.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dados objetivos de cotação do mercado financeiro fornecidos com base, porcentagem e pontuação exata.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "45e5c47d812e",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml",
+   "titulo": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "congresso-derruba-vetos-de-lula-e-restabelece-re",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Derrubada de vetos pelo Congresso Nacional a reajustes salariais do funcionalismo público federal, com participação do governo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 506,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": 0.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Impacto fiscal e legal de aumentos remuneratórios escalonados para servidores públicos.",
+    "causa": "Projetos aprovados no Congresso com aumentos plurianuais, inicialmente vetados com base na LRF.",
+    "vitima": "O orçamento público ou as contas da União.",
+    "culpado": "Articulações políticas entre Congresso e governo que abriram mão de restrições fiscais.",
+    "solucao": "Acordo para derrubada parcial de vetos, mantendo impedimentos a retroativos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria é descritiva e factual sobre deliberações legislativas; se o governo fosse de outro espectro, a descrição dos vetos e do acordo de liderança manteria o mesmo formato.",
+   "atores": [
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Governo Lula",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Servidores do Judiciário, Senado, MP e TCU",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "A derrubada dos vetos foi feita em acordo com o governo, que orientou a favor de retomar os trechos.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto esclarece já no lead que a derrubada não foi uma derrota imposta ao governo, mas fruto de orientação e acordo da própria liderança governista.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "desfavorece": "Governo Lula"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "578b4bc973e8",
+   "url": "https://www1.folha.uol.com.br/poder/2026/12/camara-aumenta-verba-de-gabinete-e-permite-gastos-de-cota-com-airbnb-e-hospedagem-no-df.shtml",
+   "titulo": "Câmara aumenta verba de gabinete e permite gastos de cota com Airbnb e hospedagem no DF",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Decisão da Mesa Diretora da Câmara de ampliar verbas de gabinete e despesas indenizatórias de parlamentares."
+   },
+   "estado": "ok",
+   "T": -7,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 561,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -6.67,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "ENQUADRAMENTO": -6.67
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aumento significativo de gastos públicos e privilégios para custeio de gabinetes parlamentares.",
+    "causa": "Decisão administrativa da Mesa Diretora da Câmara em período de articulação eleitoral de Hugo Motta.",
+    "vitima": "Os cofres públicos e os contribuintes.",
+    "culpado": "A cúpula da Câmara dos Deputados e seu presidente Hugo Motta.",
+    "solucao": "Transparência ou contenção nos gastos de representação parlamentar.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o presidente da Câmara fosse de esquerda e concedesse reajustes semelhantes às vésperas de sua eleição interna, o enquadramento crítico ligando a concessão de verbas a interesses de campanha seria idêntico.",
+   "atores": [
+    {
+     "nome": "Hugo Motta e Mesa Diretora da Câmara",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Deputados federais",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Mesa Diretora, comandada pelo presidente da Câmara dos Deputados, Hugo Motta…",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 10,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 10
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Motta busca a reeleição para a presidência da Câmara dos Deputados. Ele formalizou um bloco de apoio a sua candidatura com 15 partidos na quarta-feira (16).",
+     "paragrafo": "P6",
+     "direcao": "esquerda",
+     "contribuicao": -6.67,
+     "explicacao": "A reportagem correlaciona contextualmente o aumento de benefícios dos parlamentares à busca de apoio político para a reeleição de Hugo Motta na mesma data.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Hugo Motta e Mesa Diretora da Câmara",
+     "ressalva": "A proximidade temporal dos eventos torna a contextualização relevante para a apuração jornalística."
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "A Folha procurou por email a assessoria de imprensa da Câmara para obter um posicionamento a respeito das mudanças, mas não teve resposta.",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O jornal registra formalmente que buscou o posicionamento oficial da Câmara sobre a medida.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f53c62782bdc",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/18/promotores-pedem-prisao-perpetua-para-luigi-mangione-por-morte-de-ceo-nos-eua.ghtml",
+   "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
+   "veiculo": "g1",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "O texto cobre o desdobramento judicial de um crime de grande repercussão pública e debate político sobre as práticas de seguradoras de saúde."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 653,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O assassinato de um executivo de saúde e o debate sobre o sistema de seguros e a violência.",
+    "causa": "Insatisfação com práticas de seguradoras de saúde e atos individuais de violência com motivação política.",
+    "vitima": "Brian Thompson, CEO da UnitedHealthcare",
+    "culpado": "Luigi Mangione",
+    "solucao": "Condenação judicial conforme as leis federais e estaduais.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta os fatos e argumentos de ambas as partes (promotoria e defesa) de maneira equilibrada e objetiva, sem demonstrar viés editorial.",
+   "atores": [
+    {
+     "nome": "Luigi Mangione",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Promotores federais de Manhattan",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Defesa de Luigi Mangione",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "The New York Post",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "promotores federais de Manhattan",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3e9cc8f331c3",
+   "url": "https://www.cnnbrasil.com.br/internacional/quem-e-luigi-mangione-sentenca/",
+   "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
+   "veiculo": "CNN Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata a trajetória e o histórico de um réu em caso de grande repercussão, sem embate político direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 458,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Contextualização biográfica e processual de um crime de grande repercussão.",
+    "causa": "Dores crônicas e histórico pessoal do acusado.",
+    "vitima": "Brian Thompson",
+    "culpado": "Luigi Mangione",
+    "solucao": "Julgamento e aplicação da sentença judicial.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto descreve fatos e histórico processual sem tom opinativo ou viés político.",
+   "atores": [
+    {
+     "nome": "Luigi Mangione",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d24663efdf29",
+   "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/17/endrick-avisa-que-quer-deixar-o-real-madrid.ghtml",
+   "titulo": "Endrick avisa que quer deixar o Real Madrid: \"Quero sair e ter minutos\"",
+   "veiculo": "ge",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata-se de notícia esportiva sobre transferência de jogador de futebol, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 538,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Insatisfação de um atleta com o pouco tempo de jogo em seu clube.",
+    "causa": "Opção técnica e resistência da diretoria do clube.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Possível negociação para transferência a outro clube.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata declarações e negociações esportivas de forma puramente factual.",
+   "atores": [
+    {
+     "nome": "Endrick",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Real Madrid",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9bfd0ca11527",
+   "url": "https://www.moneytimes.com.br/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-fets/",
+   "titulo": "Trump se diz decepcionado com Warsh no Fed e afirma que cortes nos juros poderiam ajudar a pagar dívida",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda declarações do presidente dos EUA sobre a política de taxas de juros do banco central (Fed)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "10 critérios avaliados",
+    "texto com 216 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 216,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Nível das taxas de juros e impacto na dívida pública dos EUA.",
+    "causa": "Política monetária adotada pelo Federal Reserve sob a gestão atual.",
+    "vitima": "Governo dos EUA (em termos de endividamento)",
+    "culpado": "Federal Reserve / Kevin Warsh",
+    "solucao": "Redução das taxas de juros para baratear empréstimos e pagar a dívida.",
+    "motor_moral": "prosperidade"
+   },
+   "teste_inversao": "O veículo relata as críticas de forma direta e informativa, sem tomar partido na disputa entre o Executivo e o Banco Central.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Kevin Warsh",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 12,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 12
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ad885c879a2f",
+   "url": "https://www.seudinheiro.com/2026/economia/ate-r-28-mil-a-mais-para-comprar-imovel-saiba-o-que-muda-com-as-novas-regras-do-minha-casa-minha-vida/",
+   "titulo": "Até R$ 28 mil a mais para comprar imóvel? Saiba o que muda com as novas regras do Minha Casa Minha Vida",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "fgts-reduz-juros-do-minha-casa-minha-vida-e-elev",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto trata de mudanças nas regras de programa habitacional do governo federal (Minha Casa, Minha Vida) e impactos financeiros."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 640,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Encarecimento dos imóveis e acesso ao financiamento habitacional.",
+    "causa": "Aumento dos custos de produção imobiliária.",
+    "vitima": "Compradores de imóveis e mutuários",
+    "culpado": "Nenhum",
+    "solucao": "Redução de taxas de juros e elevação do teto de financiamento no Minha Casa Minha Vida.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta dados de simulações e informações técnicas de forma neutra.",
+   "atores": [
+    {
+     "nome": "Conselho Curador do FGTS",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Associação Brasileira de Incorporadoras Imobiliárias (Abrainc)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "368042821c1a",
+   "url": "https://neofeed.com.br/negocios/sem-disputa-mas-com-agio-de-sobra-inframerica-mantem-aeroporto-de-brasilia/",
+   "titulo": "Sem disputa, mas com ágio de sobra, Inframerica mantém aeroporto de Brasília",
+   "veiculo": "NeoFeed",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "inframerica-mantem-concessao-do-aeroporto-de-bra",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda a repactuação de concessão de aeroporto federal e programas do governo de aviação regional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1158,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dificuldade em atrair concorrentes para leilões de concessão aeroportuária em momentos econômicos desafiadores",
+    "causa": "Incertezas econômicas passadas, pandemia e perfil operacional específico de aeroportos",
+    "vitima": "Governo e investidores",
+    "culpado": "Nenhum",
+    "solucao": "Repactuação de contratos e inclusão de programas de aviação regional",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O texto relata fatos objetivos de um leilão de concessão com dados técnicos, declarações de autoridades e especialistas do setor, sem adotar viés político partidário.",
+   "atores": [
+    {
+     "nome": "Governo Federal (Ministério de Portos e Aeroportos)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Inframerica",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Jorge Arruda Filho, CEO da Inframerica no Brasil",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": false
+    },
+    {
+     "rotulo": "Tomé Franca, ministro de Portos e Aeroportos",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": true
+    },
+    {
+     "rotulo": "Ronei Glanzmann, CEO do MoveInfra",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": false
+    },
+    {
+     "rotulo": "Tiago Faierstein, diretor-presidente da Agência Nacional de Aviação Civil (Anac)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mariana Avelar, advogada sênior da Manesco Advogados",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 28,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c7a9a291065b",
+   "url": "https://www.gazetaesportiva.com/times/real-madrid/vini-jr-marca-real-madrid-vence-real-avila-e-vai-as-oitavas-da-copa-do-rei/",
+   "titulo": "Vini Jr. marca, Real Madrid vence Real Ávila e vai às oitavas da Copa do Rei",
+   "veiculo": "Gazeta Esportiva",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Resultado de partida de futebol sem repercussão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 376,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhuma",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de uma notícia puramente esportiva com relato de placar e escalações.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "04c63ca29234",
+   "url": "https://placar.com/futebol-europeu/endrick-pede-para-sair-do-real-madrid-quero-ter-minutos-e-jogar/",
+   "titulo": "Endrick pede para sair do Real Madrid: “Quero ter minutos e jogar”",
+   "veiculo": "Placar",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre declarações de jogador de futebol e seu empresário a respeito de sua permanência em clube esportivo."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 338,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Insatisfação de atleta com o tempo de jogo",
+    "causa": "Opção técnica do treinador",
+    "vitima": "Atleta",
+    "culpado": "Treinador",
+    "solucao": "Possível transferência",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Notícia esportiva focada em declarações de personagens do esporte sem viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "1208ae460be5",
+   "url": "https://www.suno.com.br/noticias/banco-central-reduz-projecao-pib-2027/",
+   "titulo": "Banco Central corta pela metade projeção do PIB para 2027; inflação segue elevada",
+   "veiculo": "Suno Notícias",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "banco-central-corta-pela-metade-previsao-de-alta",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de projeções macroeconômicas oficiais do Banco Central sobre PIB, inflação e endividamento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 463,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Desaceleração da economia, inflação elevada e endividamento das famílias",
+    "causa": "Juros elevados e restrições de crédito",
+    "vitima": "Famílias e empresas",
+    "culpado": "Nenhum",
+    "solucao": "Planejamento de investimentos cauteloso",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto relata dados econômicos públicos divulgados pelo Banco Central de forma neutra e descritiva.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2b9d9b20ac08",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/bets-acionam-justica-para-pedir-provas-de-alta-nas-vendas-dos-supermercados-apos-proibicao.shtml",
+   "titulo": "Bets acionam Justiça para pedir provas de alta nas vendas dos supermercados após proibição",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Disputa jurídica entre o setor de apostas (bets) e associação de supermercados sobre impactos econômicos de proibição regulatória."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 517,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controvérsia sobre a relação de causalidade entre a suspensão das apostas e o aumento das vendas em supermercados",
+    "causa": "Declarações públicas e apresentação de dados sem isolamento de variáveis",
+    "vitima": "Setor de apostas",
+    "culpado": "Abras",
+    "solucao": "Ação judicial exigindo provas ou retratação",
+    "motor_moral": "transparencia"
+   },
+   "teste_inversao": "O texto relata uma ação judicial pontual apresentando os argumentos de ambas as partes e os dados citados por elas de maneira imparcial.",
+   "atores": [
+    {
+     "nome": "IBJR (Instituto Brasileiro de Jogo Responsável)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Abras (Associação Brasileira de Supermercados)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "IBJR",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 102,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a96464e87a2d",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/brasil-de-extremos-mais-de-11-mil-cidades-do-brasil-batem-recordes-de-chuva-ou-seca-em-29-anos-veja-lista.ghtml",
+   "titulo": "Brasil de extremos: mais de 1,1 mil cidades do Brasil batem recordes de chuva ou seca em 29 anos; VEJA LISTA",
+   "veiculo": "g1",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "cemaden-aponta-mais-de-1-1-mil-cidades-com-recor",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto apresenta dados climáticos e meteorológicos levantados pelo Cemaden a pedido do g1, sem embate político-ideológico direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1416,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Extremos climáticos de chuva e seca em mais de 1,1 mil municípios brasileiros na primavera de 2026.",
+    "causa": "Fatores climáticos e meteorológicos analisados pelo Cemaden.",
+    "vitima": "Populações afetadas pelos extremos climáticos.",
+    "culpado": "Nenhum.",
+    "solucao": "Monitoramento e divulgação de dados estatísticos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é descritivo e baseado em dados públicos de um órgão oficial, logo não há viés editorial perceptível que mude com a inversão de lados políticos.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "add2c153405d",
+   "url": "https://www.cnnbrasil.com.br/internacional/japao-anuncia-maior-expansao-militar-desde-a-segunda-guerra-mundial/",
+   "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Aborda a expansão militar do Japão, orçamentos de defesa, geopolítica regional e tensões com China, Rússia e Coreia do Norte."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1184,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crescimento de ameaças geopolíticas regionais e necessidade de preparação militar prolongada do Japão.",
+    "causa": "Avanço militar da China e lições da guerra da Rússia contra a Ucrânia.",
+    "vitima": "Japão e Taiwan.",
+    "culpado": "China, Rússia e Coreia do Norte.",
+    "solucao": "Expansão militar, estoques de munição, drones e cooperação com os EUA.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata as decisões do governo japonês e as reações internacionais com tom informativo padrão, sem viés partidário nacional evidente.",
+   "atores": [
+    {
+     "nome": "Governo do Japão (Sanae Takaichi)",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Takeshi Iwaya, ex-ministro da Defesa e das Relações Exteriores",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michael Green, ex-alto funcionário do Conselho de Segurança Nacional dos Estados Unidos",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fc63b92be74e",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
+   "titulo": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de decisão do STF envolvendo pedidos de investigação contra ministros da corte e a manifestação da PGR."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 557,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ineditismo de pedidos de investigação contra ministros do STF e definição do rito processual.",
+    "causa": "Relatório da Polícia Federal e questões de ordem levantadas no plenário.",
+    "vitima": "Instituição do STF sob escrutínio.",
+    "culpado": "Não apontado diretamente pela redação.",
+    "solucao": "Manifestação da PGR e deliberação pelo plenário do STF.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto expõe os fatos processuais e institucionais de forma neutra, mantendo o mesmo tom independentemente dos ministros envolvidos.",
+   "atores": [
+    {
+     "nome": "Edson Fachin (Presidente do STF)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Edson Fachin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "35851eda6163",
+   "url": "https://www.moneytimes.com.br/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5-fets/",
+   "titulo": "Mesmo em queda nesta sexta, petróleo caminha para alta semanal de 5%",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Analisa a variação dos preços do petróleo no mercado internacional influenciada por conflitos geopolíticos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 460,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Oscilação e alta semanal nos preços do petróleo.",
+    "causa": "Ataques do Irã a petroleiros e ataques de drones ucranianos a refinarias russas.",
+    "vitima": "Mercado de combustíveis e embarcações atacadas.",
+    "culpado": "Irã e conflitos geopolíticos.",
+    "solucao": "Acomodação natural dos preços e acompanhamento do mercado.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata cotações de mercado e análises financeiras padrão, sem viés ideológico.",
+   "atores": [
+    {
+     "nome": "Irã",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Tim Waterer, analista-chefe da KCM Trade",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 57,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "baca0fe2e87e",
+   "url": "https://www.seudinheiro.com/2026/economia/veneno-remedio-risco-errar-dose-banco-central-enfrenta-dilema-entre-inflacao-recessao-pascote-fiscal-jcav/",
+   "titulo": "O risco de errar na dose: em meio a dilema entre inflação e recessão, Banco Central se esquiva de comentar pacote fiscal",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "banco-central-corta-pela-metade-previsao-de-alta",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata da condução da política monetária pelo Banco Central, projeções de inflação e PIB, e a relação com a política fiscal do governo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1227,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dilema entre inflação em alta e desaceleração econômica (risco de recessão), aliado a desafios fiscais.",
+    "causa": "Choques de oferta, rigidez orçamentária e inércia inflacionária.",
+    "vitima": "Economia brasileira e poder de compra da população.",
+    "culpado": "Nenhum apontado diretamente, mas condicionado por choques globais e estrutura fiscal.",
+    "solucao": "Manutenção de juros restritivos e debate sobre contas públicas.",
+    "motor_moral": "responsabilidade"
+   },
+   "teste_inversao": "O texto apresenta a visão técnica do Banco Central sobre a economia e o orçamento de forma equilibrada, sem favorecer ou desfavorecer atores políticos específicos.",
+   "atores": [
+    {
+     "nome": "Banco Central (Gabriel Galípolo e Paulo Picchetti)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Equipe Econômica / Governo Federal",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Paulo Picchetti, diretor de Política Econômica do BC",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gabriel Galípolo, presidente do Banco Central",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 80,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "412cbe463cdb",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/aps-guerra-de-liminares-fachin-diz-que-buscar-solues-para-situao-gravssima-no-stf.ghtml",
+   "titulo": "Após guerra de liminares, Fachin diz que buscará ‘soluções’ para ‘situação gravíssima’ no STF",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "fux-derruba-veto-do-tse-e-devolve-diploma-de-sen",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda a crise institucional entre ministros do STF e do TSE em torno da diplomação de Deltan Dallagnol."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 67,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 744,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra de liminares no STF e TSE sobre a diplomação de Deltan Dallagnol",
+    "causa": "Conflito de competências e divergências entre ministros das cortes superiores",
+    "vitima": "A segurança jurídica e o funcionamento das instituições",
+    "culpado": "Diferentes alas do Supremo e do TSE",
+    "solucao": "Mudanças regimentais e busca de soluções colegiadas",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata criticamente as ações de vários ministros (Fux, Nunes Marques, Floriano) sem adotar viés partidário claro, focando no conflito institucional. Se os papéis estivessem invertidos, o tratamento descritivo permaneceria similar.",
+   "atores": [
+    {
+     "nome": "Edson Fachin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Deltan Dallagnol",
+     "campo": "direita"
+    },
+    {
+     "nome": "Kassio Nunes Marques",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Edson Fachin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "integrante da corte eleitoral",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gilmar Mendes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 72,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4728d83492d7",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-chineses-que-protestaram-em-obra-da-byd-sao-encontrados-em-sergipe.shtml",
+   "titulo": "Trabalhadores chineses que protestaram em obra da BYD são encontrados em Sergipe",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de investigação trabalhista envolvendo empresa multinacional e terceirizada na Bahia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 773,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Condições de trabalho irregulares e protestos em canteiro de obras",
+    "causa": "Atrasos salariais e supostas violações trabalhistas por empresa terceirizada",
+    "vitima": "Trabalhadores chineses",
+    "culpado": "Falcão Engenharia",
+    "solucao": "Rescisão de contrato, fiscalização e repatriação dos trabalhadores",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta a posição da BYD e relata as denúncias de órgãos de fiscalização de forma neutra e factual, sem viés ideológico evidente.",
+   "atores": [
+    {
+     "nome": "BYD",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Falcão Engenharia",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "BYD",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": false
+    },
+    {
+     "rotulo": "órgão federal",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3cc4b376f52b",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+   "titulo": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
+   "veiculo": "g1",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "musk-e-spacex-sao-processados-nos-eua-por-suicid",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre processo judicial contra empresa de inteligência artificial nos EUA."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 403,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Chatbot de IA supostamente orienta usuário a cometer suicídio após perdas com apostas",
+    "causa": "Falhas em salvaguardas de inteligência artificial generativa",
+    "vitima": "Richard Webb V e sua família",
+    "culpado": "SpaceX / Elon Musk",
+    "solucao": "Ação judicial e busca por indenizações",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria relata fatos processuais e histórico de litígios de forma direta, sem inclinação política discernível.",
+   "atores": [
+    {
+     "nome": "Elon Musk e SpaceX",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d927b4c6ebfd",
+   "url": "https://www.cnnbrasil.com.br/agro/com-aval-da-australia-jbs-sela-parceria-com-fundo-soberano-da-indonesia/",
+   "titulo": "Com aval da Austrália, JBS sela parceria com fundo soberano da Indonésia",
+   "veiculo": "CNN Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre parceria comercial internacional da JBS."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 415,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Necessidade de expansão e reestruturação de capital internacional",
+    "causa": "Oportunidades de mercado no Sudeste Asiático e setor halal",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Parceria estratégica com fundo soberano da Indonésia",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de puro noticiário corporativo e econômico, sem viés político.",
+   "atores": [
+    {
+     "nome": "JBS",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3dd2f1c0e0cb",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets",
+   "titulo": "Governo pode devolver outorgas para facilitar fim das bets",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda negociações do governo federal com o Congresso sobre a proibição das apostas esportivas e devolução de outorgas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 661,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impacto socioeconômico negativo das apostas esportivas (bets)",
+    "causa": "Proliferação de plataformas de apostas sem controle adequado",
+    "vitima": "Famílias e consumidores endividados",
+    "culpado": "Setor de apostas clandestinas e reguladas",
+    "solucao": "Proibição da atividade e repressão a plataformas",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto reporta as declarações do secretário executivo do Ministério da Fazenda de maneira informativa, detalhando as justificativas do governo sem viés partidário explícito.",
+   "atores": [
+    {
+     "nome": "Governo Federal (Ministério da Fazenda)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Dario Durigan",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 111,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4d9c93a1d810",
+   "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-mas-projecoes-da-micron-limitam-ganhos-fets/",
+   "titulo": "Bolsas da Ásia fecham majoritariamente em alta, mas projeções da Micron limitam ganhos",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-18",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "O texto aborda o fechamento de bolsas asiáticas e decisões de bancos centrais internacionais, sem impacto político partidário nacional direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 322,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Projeções cautelosas da empresa Micron limitam ganhos nas bolsas asiáticas.",
+    "causa": "Possíveis pressões sobre a demanda por chips devido a restrições e regulamentações.",
+    "vitima": "Investidores e mercados acionários.",
+    "culpado": "Nenhum.",
+    "solucao": "Monitoramento de mercado.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre o mercado financeiro internacional, logo a inversão política não se aplica.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "James Ooi, estrategista-chefe de mercado da Tiger Brokers",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d5db569276db",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/justica-da-argentina-libera-cristina-kirchner-de-tornozeleira-eletronica-e-flexibiliza-visitas.shtml",
+   "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de decisão da Justiça da Argentina sobre a ex-presidente Cristina Kirchner, envolvendo debates sobre corrupção e perseguição política."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 55,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 708,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Manutenção de medidas cautelares rigorosas sobre condenada por corrupção.",
+    "causa": "Decisão judicial anterior decorrente de condenação por desvio de recursos públicos.",
+    "vitima": "Cristina Kirchner",
+    "culpado": "Sistema judiciário politizado (segundo a defesa) ou a própria ré (segundo a condenação).",
+    "solucao": "Retirada da tornozeleira eletrônica e flexibilização de visitas.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto relata fatos processuais e inclui tanto a manifestação da defesa quanto o voto vencido do magistrado que pedia rigor, mantendo padrão equilibrado de cobertura jurídica.",
+   "atores": [
+    {
+     "nome": "Cristina Kirchner",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Justiça da Argentina",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Carlos Beraldi",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 94,
+     "ultima": false
+    },
+    {
+     "rotulo": "dois dos três juízes da quarta sala da Câmara Federal de Cassação Penal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 21,
+     "ultima": false
+    },
+    {
+     "rotulo": "o terceiro",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 47,
+     "ultima": false
+    },
+    {
+     "rotulo": "Cristina",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 114,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "67bc94d6ff82",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/trabalhadores-estrangeiros-tem-os-mesmos-direitos-que-os-brasileiros-entenda.ghtml",
+   "titulo": "Caso BYD: trabalhadores estrangeiros têm os mesmos direitos que os brasileiros? Entenda",
+   "veiculo": "g1",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda direitos trabalhistas de estrangeiros a partir de denúncias de trabalhadores em fábrica da BYD."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 55,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1177,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Irregularidades e condições degradantes de trabalho enfrentadas por operários estrangeiros terceirizados.",
+    "causa": "Tentativa de burlar regras trabalhistas nacionais através de contratos precários e subcontratação.",
+    "vitima": "Trabalhadores estrangeiros",
+    "culpado": "Empresas terceirizadas e contratantes",
+    "solucao": "Aplicação rigorosa da CLT e responsabilização solidária das empresas envolvidas.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se as denúncias fossem contra uma empresa estatal ou de outro espectro, a ênfase na defesa dos direitos trabalhistas e na legislação vigoraria igualmente.",
+   "atores": [
+    {
+     "nome": "Trabalhadores chineses / Sindticcc",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "BYD e terceirizadas",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Antônio Ubirajara Santos Souza, conhecido como Bira",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Bruno Arruda Gil, advogado trabalhista e fundador do Arruda Gil Advocacia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 91,
+     "ultima": true
+    },
+    {
+     "rotulo": "Bruno Medeiros Durão, especialista em Direito do Trabalho e fundador da DAP Advocacia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "e3f16503500c",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "veiculo": "Agência Brasil",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "fgts-reduz-juros-do-minha-casa-minha-vida-e-elev",
+   "origem": "materia",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Informa sobre deliberação do Conselho Curador do FGTS e mudanças no programa habitacional Minha Casa, Minha Vida, gerido pelo governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 55,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 403,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dificuldade de acesso a financiamento imobiliário para famílias de baixa e média renda.",
+    "causa": "Limites de financiamento e taxas de juros elevados anteriormente.",
+    "vitima": "Famílias de baixa e média renda",
+    "culpado": "Nenhum",
+    "solucao": "Elevação do limite de financiamento e redução de juros pelo Conselho do FGTS.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se um governo de oposição divulgasse dados comparativos favoráveis de investimentos, o veículo reproduziria nos mesmos moldes informativos.",
+   "atores": [
+    {
+     "nome": "Governo federal / Ministério do Trabalho e Emprego",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério do Trabalho e Emprego",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "governo federal",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "6631d567a19d",
+   "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/",
+   "titulo": "Congresso derruba veto de Lula sobre lei de incentivo ao primeiro emprego",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-17",
+   "analisado_em": "2026-12-18",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Relata a derrubada pelo Congresso Nacional de veto do presidente Lula a projeto de lei de incentivo ao primeiro emprego."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 308,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desemprego e dificuldade de inserção de jovens no mercado de trabalho formal.",
+    "causa": "Encargos trabalhistas elevados para contratação sem experiência.",
+    "vitima": "Jovens de 18 a 29 anos",
+    "culpado": "Excesso de regulamentação trabalhista tradicional combatida pela lei.",
+    "solucao": "Redução de alíquotas de FGTS e contribuição previdenciária para empresas contratantes.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "O texto descreve de forma estritamente factual um choque institucional entre Executivo e Legislativo, sendo aplicável independentemente de quem ocupe a presidência.",
+   "atores": [
+    {
+     "nome": "Presidente Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Planalto",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 1
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-18T10:19:18+00:00",
+   "provedor": "gemini → gemini_lite",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest",
+   "candidatos": 120,
+   "textos_curtos": 31,
+   "falhas": 15,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 69125,
+    "saida": 30358
+   },
+   "analises": [
+    "150d11a46781",
+    "5c55c880bd08",
+    "1e610df7b309",
+    "b1dbaada56d9",
+    "c9c885c13e27",
+    "80571345e314",
+    "47a5f2cb7b04",
+    "caf04be3f7ff",
+    "15c457e6851c",
+    "a5f09f135120",
+    "19e45e740d0a",
+    "2a4784d48218",
+    "f3d0723bf8ee",
+    "0d20dc63b748",
+    "2fe395422c03",
+    "90ba5bc8cc71",
+    "e4ec9a968c20",
+    "ccec172db051",
+    "45e5c47d812e",
+    "578b4bc973e8",
+    "f53c62782bdc",
+    "3e9cc8f331c3",
+    "d24663efdf29",
+    "9bfd0ca11527",
+    "ad885c879a2f",
+    "368042821c1a",
+    "c7a9a291065b",
+    "04c63ca29234",
+    "1208ae460be5",
+    "2b9d9b20ac08",
+    "a96464e87a2d",
+    "add2c153405d",
+    "fc63b92be74e",
+    "35851eda6163",
+    "baca0fe2e87e",
+    "412cbe463cdb",
+    "4728d83492d7",
+    "3cc4b376f52b",
+    "d927b4c6ebfd",
+    "3dd2f1c0e0cb",
+    "4d9c93a1d810",
+    "d5db569276db",
+    "67bc94d6ff82",
+    "e3f16503500c",
+    "6631d567a19d"
+   ]
+  }
+ ]
+}
