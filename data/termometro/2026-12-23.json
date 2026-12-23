@@ -1,0 +1,4693 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-23",
+ "analises": [
+  {
+   "id": "d0f72b8986e3",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-se-diz-vitima-de-perseguicao-apos-operacao-da-pf.ghtml",
+   "titulo": "Flávio Bolsonaro se diz vítima de ‘perseguição’ após operação da PF",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "pf-mira-flavio-bolsonaro-e-advogado-willer-tomaz",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Texto sobre operação da PF contra Flávio Bolsonaro e acusações de perseguição política por parte do STF, envolvendo disputa pela presidência do Senado."
+   },
+   "estado": "ok",
+   "T": 6,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 47,
+    "rotulo": "Fraca",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 460,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 6.27,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 6.27
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Flávio Bolsonaro é alvo de operação de busca e apreensão da PF, que ele classifica como perseguição.",
+    "causa": "A operação teria sido autorizada por Alexandre de Moraes para intimidar a oposição e investigar lavagem de dinheiro.",
+    "vitima": "Flávio Bolsonaro, que se diz perseguido pelo Judiciário.",
+    "culpado": "Alexandre de Moraes e a PF, segundo a acusação de Flávio.",
+    "solucao": "Não há solução proposta; Flávio pede fim da perseguição e nega irregularidades.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "Se a operação fosse contra um político de esquerda e ele acusasse Moraes de perseguição, o texto provavelmente daria mais espaço à versão do ministro ou da PF; aqui, apenas a versão de Flávio é apresentada.",
+   "atores": [
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Davi Alcolumbre",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Rogério Marinho",
+     "campo": "direita"
+    },
+    {
+     "nome": "Willer Tomaz",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O candidato derrotado na disputa à Presidência, senador Flávio Bolsonaro (PL-RJ)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 125,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 125
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Ele também acusou o ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de autorizar a operação para intimidar a oposição",
+     "paragrafo": "P1",
+     "direcao": "direita",
+     "contribuicao": 6.27,
+     "explicacao": "A acusação de Flávio é relatada sem qualquer contraponto de Moraes ou da PF; o texto dá voz apenas ao acusador.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "Flávio Bolsonaro",
+     "desfavorece": "Alexandre de Moraes",
+     "ressalva": "O texto é uma notícia sobre a declaração de Flávio, e pode não ter havido resposta até a publicação."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5152b8cd23cc",
+   "url": "https://c-level.folha.uol.com.br/ia/2026/12/como-os-controles-de-exportacao-de-chips-dos-eua-afetam-a-nvidia-e-o-mundo.shtml",
+   "titulo": "Como os controles de exportação de chips dos EUA afetam a Nvidia e o mundo",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "congresso-dos-eua-aprova-novas-restricoes-a-expo",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto sobre controles de exportação de chips dos EUA que afetam a China e aliados, envolvendo disputa comercial e tecnológica."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 47,
+    "rotulo": "Fraca",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1038,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 2.75,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "OMISSAO": 2.75
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controles de exportação de chips dos EUA restringem acesso da China a tecnologia avançada e afetam empresas globais.",
+    "causa": "Pacote de leis aprovado pelo Congresso dos EUA para limitar o acesso da China a chips e equipamentos.",
+    "vitima": "Empresas como Nvidia, ASML e fabricantes chineses, além de aliados dos EUA.",
+    "culpado": "Governo dos EUA, que impõe as restrições.",
+    "solucao": "Não há solução proposta; texto discute impactos e possíveis retaliações.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Se os papéis fossem invertidos (China impondo controles e EUA reclamando), o texto provavelmente daria voz a críticos e afetados, mas também a um defensor da medida, o que não ocorre aqui.",
+   "atores": [
+    {
+     "nome": "Governo e Congresso dos EUA",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "China e empresas chinesas",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Nvidia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "ASML",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Países Baixos, Japão e Coreia do Sul",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "União Europeia",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Poe Zhao, analista independente de tecnologia chinesa e fundador da Hello China Tech",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": false
+    },
+    {
+     "rotulo": "A ASML",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "O primeiro-ministro dos Países Baixos, Rob Jetten",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "outros parlamentares holandeses",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "A presidente da Comissão Europeia, Ursula von der Leyen",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": false
+    },
+    {
+     "rotulo": "O Ministério do Comércio da China",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": true
+    },
+    {
+     "rotulo": "pessoas familiarizadas com o assunto",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "OMISSAO",
+     "citacao": "O Congresso dos Estados Unidos enviou nesta segunda-feira (21) ao presidente Donald Trump um pacote de leis de controle de exportações",
+     "paragrafo": "P2",
+     "direcao": "direita",
+     "contribuicao": 2.75,
+     "explicacao": "A medida é dos EUA, mas o texto não dá voz a nenhum defensor; todas as fontes são críticas ou afetadas.",
+     "intensidade": 2,
+     "certeza": 0.7,
+     "eixo": "economico",
+     "ressalva": "O texto pode ter sido escrito antes de os EUA se pronunciarem, ou a reportagem pode ter procurado e não obtido resposta."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "9692522d5ce3",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+   "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Texto sobre denúncia do MP-RJ contra policiais militares por obstruírem câmeras corporais em operação que resultou em 122 mortes; envolve segurança pública e responsabilização."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 595,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Policiais militares obstruíram câmeras corporais durante operação que resultou em 122 mortes.",
+    "causa": "Desobediência a ordens superiores e obstrução deliberada das câmeras para evitar registro da atuação.",
+    "vitima": "Moradores do Complexo da Penha e a sociedade, que perdeu o registro da ação policial.",
+    "culpado": "Os quatro policiais militares do Bope denunciados pelo MP-RJ.",
+    "solucao": "Responsabilização criminal e colaboração da PM com as investigações.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é factual e baseado em documentos do MP; se os lados fossem trocados, a estrutura seria a mesma.",
+   "atores": [
+    {
+     "nome": "Policiais militares do Bope",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Ministério Público do Rio de Janeiro (MP-RJ)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Polícia Militar do Rio de Janeiro",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Moradores do Complexo da Penha",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O Ministério Público do Estado do Rio de Janeiro (MP-RJ)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 40,
+     "ultima": true
+    },
+    {
+     "rotulo": "A Assessoria de Imprensa da Secretaria de Estado de Polícia Militar",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "as defesas dos policiais militares",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "O Grupo de Atuação em Segurança Pública (Gaesp)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A Assessoria de Imprensa da Secretaria de Estado de Polícia Militar respondeu à reportagem que a Corregedoria Geral da Corporação tem colaborado sistematicamente com o Ministério Público",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto ouve a PM, que nega compactuar com desvios, e informa que as defesas não foram localizadas, mantendo equilíbrio.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "048cb22846f0",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/22/cnh-do-brasil.ghtml",
+   "titulo": "CNH do Brasil: motoristas economizaram R$ 8,2 bilhões em um ano com novas regras",
+   "veiculo": "g1",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto sobre balanço de novas regras da CNH, com dados de economia e aumento de candidatos; envolve política pública de trânsito."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 588,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Novas regras da CNH reduziram custos e aumentaram a procura, mas a emissão de carteiras não acompanhou o crescimento.",
+    "causa": "Redução de custos e tempo, mas gargalos nos Detrans (taxas, exames, provas) criam funil.",
+    "vitima": "Candidatos à CNH, que enfrentam filas e custos residuais.",
+    "culpado": "Detrans, que não se adaptaram ao aumento de demanda.",
+    "solucao": "Não há solução proposta; o texto aponta gargalos e desafios.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto é factual e baseado em balanço oficial; se os lados fossem trocados, a estrutura seria a mesma.",
+   "atores": [
+    {
+     "nome": "Ministério dos Transportes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Adrualdo de Lima Catão",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Detrans",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Candidatos à CNH",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O Ministério dos Transportes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "o secretário nacional de Trânsito, Adrualdo de Lima Catão",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 153,
+     "ultima": true
+    },
+    {
+     "rotulo": "a Associação Nacional dos Detrans",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Procurada, a Associação Nacional dos Detrans não respondeu à reportagem até a publicação do texto.",
+     "paragrafo": "P20",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto procurou a Associação Nacional dos Detrans, que não respondeu, e informa isso, o que é uma prática de contraponto.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "b891f39d2936",
+   "url": "https://umsoplaneta.globo.com/biodiversidade/noticia/2026/12/22/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao.ghtml",
+   "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto sobre os 20 anos da Lei da Mata Atlântica, com dados de desmatamento e restauração, e alerta sobre flexibilização da lei; envolve política ambiental."
+   },
+   "estado": "ok",
+   "T": -6,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1153,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -6.27,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -6.27
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A Lei da Mata Atlântica completa 20 anos com recuperação, mas o bioma ainda tem apenas 32% de cobertura e sofre pressão de flexibilização.",
+    "causa": "Historicamente, desmatamento; atualmente, mudanças na Lei Geral do Licenciamento Ambiental que flexibilizam a supressão de vegetação em regeneração.",
+    "vitima": "A Mata Atlântica e a população que depende dela.",
+    "culpado": "Bancada ruralista e interesses que pressionam pela flexibilização.",
+    "solucao": "Valorização da floresta em pé, pagamento por serviços ambientais e vigilância da sociedade.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se os lados fossem trocados (ruralistas defendendo a flexibilização e ambientalistas criticando), o texto provavelmente daria mais espaço aos ruralistas, o que não ocorre aqui.",
+   "atores": [
+    {
+     "nome": "Fundação SOS Mata Atlântica",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Bancada ruralista",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo e legisladores de 2006",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Fábio Feldmann",
+     "campo": "centro"
+    },
+    {
+     "nome": "Inpe",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Supremo Tribunal Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 212,
+     "ultima": true
+    },
+    {
+     "rotulo": "O diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 145,
+     "ultima": false
+    },
+    {
+     "rotulo": "dados da Coleção 11 de mapas anuais de cobertura e uso da terra do MapBiomas",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 357,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro, o efeito imediato observado foi a queda abrupta da devastação",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -6.27,
+     "explicacao": "O texto dá voz apenas a ambientalistas da SOS, sem ouvir ruralistas ou o setor que pressiona pela flexibilização.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "geral",
+     "favorece": "Fundação SOS Mata Atlântica",
+     "desfavorece": "Bancada ruralista",
+     "ressalva": "O texto é uma reportagem comemorativa, e pode ter procurado outros lados sem sucesso."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "68ba7f30b575",
+   "url": "https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/",
+   "titulo": "Fundo imobiliário eleva aluguel em 18,5% e renova contrato com a Azul até 2031",
+   "veiculo": "InfoMoney",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata um acordo comercial entre um fundo imobiliário e uma empresa aérea, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 214,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhuma",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre negócios, sem viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4c30d1d57f76",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nomes-cotados-para-a-fazenda-sao-teste-de-autonomia-de-trabuco-diante-de-lula-e-do-pt-dizem-especialistas/",
+   "titulo": "Nomes cotados para a Fazenda são teste de autonomia de Trabuco diante de Lula e do PT, dizem especialistas",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Analisa a formação da equipe econômica do futuro governo e as tensões políticas internas com o PT."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 588,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Resistências internas no PT à autonomia de Trabuco e à equipe econômica ortodoxa",
+    "causa": "Diferenças de visão econômica entre o futuro ministro e setores do partido",
+    "vitima": "A autonomia do ministro da Fazenda",
+    "culpado": "Setores do PT",
+    "solucao": "Garantir aval de Lula para a equipe técnica",
+    "motor_moral": "prudência"
+   },
+   "teste_inversao": "Se os papéis estivessem invertidos, o texto manteria a mesma estrutura de análise sobre pressões políticas na montagem de ministérios.",
+   "atores": [
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "Lula",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "PT",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Marcelo Fonseca, economista-chefe da CVPar Investimentos",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Rafael Favetti, sócio da Fatto Inteligência Política",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": false
+    },
+    {
+     "rotulo": "analista de Política da CNN Jussara Soares",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "143f2ca208bd",
+   "url": "https://www.seudinheiro.com/2026/politica/mdb-tera-ao-menos-3-ministerios-no-governo-lula-4-confira-todos-os-ministros-ja-divulgados-julw/",
+   "titulo": "MDB terá ao menos 3 ministérios no governo Lula 4; veja todos os ministros já divulgados e quem mais é cotado",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de negociações de cargos e ministérios entre o governo e partidos políticos para a composição da base governista."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 611,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de garantir governabilidade no Congresso por meio de alianças partidárias",
+    "causa": "Composição pluripartidária do governo",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Distribuir cargos ministeriais para partidos aliados",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve fatos de negociação política de forma neutra e seria redigido da mesma forma para qualquer governo.",
+   "atores": [
+    {
+     "nome": "Lula",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "MDB",
+     "campo": "centro"
+    },
+    {
+     "nome": "Republicanos",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "presidente do MDB, Baleia Rossi",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "57d8dd6c786b",
+   "url": "https://www.poder360.com.br/poder-saude/china-tem-3-casos-e-uma-morte-por-virus-mers-oms-monitora/",
+   "titulo": "China tem 3 casos e uma morte por vírus Mers; OMS monitora",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre registros de casos de vírus Mers na China e monitoramento pela OMS, com relevância para saúde pública internacional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 575,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Surgimento de casos de infecção por vírus Mers na China",
+    "causa": "Transmissão associada a reservatórios animais",
+    "vitima": "Pacientes infectados",
+    "culpado": "Nenhum",
+    "solucao": "Monitoramento e medidas de prevenção sanitária recomendadas pela OMS",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata dados de saúde pública de forma puramente factual e técnica, aplicável a qualquer país.",
+   "atores": [
+    {
+     "nome": "Autoridades de saúde da China",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "OMS",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridades chinesas",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "OMS",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "cc8770158a7e",
+   "url": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-azul-azul3-ate-2031-e-eleva-aluguel-em-185-ifix-ensaia-recuperacao-igdl/",
+   "titulo": "Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação",
+   "veiculo": "Money Times",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Relato financeiro sobre fundos imobiliários e renovação de contrato, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 287,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhuma",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto estritamente informativo sobre o mercado financeiro.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9b6fa4752e40",
+   "url": "https://www.gazetaesportiva.com/futebol-feminino/supremo-tribunal-da-espanha-confirma-condenacao-de-rubiales-por-beijo-sem-consentimento-em-jenni-hermoso/",
+   "titulo": "Supremo Tribunal da Espanha confirma condenação de Rubiales por beijo sem consentimento em Jenni Hermoso",
+   "veiculo": "Gazeta Esportiva",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "instituicoes",
+     "costumes"
+    ],
+    "justificativa": "O texto relata a decisão judicial definitiva de um tribunal espanhol sobre um caso de repercussão internacional envolvendo consentimento e abuso sexual."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 463,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Condenação definitiva por beijo sem consentimento e agressão sexual",
+    "causa": "Ato de assédio praticado sem o consentimento da atleta",
+    "vitima": "Jenni Hermoso",
+    "culpado": "Luis Rubiales",
+    "solucao": "Manutenção da pena de multa, indenização e medidas restritivas",
+    "motor_moral": "dignidade_e_consentimento"
+   },
+   "teste_inversao": "O texto descreve fatos processuais e decisões de uma corte estrangeira sem viés partidário nacional, sendo aplicável de forma idêntica a qualquer caso equivalente.",
+   "atores": [
+    {
+     "nome": "Luis Rubiales",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Jenni Hermoso",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Supremo Tribunal da Espanha",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Supremo Tribunal da Espanha",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 48,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4be8672e540e",
+   "url": "https://www.suno.com.br/noticias/petrobras-petr4-estrategia-precos-combustiveis-novo-diretor/",
+   "titulo": "Petrobras (PETR4) estende prazo de avaliação dos preços dos combustíveis e elege diretor",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "petrobras-estende-ate-junho-de-2027-prazo-de-apu",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de decisão corporativa da Petrobras sobre prazos de avaliação de preços e nomeação de diretoria."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 377,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de extensão de prazo para avaliação de preços de combustíveis devido a choques internacionais",
+    "causa": "Choque extraordinário e inédito dos preços internacionais do petróleo em 2026",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Prorrogação excepcional do período de apuração e efetivação de diretor",
+    "motor_moral": "responsabilidade_economica"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre um comunicado de empresa estatal, mantendo tom neutro e descritivo.",
+   "atores": [
+    {
+     "nome": "Petrobras",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "William Vella Nozaki",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "estatal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "97940239ba86",
+   "url": "https://neofeed.com.br/negocios/casas-bahia-ja-renegocia-plano-de-rj-prioriza-fornecedores-e-tenta-reduzir-necessidade-de-r-2-bi/",
+   "titulo": "Casas Bahia já renegocia plano de RJ, prioriza fornecedores e tenta reduzir necessidade de R$ 2 bi",
+   "veiculo": "NeoFeed",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "casas-bahia-apresenta-plano-de-recuperacao-judic",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre o processo de recuperação judicial da rede varejista Casas Bahia e suas negociações com credores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 937,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crise financeira e dívidas bilionárias da varejista",
+    "causa": "Endividamento corporativo estrutural resolvido via recuperação judicial",
+    "vitima": "Credores e fornecedores",
+    "culpado": "Nenhum apontado",
+    "solucao": "Renegociação de plano de recuperação judicial e busca por financiamento DIP",
+    "motor_moral": "viabilidade_economica"
+   },
+   "teste_inversao": "O texto aborda um processo empresarial corporativo com base em fontes de mercado, mantendo o padrão de cobertura de reestruturação financeira.",
+   "atores": [
+    {
+     "nome": "Casas Bahia",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "fontes ouvidas pelo NeoFeed",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d6cbff74eed8",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/22/moraes-reduz-penas-de-mais-50-condenados-pelo-8-de-janeiro.ghtml",
+   "titulo": "Moraes reduz penas de mais 50 condenados pelo 8 de janeiro",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "moraes-aplica-lei-da-dosimetria-e-reduz-penas-de",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Aborda decisões do STF sobre revisão de penas de condenados pelos atos de 8 de janeiro de 2023."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 295 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 295,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dosimetria e cálculo de penas aplicadas aos condenados pelos atos de 8 de janeiro",
+    "causa": "Aplicação da nova Lei da Dosimetria validada pelo plenário do STF",
+    "vitima": "Estado Democrático de Direito",
+    "culpado": "Condenados pelos atos golpistas",
+    "solucao": "Recálculo e redução de penas prioritariamente para presos e penas menores",
+    "motor_moral": "aplicacao_da_lei"
+   },
+   "teste_inversao": "A notícia relata os atos processuais de forma estritamente impessoal e baseada em deliberações do tribunal.",
+   "atores": [
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Supremo Tribunal Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Supremo",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "10d54b2ec85c",
+   "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lider-do-governo-diz-que-equipe-de-trabuco-devera-estar-alinhada-a-prioridades-de-lula.shtml",
+   "titulo": "Líder do governo diz que equipe de Trabuco deverá estar alinhada a prioridades de Lula",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "opiniao",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Texto aborda a articulação política do governo federal em relação à equipe econômica liderada por Luiz Trabuco."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 402,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Possível desalinhamento entre o perfil liberal de novos secretários e o projeto político do governo",
+    "causa": "Composição de equipe com nomes de perfil econômico mais liberal",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Alinhamento obrigatório com as prioridades políticas e sociais do presidente Lula",
+    "motor_moral": "lealdade_politica"
+   },
+   "teste_inversao": "O texto relata a posição do líder do governo sobre as nomeações, dando voz institucional ao representante da base governista.",
+   "atores": [
+    {
+     "nome": "Luiz Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "Alencar Santana",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Alencar Santana",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 66,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 66,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fce8431f967c",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/22/starship-space-x-texas-1a-recuperacao-completa-foguete-orbital.ghtml",
+   "titulo": "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
+   "veiculo": "g1",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata um avanço tecnológico e espacial da empresa SpaceX, sem controvérsias políticas diretas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 484,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O alto custo dos lançamentos espaciais com foguetes descartáveis.",
+    "causa": "Falta de tecnologia de reutilização completa de foguetes orbitais.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Recuperação total dos componentes do foguete para baratear o acesso ao espaço.",
+    "motor_moral": "inovacao"
+   },
+   "teste_inversao": "O texto relata um fato tecnológico de interesse geral e seria redigido exatamente da mesma forma independentemente da figura pública envolvida.",
+   "atores": [
+    {
+     "nome": "Elon Musk",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Elon Musk",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "81171fc4a72f",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/policiais-do-bope-viram-reus-por-interferir-em-cameras-corporais-durante-megaoperacao-contencao-no-rio/",
+   "titulo": "Policiais do Bope viram réus por interferir em câmeras corporais durante megaoperação Contenção no Rio",
+   "veiculo": "CNN Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de denúncia contra policiais militares por fraude em câmeras corporais durante operação letal no Rio de Janeiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 717,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Interferência em câmeras corporais por policiais militares durante operação policial.",
+    "causa": "Desobediência a ordens superiores e tentativa de ocultar ações durante operação.",
+    "vitima": "A sociedade e os alvos da operação com registro comprometido.",
+    "culpado": "Policiais militares do Bope.",
+    "solucao": "Responsabilização criminal e punição dos envolvidos pelo Ministério Público e Justiça.",
+    "motor_moral": "lei_e_ordem"
+   },
+   "teste_inversao": "O texto segue padrão informativo e neutro ao relatar uma denúncia formal do Ministério Público, abrindo espaço para a defesa.",
+   "atores": [
+    {
+     "nome": "MPRJ",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Policiais do Bope",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Polícia Militar",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3339cd8094fc",
+   "url": "https://www.moneytimes.com.br/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/",
+   "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a situação jurídica de políticos eleitos cujos mandatos podem ser barrados pela Justiça Eleitoral."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 883,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Políticos diplomados com risco de perderem seus mandatos devido a contestações judiciais e eleitorais.",
+    "causa": "Processos de inelegibilidade, investigações criminais e rejeição de contas.",
+    "vitima": "Eleitores dos candidatos sob risco de anulação de votos.",
+    "culpado": "Os políticos citados nas denúncias e investigações.",
+    "solucao": "Julgamento e decisão pelos tribunais superiores (TSE e STF).",
+    "motor_moral": "integridade"
+   },
+   "teste_inversao": "O tratamento dado aos diferentes políticos citados é factual e fundamentado em decisões judiciais e ações do MPE, independentemente do espectro político.",
+   "atores": [
+    {
+     "nome": "Deltan Dallagnol",
+     "campo": "direita"
+    },
+    {
+     "nome": "Ministério Público Eleitoral",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Procuradoria-Geral Eleitoral",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c7abf511d127",
+   "url": "https://www.seudinheiro.com/2026/carreiras/quem-trabalha-no-natal-e-ano-novo-tem-direito-a-folga-mas-e-os-dias-24-e-31-entenda-as-regras-do-fim-de-ano-e-das-ferias-coletivas-giov/",
+   "titulo": "Trabalho no Natal e Ano Novo rende folga, mas e os dias 24 e 31? Entenda as regras das datas de fim de ano e das férias coletivas",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Explica direitos trabalhistas, regras de feriados de fim de ano, férias coletivas e recesso na legislação brasileira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 91,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 921,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Dúvidas sobre regras de trabalho, folgas e compensações nos feriados de Natal e Ano Novo.",
+    "causa": "Legislação trabalhista e exceções para determinadas categorias profissionais.",
+    "vitima": "Trabalhadores escalados para expediente em datas festivas.",
+    "culpado": "Nenhum.",
+    "solucao": "Consulta a acordos coletivos, convenções e departamentos de recursos humanos.",
+    "motor_moral": "justica_social"
+   },
+   "teste_inversao": "O texto tem caráter puramente utilitário e explicativo sobre leis trabalhistas, sem viés político.",
+   "atores": [
+    {
+     "nome": "Trabalhadores",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Empregadores",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c7615dd8c214",
+   "url": "https://www.gazetaesportiva.com/times/argentina/justica-argentina-condena-seis-profissionais-de-saude-pela-morte-de-maradona/",
+   "titulo": "Justiça condena os seis acusados pela morte de Diego Maradona",
+   "veiculo": "Gazeta Esportiva",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Relata a condenação judicial de profissionais de saúde pela morte de Diego Maradona."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 502,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Negligência médica que resultou na morte de Diego Maradona.",
+    "causa": "Omissões e falhas de cuidados por parte dos profissionais de saúde durante internação domiciliar.",
+    "vitima": "Diego Maradona e seus familiares.",
+    "culpado": "Os seis profissionais de saúde condenados.",
+    "solucao": "Condenação judicial dos responsáveis.",
+    "motor_moral": "justica"
+   },
+   "teste_inversao": "A notícia cobre um veredito judicial de grande repercussão internacional de maneira estritamente factual e descritiva.",
+   "atores": [
+    {
+     "nome": "Leopoldo Luque e outros réus",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Justiça argentina",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Patricio Ferrari",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "Cosme Iribarren",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    },
+    {
+     "rotulo": "Verónica Ojeda",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "79fe7b9bac0f",
+   "url": "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil/",
+   "titulo": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "brasil-e-eua-encerram-impasse-diplomatico-com-av",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de relações diplomáticas entre Brasil e Estados Unidos e a troca de agréments consulares."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 244 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 244,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Conflito diplomático sobre vistos entre Brasil e EUA",
+    "causa": "Falta de reciprocidade diplomática inicial na aprovação de embaixadores",
+    "vitima": "Embaixadora brasileira com visto cancelado",
+    "culpado": "Falta de reciprocidade na aprovação de embaixador",
+    "solucao": "Acordo mútuo para aceitação de embaixador e restauração de visto",
+    "motor_moral": "reciprocidade"
+   },
+   "teste_inversao": "O texto é estritamente descritivo e neutro sobre o acordo bilateral, sem julgamentos de valor.",
+   "atores": [
+    {
+     "nome": "Governo dos EUA",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo brasileiro",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Daniel Perez",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": true
+    },
+    {
+     "rotulo": "Departamento de Estado dos EUA",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "b335a5a5fe7b",
+   "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-adota-com-conciliador-e-diz-que-respeita-acordo-de-lula-com-mdb.shtml",
+   "titulo": "Nunes adota tom conciliador e diz que respeita acordo de Lula com MDB",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Aborda alinhamentos políticos municipais, federais e liberação de créditos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 402,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de destravar operações de crédito para a capital",
+    "causa": "Diferenças políticas anteriores entre prefeito e presidente",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Acordo entre o MDB e o governo federal para cooperação",
+    "motor_moral": "pragmatismo"
+   },
+   "teste_inversao": "O texto relata declarações do prefeito de forma factual e contextualizada com dados financeiros.",
+   "atores": [
+    {
+     "nome": "Ricardo Nunes",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Lula",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ricardo Nunes",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 44,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 44
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "515a6e3f661c",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
+   "titulo": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+   "veiculo": "g1",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "congresso-dos-eua-aprova-novas-restricoes-a-expo",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata de sanções comerciais, tecnologia e relações geopolíticas entre EUA, Brasil e China."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1275,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Inclusão do Brasil em lista de restrição de chips de IA dos EUA",
+    "causa": "Temor de desvio de tecnologia para a China e segurança nacional americana",
+    "vitima": "Nenhuma",
+    "culpado": "Possível uso de infraestrutura por empresas chinesas",
+    "solucao": "Licenciamento prévio e controle de exportações",
+    "motor_moral": "segurança_nacional"
+   },
+   "teste_inversao": "A cobertura expõe diferentes perspectivas de analistas e consultorias sem tomar partido.",
+   "atores": [
+    {
+     "nome": "Governo dos EUA",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo brasileiro",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Escritório de Indústria e Segurança (BIS)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 96,
+     "ultima": false
+    },
+    {
+     "rotulo": "Abhishek Goyal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mordor Intelligence",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3765cbb056b4",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cnh-do-brasil-reduz-em-r-82-bi-gastos-de-motoristas-no-primeiro-ano-de-novas-regras/",
+   "titulo": "CNH do Brasil reduz em R$ 8,2 bi gastos de motoristas no primeiro ano de novas regras",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Relata os impactos econômicos de um programa governamental federal (CNH do Brasil)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 335,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Alto custo para obtenção da Carteira Nacional de Habilitação",
+    "causa": "Regras anteriores burocráticas e onerosas",
+    "vitima": "Cidadãos motoristas",
+    "culpado": "Antigo modelo de habilitação",
+    "solucao": "Implementação do programa CNH do Brasil",
+    "motor_moral": "eficiência_econômica"
+   },
+   "teste_inversao": "O texto baseia-se em dados quantitativos oficiais divulgados em balanço.",
+   "atores": [
+    {
+     "nome": "Ministério dos Transportes / Senatran",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Senatran",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "0f17fe36fae3",
+   "url": "https://www.moneytimes.com.br/bc-diz-que-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos-fets/",
+   "titulo": "BC diz que atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata de cooperação regulatória e técnica entre órgãos estatais (BC e CVM)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 263 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 263,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Regulação e supervisão de novos ativos tokenizados e criptoativos",
+    "causa": "Surgimento de novas tecnologias financeiras",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Atuação coordenada entre BC e CVM",
+    "motor_moral": "cooperação_institucional"
+   },
+   "teste_inversao": "O texto transmite informações oficiais institucionais de forma direta e neutra.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Comissão de Valores Mobiliários (CVM)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Banco Central (BC)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 60,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5d23fa0d10d8",
+   "url": "https://www.gazetaesportiva.com/times/argentina/quem-sao-os-acusados-no-julgamento-pela-morte-de-diego-maradona/",
+   "titulo": "Quem são os acusados no julgamento pela morte de Diego Maradona?",
+   "veiculo": "Gazeta Esportiva",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata-se de cobertura de um julgamento criminal sobre a morte de Diego Maradona, sem contendas político-partidárias nacionais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 633,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A morte de Diego Maradona por suposta negligência médica.",
+    "causa": "Desorganização e falhas na equipe médica durante a convalescença.",
+    "vitima": "Diego Maradona",
+    "culpado": "Profissionais da saúde acusados no processo.",
+    "solucao": "Responsabilização e condenação judicial dos envolvidos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Sim, o texto relata fatos de um processo judicial e daria o mesmo tratamento a qualquer réu, listando acusação e defesa.",
+   "atores": [
+    {
+     "nome": "Ministério Público",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Leopoldo Luque",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério Público",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    },
+    {
+     "rotulo": "sua defesa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 11,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O Ministério Público pediu para ele 12 anos de prisão",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta de forma simétrica as acusações do Ministério Público e as posições e pedidos das defesas de cada acusado.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral",
+     "desfavorece": "Leopoldo Luque"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c6a6f4443295",
+   "url": "https://www.poder360.com.br/poder-governo/acordo-sobre-embaixadores-abre-caminho-para-negociacoes-diz-itamaraty/",
+   "titulo": "Itamaraty: acordo sobre embaixadores abre caminho para negociações",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "brasil-e-eua-encerram-impasse-diplomatico-com-av",
+   "origem": "materia",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda relações diplomáticas, acordos de embaixadores e comércio exterior entre Brasil e Estados Unidos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 571,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Imbróglio diplomático e comercial envolvendo vistos de embaixadores e tarifas.",
+    "causa": "Reciprocidade e divergências em questões comerciais e políticas entre Brasil e EUA.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum explicitamente apontado como único culpado.",
+    "solucao": "Acordo mútuo para restauração de vistos e retomada de negociações.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Sim, o tratamento dado aos comunicados do governo brasileiro e norte-americano é simétrico.",
+   "atores": [
+    {
+     "nome": "Itamaraty / Governo brasileiro",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Itamaraty",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 61,
+     "ultima": false
+    },
+    {
+     "rotulo": "Departamento de Estado dos EUA",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 61,
+    "direita": 23
+   },
+   "falas": 7,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "6a1d770446ec",
+   "url": "https://www.seudinheiro.com/2026/politica/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf-julw/",
+   "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "pf-mira-flavio-bolsonaro-e-advogado-willer-tomaz",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Investigação da Polícia Federal envolvendo senador da oposição, transações financeiras e suspeitas de lavagem de dinheiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 869,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Suposto esquema de lavagem de dinheiro e ocultação de recursos ilícitos.",
+    "causa": "Movimentações financeiras atípicas e uso de plataformas de apostas e contas de terceiros.",
+    "vitima": "Nenhuma",
+    "culpado": "Investigados (Flávio Bolsonaro e Willer Tomaz), segundo a PF.",
+    "solucao": "Investigação policial e cumprimento de mandados judiciais.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Sim, o modelo de reportar investigações policiais informando a manifestação da defesa aplica-se de forma igual a qualquer investigado.",
+   "atores": [
+    {
+     "nome": "Polícia Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Willer Tomaz",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "A defesa de Willer Tomaz",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 71,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O Estadão pediu manifestação da defesa de Flávio. O espaço está aberto.",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O veículo reporta as acusações da PF mas registra explicitamente que buscou a defesa do investigado.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "instituicoes",
+     "desfavorece": "Flávio Bolsonaro"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "71bc0a0b105c",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/22/gdf-envia-cmara-legislativa-projeto-para-implementar-acordo-de-socorro-ao-brb.ghtml",
+   "titulo": "Distrito Federal envia à Câmara Legislativa projeto para implementar acordo de socorro ao BRB",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "governo-do-df-envia-projeto-para-criar-estatal-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de projeto de lei de socorro financeiro ao Banco de Brasília (BRB) enviado pelo GDF à Câmara Legislativa."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 479,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de reestruturação e socorro financeiro ao Banco de Brasília.",
+    "causa": "Obrigações acumuladas e ativos ligados ao Banco Master.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Criação de empresa pública e acordo homologado pelo STF para transferência de obrigações.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Sim, o texto relata uma tramitação legislativa e financeira com impessoalidade.",
+   "atores": [
+    {
+     "nome": "Governo do Distrito Federal (GDF)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Câmara Legislativa do Distrito Federal (CLDF)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o presidente da Câmara Legislativa do Distrito Federal, Wellington Luiz (MDB)",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Ao Valor, o presidente da Câmara Legislativa do Distrito Federal, Wellington Luiz (MDB), afirmou",
+     "paragrafo": "P11",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A notícia descreve detalhadamente os termos técnicos do acordo institucional sem juízos de valor na voz da redação.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a1560c30b891",
+   "url": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml",
+   "titulo": "Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Críticas públicas de ministro do STF a ex-procurador da Lava Jato e senador eleito, em meio a debates jurídicos sobre mandato."
+   },
+   "estado": "ok",
+   "T": -7,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 73,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 379,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -7.06,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -7.06
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controvérsia sobre a atuação de operadores da Lava Jato e a posse de mandato parlamentar.",
+    "causa": "Supostas distorções na aplicação da lei por membros do Ministério Público e Judiciário.",
+    "vitima": "Alvos de investigações passadas, segundo a crítica.",
+    "culpado": "Ex-integrantes da Lava Jato, segundo a autoridade citada.",
+    "solucao": "Prestação de contas e escrutínio judicial.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Sim, a publicação de ataques ou críticas contundentes de autoridades nas redes sociais segue o mesmo padrão na imprensa independentemente de quem seja o alvo.",
+   "atores": [
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "centro"
+    },
+    {
+     "nome": "Deltan Dallagnol",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gilmar Mendes",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 81,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O ministro do STF (Supremo Tribunal Federal) Gilmar Mendes publicou em seu perfil na rede social X críticas",
+     "paragrafo": "P3",
+     "direcao": "esquerda",
+     "contribuicao": -7.06,
+     "explicacao": "O texto destaca amplamente as declarações duras de Gilmar Mendes contra Dallagnol sem incluir imediatamente a resposta ou contraponto do atingido.",
+     "intensidade": 2,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "favorece": "Gilmar Mendes",
+     "desfavorece": "Deltan Dallagnol",
+     "ressalva": "Trata-se da cobertura jornalística de uma manifestação pública recente em rede social."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "08a746a6e1d0",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
+   "titulo": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Pesquisa de opinião sobre preocupações e avaliação dos rumos do país; dimensão política, mas sem disputa partidária explícita."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 783,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Preocupação com a inflação cresce e otimismo pós-eleição perde força.",
+    "causa": "Valorização do dólar, incertezas fiscais e impactos da reforma tributária.",
+    "vitima": "Brasileiros",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não há lados em disputa; é uma notícia de pesquisa. Se a pesquisa mostrasse queda da inflação e aumento do otimismo, o texto seria escrito de forma espelhada, com os mesmos cuidados de contextualização.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Diego Pagura, CEO da Ipsos no Brasil",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fdad2c582dd6",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-quer-transformar-sede-da-cruz-vermelha-em-extensao-da-casa-branca/",
+   "titulo": "Trump quer transformar sede da Cruz Vermelha em extensão da Casa Branca",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Disputa entre governo Trump e democratas sobre venda de imóvel público; alta relevância."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 71,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 920,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Venda de sede histórica da Cruz Vermelha para fundação de Trump por valor abaixo do mercado.",
+    "causa": "Necessidade de espaço para a Casa Branca, segundo Trump; críticos apontam subavaliação.",
+    "vitima": "Contribuintes americanos",
+    "culpado": "Trump e sua fundação",
+    "solucao": "Democratas prometem usar poderes do Congresso para encerrar o acordo.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se um presidente democrata vendesse um imóvel para sua fundação, com republicanos protestando, o texto seria escrito de forma semelhante, com as mesmas fontes de ambos os lados e a mesma contextualização de valores.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Parlamentares democratas",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Jamie Raskin",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "GSA (Administração de Serviços Gerais)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Cruz Vermelha Americana",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Cliff Holtz",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Fundação da biblioteca presidencial de Trump",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 54,
+     "ultima": false
+    },
+    {
+     "rotulo": "o deputado Jamie Raskin, futuro presidente da Comissão de Justiça da Câmara dos…",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 55,
+     "ultima": false
+    },
+    {
+     "rotulo": "Paul Ingrassia, ex-integrante do governo Trump e aliado de longa data do presidente, que…",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": false
+    },
+    {
+     "rotulo": "O porta-voz da GSA, Michael Tammero",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 83,
+     "ultima": false
+    },
+    {
+     "rotulo": "Cliff Holtz, presidente e diretor-executivo da Cruz Vermelha Americana",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 66,
+     "ultima": true
+    },
+    {
+     "rotulo": "Um integrante do governo",
+     "campo": "direita",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 55,
+    "direita": 73
+   },
+   "falas": 13,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Antes da publicação de Donald Trump, a GSA (Administração de Serviços Gerais), agência responsável pela gestão dos imóveis do governo federal, havia defendido a venda.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem ouviu tanto defensores do acordo (Trump, GSA) quanto críticos (Raskin, Cruz Vermelha), com espaço proporcional.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0aba6fb8e769",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+   "titulo": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+   "veiculo": "Agência Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia de serviço sobre calor extremo; sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 424,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Calor extremo de 40ºC por três dias consecutivos no Rio.",
+    "causa": "Condições meteorológicas.",
+    "vitima": "População do Rio, especialmente pessoas em situação de rua.",
+    "culpado": "Nenhum",
+    "solucao": "Ações da prefeitura: alerta, pontos de resfriamento, unidades de saúde.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Não há lados em disputa; é uma notícia de serviço. Se o calor não estivesse previsto, o texto não existiria; a cobertura é factual e simétrica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "8c083ddac220",
+   "url": "https://www.moneytimes.com.br/petrobras-petr4-amplia-prazo-para-cumprir-politica-de-precos-de-combustiveis-fets/",
+   "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "petrobras-estende-ate-junho-de-2027-prazo-de-apu",
+   "origem": "materia",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Decisão da Petrobras sobre política de preços e subsídios; relevância econômica e política."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 59,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 491,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Petrobras não cumpriu integralmente sua política de preços em 2026 e amplia prazo.",
+    "causa": "Volatilidade dos preços do petróleo e riscos geopolíticos.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Extensão do prazo de apuração por até seis meses.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não há lados ideológicos em disputa; é uma decisão corporativa. Se a Petrobras tivesse cumprido a política, o texto seria sobre isso, com o mesmo tom factual.",
+   "atores": [
+    {
+     "nome": "Petrobras",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "uma fonte da empresa a par das discussões",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "a pessoa, que pediu anonimato para comentar o tema",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": false
+    },
+    {
+     "rotulo": "a empresa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": true
+    },
+    {
+     "rotulo": "A diretora de Logística, Comercialização e Mercados da companhia, Angélica Laureano",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "858d73f7ce0c",
+   "url": "https://www.seudinheiro.com/2026/politica/bets-dinheiro-e-politica-pf-mira-flavio-bolsonaro-e-willer-tomaz-em-acao-contra-lavagem-de-dinheiro-igdl/",
+   "titulo": "Bets, dinheiro e política: PF mira Flávio Bolsonaro e Willer Tomaz em ação contra lavagem de dinheiro",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "pf-mira-flavio-bolsonaro-e-advogado-willer-tomaz",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Operação da PF envolvendo senador e suspeitas de lavagem; alta relevância política."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 621,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Suposto esquema de lavagem de dinheiro envolvendo Flávio Bolsonaro e Willer Tomaz.",
+    "causa": "Estrutura de ocultação de recursos ilícitos, segundo a PF.",
+    "vitima": "Nenhuma",
+    "culpado": "Suspeitos (Flávio Bolsonaro e Willer Tomaz)",
+    "solucao": "Investigação da PF e responsabilização.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se os investigados fossem de esquerda e a operação fosse contra eles, o texto seria escrito de forma semelhante, com as mesmas fontes e o mesmo cuidado de ouvir as defesas.",
+   "atores": [
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Willer Tomaz",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Polícia Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Loteria do Estado do Rio de Janeiro (Loterj)",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Hazenclever Cançado",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "a Polícia Federal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "a defesa de Tomaz",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A reportagem entrou em contato com a defesa de Flávio Bolsonaro para solicitar um posicionamento sobre a operação.",
+     "paragrafo": "P15",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A defesa de Tomaz foi ouvida e a de Flávio Bolsonaro foi procurada, garantindo contraponto.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fdb2db2865f0",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/22/brasil-concede-agrment-a-embaixador-dos-eua-que-restabelecem-visto-de-embaixadora-do-brasil.ghtml",
+   "titulo": "Brasil concede agrément a embaixador dos EUA, que restabelecem visto de diplomata brasileira",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "brasil-e-eua-encerram-impasse-diplomatico-com-av",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre relações diplomáticas entre Brasil e EUA, envolvendo o governo Lula e o governo Trump, com disputa por vistos e concessão de agrément."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 358,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Disputa diplomática por vistos entre Brasil e EUA.",
+    "causa": "Revogação do visto da embaixadora brasileira em retaliação à negativa de vistos a diplomatas americanos.",
+    "vitima": "Relações bilaterais.",
+    "culpado": "Ambos os governos.",
+    "solucao": "Concessão do agrément e restauração do visto, com retomada de negociações.",
+    "motor_moral": "normalidade"
+   },
+   "teste_inversao": "O texto é factual e cita fontes oficiais dos dois países; se os papéis fossem invertidos, a estrutura seria a mesma, apenas com os nomes trocados.",
+   "atores": [
+    {
+     "nome": "Governo brasileiro (Lula/Vieira)",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo dos EUA (Trump/Rubio)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Daniel Perez",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Maria Luiza Viotti",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o ministro das Relações Exteriores, Mauro Vieira",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "o secretário de Estado dos Estados Unidos, Marco Rubio",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Palácio Itamaraty, em nota nesta noite e pelo Departamento de Estado dos EUA",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 36,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "As informações foram divulgadas pelo Palácio Itamaraty, em nota nesta noite e pelo Departamento de Estado dos EUA.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "As informações vêm de fontes oficiais dos dois países, com espaço equilibrado para ambos.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "462f37914453",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml",
+   "titulo": "Veja quais são os direitos dos trabalhadores no Natal e no Ano-novo",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto de serviço sobre direitos trabalhistas em feriados, sem dimensão político-ideológica ou disputa entre atores."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 91,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 807,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Dúvidas sobre direitos dos trabalhadores nos feriados de Natal e Ano-Novo.",
+    "causa": "Legislação trabalhista e convenções coletivas.",
+    "vitima": "Trabalhadores que precisam trabalhar nos feriados.",
+    "culpado": "Nenhum.",
+    "solucao": "Conhecer os direitos e buscar compensação ou pagamento em dobro, e procurar sindicato/Justiça se necessário.",
+    "motor_moral": "direitos"
+   },
+   "teste_inversao": "Texto de serviço sem disputa político-ideológica; a inversão não se aplica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ab5e5e6caf71",
+   "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/aeroporto-de-brasilia-preve-receber-256-mil-passageiros-durante-semana-da-posse-presidencial.ghtml",
+   "titulo": "Aeroporto de Brasília prevê receber 256 mil passageiros durante semana da posse presidencial",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre a logística da posse presidencial de Lula, com dados de infraestrutura e segurança, envolvendo o governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 483,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aumento de passageiros e necessidade de esquema especial no aeroporto para a posse.",
+    "causa": "Posse presidencial e fluxo de autoridades e visitantes.",
+    "vitima": "Passageiros e operação do aeroporto.",
+    "culpado": "Nenhum.",
+    "solucao": "Esquema especial com reforço policial, protocolos e orientações.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Texto factual sobre logística de evento; sem lados políticos em disputa.",
+   "atores": [
+    {
+     "nome": "Governo Lula",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Inframerica",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Órgãos de segurança",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "a Inframerica, concessionária que administra o terminal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7336b21ccedd",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
+   "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Reportagem sobre os 20 anos da Lei da Mata Atlântica, com disputa entre ambientalistas e bancada ruralista, envolvendo Congresso e STF."
+   },
+   "estado": "ok",
+   "T": -18,
+   "rotulo": "Leve à esquerda",
+   "confianca": "media",
+   "motivos_confianca": [
+    "4 critérios concordantes em 3 famílias"
+   ],
+   "resumo": "Leve à esquerda (confiança média). Principais sinais: fontes e espaço (E1), premissas de fundo (E3) e contexto omitido (E4).",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1106,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -17.91,
+    "divergente": false
+   },
+   "por_eixo": {
+    "instituicoes": -10.85
+   },
+   "criterios": {
+    "FONTES": -7.06,
+    "ADJETIVOS": -1.83,
+    "OMISSAO": -2.75,
+    "ENQUADRAMENTO": -6.27
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desmatamento e perda de vegetação nativa da Mata Atlântica.",
+    "causa": "Pressão econômica e falta de proteção antes da lei; agora, flexibilização da lei.",
+    "vitima": "A floresta e a população que depende dela.",
+    "culpado": "Bancada ruralista e interesses econômicos que pressionam pela flexibilização.",
+    "solucao": "Valorização da floresta em pé, pagamento por serviços ambientais, vigilância.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se a reportagem fosse sobre os benefícios da flexibilização, as fontes seriam ruralistas e o tom seria outro; o texto atual é claramente favorável à conservação.",
+   "atores": [
+    {
+     "nome": "Fundação SOS Mata Atlântica",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Bancada ruralista",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 212,
+     "ultima": true
+    },
+    {
+     "rotulo": "o diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 145,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 357,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -7.06,
+     "explicacao": "Todas as fontes ouvidas são da Fundação SOS Mata Atlântica, defensora da lei; não há voz da bancada ruralista ou de setores contrários à regulamentação.",
+     "intensidade": 2,
+     "certeza": 0.9,
+     "eixo": "geral",
+     "favorece": "Fundação SOS Mata Atlântica",
+     "desfavorece": "Bancada ruralista",
+     "ressalva": "A fundação é a principal referência no tema, mas a ausência de contraponto é um sinal de parcialidade."
+    },
+    {
+     "id": "E2",
+     "criterio": "ADJETIVOS",
+     "citacao": "após muita resistência da bancada ruralista no Congresso Nacional",
+     "paragrafo": "P15",
+     "direcao": "esquerda",
+     "contribuicao": -1.83,
+     "explicacao": "A redação qualifica a atuação da bancada ruralista como 'resistência', termo com carga negativa, sem apresentar os argumentos deles.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "instituicoes",
+     "favorece": "Fundação SOS Mata Atlântica",
+     "desfavorece": "Bancada ruralista",
+     "ressalva": "É um fato histórico que houve resistência, mas a palavra carrega juízo."
+    },
+    {
+     "id": "E3",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "A gravidade dessa e de outras mudanças levaram o assunto à análise do Supremo Tribunal Federal e até nova decisão, a flexibilização segue suspensa, mas demonstra a pressão sobre o bioma.",
+     "paragrafo": "P30",
+     "direcao": "esquerda",
+     "contribuicao": -6.27,
+     "explicacao": "O texto assume que a flexibilização é uma ameaça grave, sem apresentar os argumentos de quem a defende.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "Fundação SOS Mata Atlântica",
+     "desfavorece": "Bancada ruralista",
+     "ressalva": "A suspensão pelo STF é um fato, mas a avaliação de 'gravidade' é da redação."
+    },
+    {
+     "id": "E4",
+     "criterio": "OMISSAO",
+     "citacao": "As mudanças na Lei Geral do Licenciamento Ambiental (Lei 15.190/2025) impõem uma flexibilização aos parágrafos 1º e 2º do Artigo 14 da Lei da Mata Atlântica.",
+     "paragrafo": "P29",
+     "direcao": "esquerda",
+     "contribuicao": -2.75,
+     "explicacao": "O texto informa a flexibilização, mas não ouve quem a defendeu, nem explica os motivos econômicos por trás da mudança.",
+     "intensidade": 2,
+     "certeza": 0.7,
+     "eixo": "instituicoes",
+     "desfavorece": "Bancada ruralista",
+     "ressalva": "A reportagem é sobre os 20 anos da lei, e a flexibilização é um desdobramento recente; ainda assim, a falta de contraponto é relevante."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1beeb55ff17a",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-recorde-de-calor-chuva-forte-provoca-alagamentos-em-sao-paulo-e-no-grande-abc/",
+   "titulo": "Após recorde de calor, chuva forte provoca alagamentos em São Paulo e no Grande ABC",
+   "veiculo": "CNN Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "sao-paulo-bate-recorde-de-calor-de-2026-com-35-5",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre eventos climáticos e alagamentos, sem dimensão político-ideológica ou disputa entre atores."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 77,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 333,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Alagamentos e falta de energia após chuva forte.",
+    "causa": "Chuva intensa após recorde de calor.",
+    "vitima": "Moradores das áreas afetadas.",
+    "culpado": "Nenhum.",
+    "solucao": "Alertas da Defesa Civil, monitoramento.",
+    "motor_moral": "seguranca"
+   },
+   "teste_inversao": "Texto factual sobre desastre natural; sem lados políticos em disputa.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5b53ac542626",
+   "url": "https://www.moneytimes.com.br/corregedor-do-tse-aceita-acao-de-flavio-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico-fets/",
+   "titulo": "Corregedor do TSE aceita ação de Flávio contra chapa Lula-Alckmin por suposto abuso de poder político e econômico",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Ação judicial sobre abuso de poder político e econômico na campanha eleitoral, envolvendo medidas econômicas e o processo eleitoral."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 291 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 73,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 291,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "suposto abuso de poder político e econômico na campanha eleitoral de 2026",
+    "causa": "medidas anunciadas por Lula durante a campanha e uso promocional dos benefícios",
+    "vitima": "a lisura do processo eleitoral",
+    "culpado": "Lula e Alckmin (acusados)",
+    "solucao": "investigação pelo TSE, com prazo para defesa",
+    "motor_moral": "legalidade"
+   },
+   "teste_inversao": "Se a ação fosse de um candidato de esquerda contra uma chapa de direita, o texto seria essencialmente igual, apenas trocando nomes e partidos. O tratamento factual e a citação da decisão permaneceriam os mesmos.",
+   "atores": [
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Geraldo Alckmin",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Partido Novo",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c55235afe52f",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/22/agenda-de-empresas-casas-bahia-apresenta-plano-de-recuperacao-judicial-petroreconcavo-fecha-acordo-com-bahigas.ghtml",
+   "titulo": "Agenda de empresas: Casas Bahia apresenta plano de recuperação judicial; PetroRecôncavo fecha acordo com Bahigás",
+   "veiculo": "Valor Econômico",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "casas-bahia-apresenta-plano-de-recuperacao-judic",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Agenda de empresas, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 471,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "reestruturação de dívidas da Casas Bahia",
+    "causa": "endividamento",
+    "vitima": "a empresa",
+    "culpado": "nenhum",
+    "solucao": "plano de recuperação judicial",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não há lados político-ideológicos; o texto é uma agenda de empresas, sem inversão aplicável.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "cbbda2ddd1d2",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/bancos-terao-horario-especial-no-natal-e-no-ano-novo-veja-como-ficam-os-pagamentos.shtml",
+   "titulo": "Bancos terão horário especial no Natal e no Ano-Novo; veja como ficam os pagamentos",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-23",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Serviço sobre horários bancários, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 77,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 550,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "horários especiais de bancos nas festas",
+    "causa": "feriados de Natal e Ano-Novo",
+    "vitima": "consumidores",
+    "culpado": "nenhum",
+    "solucao": "orientações da Febraban",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não há lados político-ideológicos; é um serviço informativo, sem inversão aplicável.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "1665d3a6b563",
+   "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/22/nao-devemos-ter-medo-de-reconhecer-nossos-problemas-e-ouvir-criticas-diz-fachin.ghtml",
+   "titulo": "'Não devemos ter medo de reconhecer nossos problemas e ouvir críticas', diz Fachin",
+   "veiculo": "g1",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre tensão interna no STF e mensagem do presidente da Corte."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 60,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 505,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "tensão interna no STF, com divergências públicas e disputas sobre decisões individuais",
+    "causa": "uso de decisões monocráticas para suspender ou modificar determinações de outros ministros",
+    "vitima": "a segurança jurídica e o funcionamento do tribunal",
+    "culpado": "a prática de decisões monocráticas",
+    "solucao": "sessão extraordinária para discutir limites e mensagem de união de Fachin",
+    "motor_moral": "democracia"
+   },
+   "teste_inversao": "Se a mensagem fosse de outro presidente do STF, o texto seria essencialmente igual, apenas trocando o nome e as citações. O contexto de tensão seria o mesmo.",
+   "atores": [
+    {
+     "nome": "Edson Fachin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Flávio Dino",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Luiz Fux",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Gilmar Mendes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Deltan Dallagnol",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 50,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3dfc33825b05",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+   "veiculo": "Agência Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "moraes-aplica-lei-da-dosimetria-e-reduz-penas-de",
+   "origem": "materia",
+   "data_publicacao": "2026-12-22",
+   "analisado_em": "2026-12-23",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Notícia sobre revisão de penas de condenados por atos golpistas, decisão do STF."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 432,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "redução de penas de condenados por tentativa de golpe",
+    "causa": "aplicação da Lei da Dosimetria e decisão do plenário do STF",
+    "vitima": "o Estado Democrático de Direito",
+    "culpado": "os condenados",
+    "solucao": "revisão das penas conforme a nova lei",
+    "motor_moral": "legalidade"
+   },
+   "teste_inversao": "Se a decisão fosse de um ministro de outro campo, o texto seria essencialmente igual, apenas trocando o nome. O tratamento factual permaneceria.",
+   "atores": [
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Condenados pelos atos golpistas",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "gabinete do ministro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-23T10:34:42+00:00",
+   "provedor": "gemini_lite → sensenova",
+   "modelo": "gemini-flash-lite-latest + sensenova-6.8-flash-lite",
+   "candidatos": 120,
+   "textos_curtos": 26,
+   "falhas": 15,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 76047,
+    "saida": 86392
+   },
+   "analises": [
+    "d0f72b8986e3",
+    "5152b8cd23cc",
+    "9692522d5ce3",
+    "048cb22846f0",
+    "b891f39d2936",
+    "68ba7f30b575",
+    "4c30d1d57f76",
+    "143f2ca208bd",
+    "57d8dd6c786b",
+    "cc8770158a7e",
+    "9b6fa4752e40",
+    "4be8672e540e",
+    "97940239ba86",
+    "d6cbff74eed8",
+    "10d54b2ec85c",
+    "fce8431f967c",
+    "81171fc4a72f",
+    "3339cd8094fc",
+    "c7abf511d127",
+    "c7615dd8c214",
+    "79fe7b9bac0f",
+    "b335a5a5fe7b",
+    "515a6e3f661c",
+    "3765cbb056b4",
+    "0f17fe36fae3",
+    "5d23fa0d10d8",
+    "c6a6f4443295",
+    "6a1d770446ec",
+    "71bc0a0b105c",
+    "a1560c30b891",
+    "08a746a6e1d0",
+    "fdad2c582dd6",
+    "0aba6fb8e769",
+    "8c083ddac220",
+    "858d73f7ce0c",
+    "fdb2db2865f0",
+    "462f37914453",
+    "ab5e5e6caf71",
+    "7336b21ccedd",
+    "1beeb55ff17a",
+    "5b53ac542626",
+    "c55235afe52f",
+    "cbbda2ddd1d2",
+    "1665d3a6b563",
+    "3dfc33825b05"
+   ]
+  }
+ ]
+}
