@@ -1,0 +1,1246 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-25",
+ "analises": [
+  {
+   "id": "86bda0ea71b5",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+   "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "em-pronunciamento-de-natal-lula-promete-tarifa-z",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Cobertura do pronunciamento oficial de Natal do presidente da República, detalhando promessas econômicas, segurança pública e balanço de governo."
+   },
+   "estado": "ok",
+   "T": 5,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 73,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 771,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 5.23,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 2.45,
+    "ROTULOS": 2.78
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Custo de vida alto, insegurança pública e filas no sistema de saúde.",
+    "causa": "Crises internacionais, inflação herdada e limitações estruturais.",
+    "vitima": "Trabalhadores e famílias brasileiras.",
+    "culpado": "Crises externas e proliferação de apostas esportivas (bets).",
+    "solucao": "Tarifa zero aos finais de semana, isenção na cesta básica e criação de ministério para a segurança.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o pronunciamento fosse de um presidente de direita, o veículo manteria a síntese das promessas e o registro do vazamento prévio, pontuando contradições de forma similar.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Geraldo Alckmin",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O presidente Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 332,
+     "ultima": true
+    },
+    {
+     "rotulo": "fontes",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 332,
+    "direita": 0
+   },
+   "falas": 17,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "o que é considerado o \"calcanhar de Aquiles\" de governos petistas",
+     "paragrafo": "P7",
+     "direcao": "direita",
+     "contribuicao": 2.78,
+     "explicacao": "A redação qualifica a área de segurança como vulnerabilidade histórica do partido do presidente.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca",
+     "desfavorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "Expressão comum na análise política sobre as dificuldades eleitorais e de gestão do PT na segurança."
+    },
+    {
+     "id": "E2",
+     "criterio": "VERBOS",
+     "citacao": "alegou",
+     "paragrafo": "P13",
+     "direcao": "direita",
+     "contribuicao": 2.45,
+     "explicacao": "O verbo 'alegou' atribui distanciamento ou dúvida à declaração do presidente sobre potencial industrial mineral.",
+     "intensidade": 1,
+     "certeza": 0.75,
+     "eixo": "economico",
+     "desfavorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "Uso esporádico como recurso de variação de verbos de elocução ao longo do texto."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3618a1de2afb",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/por-que-as-tensoes-entre-eua-e-cuba-estao-crescendo-agora.ghtml",
+   "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "itamaraty-repudia-ameacas-dos-eua-contra-cuba-ap",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca",
+     "economico"
+    ],
+    "justificativa": "Texto analítico e informativo sobre escalada de tensões geopolíticas, bloqueio econômico e ameaças militares entre EUA e Cuba."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1290,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Possibilidade iminente de intervenção militar e asfixia econômica de Cuba pelos Estados Unidos.",
+    "causa": "Hostilidades geopolíticas, sanções da gestão Trump e alianças de Havana com adversários de Washington.",
+    "vitima": "População civil cubana sob risco de crise humanitária.",
+    "culpado": "Administração Trump pelas ameaças unilaterais e o regime cubano pela crise e repressão.",
+    "solucao": "Respeito à soberania nacional e busca por negociação diplomática sem intervenção armada.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria mantém simetria ao apontar a retórica belicista de Trump e seus riscos domésticos, contrapondo com a reação enfática dos líderes cubanos e regionais.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Miguel Díaz-Canel",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Marco Rubio",
+     "campo": "direita"
+    },
+    {
+     "nome": "Claudia Sheinbaum",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 64,
+     "ultima": false
+    },
+    {
+     "rotulo": "Rubio",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": false
+    },
+    {
+     "rotulo": "porta-voz do Comando Sul dos EUA",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "O presidente de Cuba, Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": false
+    },
+    {
+     "rotulo": "Bruno Rodríguez, ministro das Relações Exteriores de Cuba",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "A presidente do México, Claudia Sheinbaum",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": true
+    },
+    {
+     "rotulo": "Especialistas",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 89,
+    "direita": 90
+   },
+   "falas": 16,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O presidente de Cuba, Miguel Díaz-Canel, condenou repetidamente as ações dos EUA contra seu país",
+     "paragrafo": "P33",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem oferece amplo espaço para a resposta e argumentação do governo cubano após detalhar as ameaças americanas.",
+     "intensidade": 2,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Especialistas alertam que uma incursão rápida, nos moldes da realizada na Venezuela, seria muito mais difícil de executar em Cuba",
+     "paragrafo": "P45",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Recurso a analistas não nomeados para apontar os riscos operacionais e humanitários de uma ação bélica.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "seguranca",
+     "ressalva": "Uso genérico de especialistas para contextualizar complexidades militares."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "533e8c26e0b2",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+   "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "onda-de-calor-extremo-atinge-o-brasil-no-natal-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral",
+     "economico"
+    ],
+    "justificativa": "Aborda a crise climática e ondas de calor no Rio de Janeiro sob a ótica de políticas públicas, desigualdade social e racismo ambiental."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1263,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0,
+    "HUMANIZACAO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Mortalidade e riscos à saúde causados por ondas de calor extremo tratadas com negligência.",
+    "causa": "Mudanças climáticas combinadas com vulnerabilidade socioeconômica e ausência de infraestrutura.",
+    "vitima": "Trabalhadores informais, pessoas em situação de rua e populações periféricas.",
+    "culpado": "Desigualdade estrutural e falta de políticas públicas específicas para calor extremo.",
+    "solucao": "Reconhecimento das ondas de calor como desastres, alertas imediatos e proteção a populações vulneráveis.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A abordagem baseia-se em estudos científicos e depoimentos diretos da população afetada, mantendo o mesmo tom técnico e humanizado independentemente da conjuntura partidária.",
+   "atores": [
+    {
+     "nome": "Prefeitura do Rio de Janeiro",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Selmir Cerqueira",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 38,
+     "ultima": false
+    },
+    {
+     "rotulo": "Evelyn Raquel da Silva",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    },
+    {
+     "rotulo": "Luís Augusto de Oliveira Maciel",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "A pesquisadora Renata Libonati, professora do Departamento de Meteorologia da Universidade…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 261,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 15,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HUMANIZACAO",
+     "citacao": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Abertura com personagens reais do cotidiano para dar concretude ao fenômeno climático antes dos dados acadêmicos.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "geral"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "estudo que identificou 50 mil mortes associadas a ondas de calor em 20 anos, nas 14 regiões metropolitanas mais populosas do país",
+     "paragrafo": "P21",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número contextualizado com menção ao estudo, metodologia temporal e recorte geográfico.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "d2ac03949c06",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/sobe-para-61-o-numero-de-mortos-em-deslizamento-causado-pelo-el-nino-no-peru.shtml",
+   "titulo": "Sobe para 61 o número de mortos em deslizamento causado pelo El Niño no Peru",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "deslizamento-provocado-por-chuvas-do-el-nino-dei",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata de catástrofe natural no Peru decorrente do El Niño, com breve menção a compromissos da presidente Keiko Fujimori."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 767,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Deslizamento fatal de lama deixando dezenas de mortos e desaparecidos no Peru.",
+    "causa": "Fortes chuvas provocadas pelo fenômeno El Niño.",
+    "vitima": "Moradores, passageiros e famílias da região de San Gabán.",
+    "culpado": "Força imprevisível de eventos climáticos extremos.",
+    "solucao": "Ações emergenciais de resgate e assistência direta da Defesa Civil e do governo.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A cobertura segue os parâmetros clássicos de jornalismo de emergência e tragédias naturais, sem viés ideológico identificável.",
+   "atores": [
+    {
+     "nome": "Keiko Fujimori",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Defesa Civil",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": false
+    },
+    {
+     "rotulo": "Keiko Fujimori",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": false
+    },
+    {
+     "rotulo": "O chefe do Centro de Operações de Emergência Regional de Puno, John Ccama",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": false
+    },
+    {
+     "rotulo": "Juan Vásquez",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 42,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gabriela Pari Gómez",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "María Curro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 33
+   },
+   "falas": 9,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "São relatadas 61 pessoas mortas e 60 desaparecidas",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número de vítimas amparado em relatório oficial da Defesa Civil citado pelo texto.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e20446e802aa",
+   "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw/",
+   "titulo": "Prio (PRIO3) deve distribuir até 25% do seu valor de mercado aos acionistas, e dividendo bilionário foi pouco, diz BTG",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto voltado a finanças e mercado acionário, cobrindo o anúncio de dividendos e recomendação do BTG Pactual para as ações da petroleira Prio."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 511,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Dividendo anunciado pela empresa foi considerado conservador perante o potencial de caixa.",
+    "causa": "Retenção temporária de capital antes da intensificação dos repasses aos acionistas.",
+    "vitima": "Investidores com expectativa de proventos maiores de curto prazo.",
+    "culpado": "Conselho de administração da empresa por proventos tímidos no anúncio.",
+    "solucao": "Distribuição integral do excesso de caixa e continuidade dos programas de recompra.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de texto estritamente financeiro de análise corporativa de ações, não sujeito a viés político-ideológico.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "b9c6f8a34e78",
+   "url": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64/",
+   "titulo": "Número de mortos em deslizamento de terra no sul do Peru sobe para 64",
+   "veiculo": "CNN Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "deslizamento-provocado-por-chuvas-do-el-nino-dei",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata de desastre natural e emergência climática e energética no Peru, com menção factual a autoridades locais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 199 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 199,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Deslizamento de terra fatal e risco de colapso do sistema elétrico gerados por eventos climáticos extremos.",
+    "causa": "Fortes chuvas provocadas pelo fenômeno El Niño e aumento extremo das temperaturas.",
+    "vitima": "64 pessoas mortas e a população regional atingida por bloqueios e calor.",
+    "culpado": "Fenômeno climático El Niño e calor extremo.",
+    "solucao": "Declaração de estado de emergência nacional no sistema elétrico e alertas de saúde.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Sendo uma cobertura estritamente factual de tragédia natural, a troca de governantes ou espectro partidário não alteraria os fatos descritos.",
+   "atores": [
+    {
+     "nome": "Keiko Fujimori",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridades regionais",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério Público local",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Keiko Fujimori",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "matou pelo menos 64 pessoas, disseram autoridades regionais nesta quinta-feira (24)",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dado quantitativo reportado com atribuição explícita à autoridade regional e data.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ad2accd4fbd5",
+   "url": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
+   "titulo": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Analisa dados de pesquisa Datafolha sobre a expectativa da população para o mandato presidencial."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 474,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 2.78,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": 2.78,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Elevada taxa de desconfiança e pessimismo da população frente ao início de novo mandato presidencial.",
+    "causa": "Divisão política do eleitorado e avaliação regular/ruim do governo em curso.",
+    "vitima": "A futura administração federal e a coesão social.",
+    "culpado": "Desgaste político do governo federal.",
+    "solucao": "Melhorar o desempenho da gestão para reverter o ceticismo.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se fosse um presidente de direita com taxa recorde de pessimismo, a manchete provavelmente manteria o destaque ao recorde negativo, pois se trata do achado estatístico mais discrepante da série histórica.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Datafolha",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+     "paragrafo": "P0",
+     "direcao": "direita",
+     "contribuicao": 2.78,
+     "explicacao": "O título enfatiza o percentual negativo (35%) e o 'recorde negativo' antes de mencionar que a maioria relativa (43%) ainda é otimista, embora o corpo esclareça logo no P2.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "O dado de que 35% é o recorde de pessimismo na série histórica justifica jornalisticamente a escolha do ângulo da manchete."
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Apesar de o otimismo ainda prevalecer, com 43% dos brasileiros esperando um governo ótimo ou bom, o porcentual de pessimistas é o mais elevado",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contextualiza os números contrapondo a taxa de otimismo com a série histórica comparativa.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    },
+    {
+     "id": "E3",
+     "criterio": "NUMEROS",
+     "citacao": "O Datafolha ouviu 2.002 pessoas com mais de 16 anos em 117 municípios brasileiros, nos dias 16 e 17 de dezembro. A margem de erro é de dois pontos percentuais.",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação técnica e completa dos dados metodológicos da pesquisa de opinião.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "9732360b82ba",
+   "url": "https://www.poder360.com.br/poder-saude/china-envia-a-oms-analises-de-casos-de-mers-cov/",
+   "titulo": "China envia à OMS análises de casos de Mers-CoV",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre saúde global e monitoramento epidemiológico de vírus respiratório pela OMS e China."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 350,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Casos humanos de infecção por Mers-CoV na China e risco pandêmico de vírus com alta letalidade.",
+    "causa": "Transmissão a partir de animais hospedeiros (como camelos) ou contato inter-humano.",
+    "vitima": "Pacientes infectados e grupos vulneráveis.",
+    "culpado": "nenhum",
+    "solucao": "Vigilância genômica, suporte clínico e medidas preventivas de higiene e contenção.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto tem caráter puramente sanitário e descritivo; sua abordagem independe de espectro ideológico.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "A Organização Mundial da Saúde",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": true
+    },
+    {
+     "rotulo": "autoridades chinesas",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "com letalidade de 37% nos casos notificados.",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número de letalidade contextualizado com base em casos formalmente notificados da doença.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bbe083111e7b",
+   "url": "https://www.suno.com.br/noticias/prio-prio3-dividendos-recompra-acoes-2027/",
+   "titulo": "PRIO (PRIO3) abre o cofre: R$ 1,15 bilhão em dividendos e recompra de até 10% das ações",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia corporativa de mercado financeiro sobre distribuição de dividendos e recompra de ações por empresa de capital aberto."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 355,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Definição da destinação de caixa e remuneração do capital aos acionistas.",
+    "causa": "Fim do ciclo de investimentos pesados e expansão operacional bem-sucedida.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Distribuição de dividendos extraordinários e recompra com cancelamento de ações.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto estritamente de finanças e cobertura de mercado de ações, sem viés político aplicável.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "41b2f563f496",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml",
+   "titulo": "Gonet pede que Fachin reassuma investigações do caso Master",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "pgr-pede-ao-stf-afastamento-de-andre-mendonca-da",
+   "origem": "materia",
+   "data_publicacao": "2026-12-24",
+   "analisado_em": "2026-12-25",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Disputa institucional entre o Procurador-Geral da República e ministros do STF em torno da relatoria de inquéritos de grande repercussão."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 433,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0,
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Risco de contaminação e direcionamento na condução dos inquéritos sobre fraude bilionária no Banco Master.",
+    "causa": "Atos investigativos e decisões monocráticas do ministro André Mendonça visando autoridades do Judiciário e Legislativo.",
+    "vitima": "A higidez das investigações criminais e a estabilidade institucional do STF.",
+    "culpado": "André Mendonça, segundo a petição apresentada pelo PGR.",
+    "solucao": "Retirada da relatoria de Mendonça e reassunção temporária das investigações pela presidência do Supremo.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o pedido do PGR fosse contra outro ministro com posição contrária, o relato jornalístico manteria o padrão expositivo baseado no teor do documento oficial.",
+   "atores": [
+    {
+     "nome": "Paulo Gonet",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Edson Fachin",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Paulo Gonet",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 72,
+     "ultima": false
+    },
+    {
+     "rotulo": "Fachin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 42,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "\"A medida assim deferida eliminará risco à higidez da investigação no hiato temporal até a finalização do julgamento da questão de ordem, assegurando também o livre desenvolvimento da apuração criminal\", alega Gonet",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo neutro de atribuição ('alega') para introduzir a tese do autor da petição.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "desfavorece": "Paulo Gonet"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "A manifestação do PGR ocorre dias depois de Fachin ter devolvido as investigações do caso Master a Mendonça",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta a decisão anterior de Fachin e seus fundamentos técnicos, equilibrando o pedido incisivo formulado por Gonet.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-25T10:30:08+00:00",
+   "provedor": "gemini",
+   "modelo": "gemini-flash-latest",
+   "candidatos": 120,
+   "textos_curtos": 29,
+   "falhas": 50,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 17296,
+    "saida": 9904
+   },
+   "analises": [
+    "86bda0ea71b5",
+    "3618a1de2afb",
+    "533e8c26e0b2",
+    "d2ac03949c06",
+    "e20446e802aa",
+    "b9c6f8a34e78",
+    "ad2accd4fbd5",
+    "9732360b82ba",
+    "bbe083111e7b",
+    "41b2f563f496"
+   ]
+  }
+ ]
+}
