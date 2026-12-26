@@ -1,0 +1,1892 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-26",
+ "analises": [
+  {
+   "id": "34c21d7c03c9",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/25/desaprovacao-ao-congresso-recua-mas-e-maior-que-no-fim-de-2022-aponta-datafolha.ghtml",
+   "titulo": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "reprovacao-ao-congresso-fica-em-32-e-desaprovaca",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Notícia factual sobre pesquisa Datafolha avaliando a aprovação popular do Congresso Nacional, associando os números a projetos de lei e investigações políticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 298 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 298,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A desaprovação ao Congresso recuou no fim de 2026, mas ainda supera a marca registrada em 2022.",
+    "causa": "Pautas de apelo trabalhista atenuaram o desgaste, enquanto escândalos de corrupção desgastaram a imagem no ano.",
+    "vitima": "A imagem institucional do parlamento perante a opinião pública.",
+    "culpado": "Escândalo do Banco Master e desgaste político de líderes parlamentares.",
+    "solucao": "Aprovação de matérias populares como a redução da jornada de trabalho.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto se manteria idêntico se as forças políticas fossem invertidas, pois apenas relata os dados de uma pesquisa de opinião e cita de forma simétrica parlamentares de esquerda, centro e direita envolvidos em escândalos.",
+   "atores": [
+    {
+     "nome": "Congresso Nacional",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Jaques Wagner",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Hugo Motta e Davi Alcolumbre",
+     "campo": "centro"
+    },
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Datafolha",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O Datafolha ouviu 2.002 pessoas de 16 anos ou mais em 117 municípios. A margem de erro é de dois pontos percentuais",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação completa dos parâmetros metodológicos da pesquisa (amostra, abrangência e margem de erro).",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ad2d1a021895",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+   "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "governo-adia-inicio-da-reforma-tributaria-para-m",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Entrevista com o secretário-executivo do Ministério da Fazenda tratando da transição da reforma tributária e balanço do ajuste fiscal."
+   },
+   "estado": "ok",
+   "T": 2,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1197,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 2.22,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ADJETIVOS": 2.22,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Adiamento da implementação da reforma tributária e persistência de desafios no controle das despesas públicas.",
+    "causa": "Demanda de adaptação dos setores produtivos e limites políticos e sociais para aprovação de cortes de gastos.",
+    "vitima": "Equilíbrio das contas públicas e sustentabilidade da dívida pública.",
+    "culpado": "Resistências políticas a reformas de gastos e rigidez orçamentária dos pisos constitucionais.",
+    "solucao": "Controle de despesas a partir de 2027 e revisão das regras de indexação de saúde e educação.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o governo fosse de centro-direita e tivesse adiado a reforma após frustração com metas fiscais, a abordagem enfatizando cobranças do mercado financeiro e números de endividamento seria praticamente a mesma.",
+   "atores": [
+    {
+     "nome": "Rogério Ceron",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Governo Lula",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Rogério Ceron",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 127,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 127,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ADJETIVOS",
+     "citacao": "—de difícil execução política e pouco resultado econômico—",
+     "paragrafo": "P14",
+     "direcao": "direita",
+     "contribuicao": 2.22,
+     "explicacao": "A redação qualifica o pacote de ajuste fiscal com avaliação desfavorável entre travessões sem atribuir a avaliação explicitamente a analistas citados.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "desfavorece": "Governo Lula",
+     "ressalva": "Pode representar o resumo da percepção expressa pelo mercado financeiro mencionado na mesma frase."
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "A dívida bruta do governo geral atingiu 83,7% do PIB em outubro, o equivalente a R$ 11,3 trilhões, segundo dados do Banco Central.",
+     "paragrafo": "P20",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Números da dívida pública apresentados com fonte primária oficial, valor nominal e percentual do PIB.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e2da55504378",
+   "url": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/",
+   "titulo": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "governo-perdoa-dividas-previdenciarias-de-4-milh",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria estritamente de utilidade pública e serviço sobre regras de cancelamento de dívidas tributárias de microempreendedores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 423,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Endividamento previdenciário de milhões de microempreendedores e risco de fraudes financeiras.",
+    "causa": "Acúmulo de débitos passados do MEI.",
+    "vitima": "Microempreendedores individuais com débitos ativos e vulneráveis a golpes.",
+    "culpado": "Golpistas que tentam cobrar taxas indevidas.",
+    "solucao": "Cancelamento automático e gratuito de dívidas mediante cumprimento de condições em 2027.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto tem caráter descritivo de serviço e explicação de regras públicas; não sofreria nenhuma alteração de enquadramento em função de governos.",
+   "atores": [
+    {
+     "nome": "Governo federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "MEIs",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Theo Lucas Borges",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 21,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "995232f16f9c",
+   "url": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/",
+   "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "distrito-federal-sanciona-lei-que-cria-estatal-p",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de socorro estatal ao Banco de Brasília (BRB) após escândalo envolvendo o Banco Master e embate entre o governo do DF e o Ministério da Fazenda."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1135,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Grave crise e passivos bilionários acumulados pelo BRB em operações irregulares com o Banco Master.",
+    "causa": "Aquisição de ativos suspeitos do Banco Master pela gestão anterior do governo distrital.",
+    "vitima": "Correntistas do BRB e as finanças públicas do Distrito Federal.",
+    "culpado": "Administração do Banco Master e ex-gestores que viabilizaram a operação fraudulenta.",
+    "solucao": "Criação de estatal temporária para isolar R$ 24 bilhões em obrigações e depósitos judiciais.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A cobertura manteria a mesma estrutura caso as legendas partidárias do GDF e da Fazenda nacional fossem opostas, equilibrando as posições do Executivo local e da autoridade federal.",
+   "atores": [
+    {
+     "nome": "Celina Leão",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Dario Durigan",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Ibaneis Rocha",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Banco Master",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "governo do Distrito Federal",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 94,
+     "ultima": true
+    },
+    {
+     "rotulo": "Dario Durigan",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": false
+    },
+    {
+     "rotulo": "Banco de Brasília",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 23,
+    "direita": 94
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Quem causou o problema é que tem que lidar com a solução. O ônus do problema não pode ser nacionalizado pelo governo federal",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto registra o contraponto incisivo do Ministério da Fazenda à tentativa do governo distrital de federalizar o prejuízo bancário.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1791f499b5c3",
+   "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+   "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+   "veiculo": "InfoMoney",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "coreia-do-sul-investiga-suposto-ataque-com-ia-qu",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "seguranca",
+     "geral"
+    ],
+    "justificativa": "Notícia sobre incidente de segurança digital alfandegário e cibernética internacional na Coreia do Sul, sem repercussão política doméstica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 259,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Vazamento de dados cadastrais e de viagens de 860 mil pessoas após invasão cibernética com uso alegado de IA.",
+    "causa": "Ataque cibernético ao sistema online do Serviço Alfandegário sul-coreano.",
+    "vitima": "860 mil viajantes que tiveram suas informações cadastrais expostas.",
+    "culpado": "Invasores cibernéticos ainda não identificados.",
+    "solucao": "Bloqueio do acesso invasor e auditoria conjunta com agências de inteligência digital.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de notícia internacional e técnica sem viés político, sendo invariável sob qualquer perspectiva partidária.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f3c5f60bce7d",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
+   "titulo": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-26",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "seguranca",
+     "geral"
+    ],
+    "justificativa": "Cobertura factual de conflito armado internacional e terrorismo na África Central, sem repercussão ou disputa ideológica direta na política brasileira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 372,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque armado do Boko Haram contra militares que resultou em dezenas de mortos e feridos.",
+    "causa": "Atuação histórica e transfronteiriça de grupos insurgentes extremistas na região do Lago Chade.",
+    "vitima": "Soldados chadianos mortos e feridos em combate.",
+    "culpado": "Grupo extremista Boko Haram.",
+    "solucao": "Operações militares de contenção e cooperação regional conjunta.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é um despacho factual internacional baseado em comunicado militar oficial, descrevendo baixas de ambos os lados sem viés ideológico partidário.",
+   "atores": [
+    {
+     "nome": "Forças Armadas do Chade",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Boko Haram",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "general Chanane Issakha Acheikh, porta-voz do Exército chadiano",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "91cbc7cd0182",
+   "url": "https://www.moneytimes.com.br/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-ja-foram-beneficiados-lmrs/",
+   "titulo": "Moraes reduz pena de mais 57 condenados em atos de 8 de Janeiro; 336 já foram beneficiados",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "moraes-reduz-penas-em-336-casos-do-8-de-janeiro",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Trata do recálculo de penas de condenados pelos atos do 8 de Janeiro pelo STF em função de legislação recente aprovada pelo Congresso."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 318,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aplicação das regras de dosimetria e redução de penas dos condenados pelos atos do 8 de Janeiro.",
+    "causa": "Promulgação de lei pelo Congresso que veda cumulação de certos tipos penais e reduz penas em contexto de multidão.",
+    "vitima": "Estado Democrático de Direito e sedes dos Três Poderes.",
+    "culpado": "Invasores e participantes dos atos golpistas de 8 de janeiro de 2023.",
+    "solucao": "Recálculo individualizado das penas e fiscalização do cumprimento das medidas judiciais.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A matéria relata com precisão técnica a aplicação da lei aprovada pelo Legislativo às decisões do relator no Judiciário, sem emitir juízos de valor nem adjetivação desmedida.",
+   "atores": [
+    {
+     "nome": "Alexandre de Moraes / STF",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Condenados do 8 de Janeiro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "seu gabinete",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9b55f1eaa216",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-descobre-dinheiro-de-deolane-para-loja-de-blindados-de-esquema-de-fuminho-do-pcc/",
+   "titulo": "Polícia descobre dinheiro de Deolane para loja de blindados de esquema de ‘Fuminho’ do PCC",
+   "veiculo": "CNN Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "policia-descobre-repasses-de-deolane-bezerra-par",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Investigação policial sobre facção criminosa (PCC), esquema de lavagem de dinheiro e repasses financeiros envolvendo figura pública notória."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1001,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Esquema bilionário de lavagem de dinheiro do crime organizado por meio de lojas de veículos esportivos e empresas de fachada.",
+    "causa": "Fluxo de capitais ilícitos e transações atípicas operadas a mando de chefes de facção presos.",
+    "vitima": "Sociedade e segurança pública.",
+    "culpado": "Líderes do PCC, operadores financeiros e pessoas físicas/jurídicas envolvidas nos repasses suspeitos.",
+    "solucao": "Quebra de sigilo bancário, operações policiais, denúncia criminal e bloqueio de bens.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A apuração baseia-se em relatórios do Coaf e inquéritos policiais, assegurando espaço para a negativa dos citados, mantendo padrão técnico de jornalismo investigativo.",
+   "atores": [
+    {
+     "nome": "Polícia Civil e Ministério Público de SP",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Deolane Bezerra",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Cúpula do PCC (Marcola e Fuminho)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Relatório de Inteligência Financeira",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "investigadores",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério Público",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 12,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Deolane nega a prática de ilícitos e ligação com a organização criminosa. Até a publicação deste texto, Estadão buscou contato com a defesa",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem registra explicitamente a negativa da acusada e o esforço de contato com a defesa do outro envolvido.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "b8d822fd75f0",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "governo-perdoa-dividas-previdenciarias-de-4-milh",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto estritamente de serviço e utilidade pública informando procedimentos sobre o cancelamento de débitos tributários de MEIs."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 337,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Dívidas previdenciárias acumuladas por microempreendedores individuais.",
+    "causa": "Inadimplência de débitos com o INSS e Simples Nacional.",
+    "vitima": "Microempreendedores endividados ou sob risco de golpes.",
+    "culpado": "nenhum",
+    "solucao": "Cancelamento automático e gratuito de dívidas conforme cronograma da PGFN.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Trata-se de texto instrucional/informativo de utilidade pública sem polarização política ou atores em conflito.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "cf88652d2e8b",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/25/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.ghtml",
+   "titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "helena-chagas-e-escolhida-para-chefiar-a-comunic",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre a nomeação de cargos estratégicos e perfil da equipe econômica na transição do Ministério da Fazenda sob Luiz Carlos Trabuco."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 60,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 579,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Definição dos quadros técnicos e de comunicação do Ministério da Fazenda para a nova gestão.",
+    "causa": "Assunção de Luiz Carlos Trabuco ao comando da pasta econômica.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Composição de uma equipe plural que combine experiência política e perfil técnico.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A matéria mantém caráter estritamente noticioso sobre os nomes anunciados e seus currículos, sem adjetivação partidária favorável ou desfavorável.",
+   "atores": [
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    },
+    {
+     "nome": "Governo Lula / PT",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Helena Chagas",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Fazenda",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "auxiliares",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "fbcb2ab4b996",
+   "url": "https://www.poder360.com.br/poder-brasil/incendio-em-casa-de-idosos-deixa-13-mortos-em-santa-catarina/",
+   "titulo": "Incêndio em casa de idosos deixa 13 mortos em Santa Catarina",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "incendio-em-casa-de-repouso-deixa-ao-menos-13-mo",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Reportagem factual sobre tragédia com mortes em incêndio em casa de repouso, sem qualquer conotação político-partidária ou disputa ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 515,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Incêndio atinge casa de repouso e deixa ao menos 13 mortos em Porto Belo (SC).",
+    "causa": "Causas do fogo ainda não divulgadas e sob apuração pericial.",
+    "vitima": "Idosos residentes na casa de repouso Lírio do Campo.",
+    "culpado": "Não apontado.",
+    "solucao": "Atuação do Corpo de Bombeiros no rescaldo e atendimento aos feridos, com apuração pelas polícias competentes.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de cobertura estritamente factual de um acidente com vítimas fatais; a inversão de polaridade política não se aplica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9f4c0084ebae",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/ouro-deve-se-recuperar-em-2027-apos-liquidacao-brutal-no-fim-de-2026-dizem-bancos-de-wall-street.shtml",
+   "titulo": "Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "bancos-de-wall-street-projetam-alta-de-20-no-our",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria de mercado financeiro e cotação de commodities, baseada em pesquisa com analistas internacionais de bancos de investimento, sem disputa político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1263,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Forte liquidação e pior desempenho anual do ouro em 13 anos no fechamento de 2026.",
+    "causa": "Alta das taxas de juros nos Estados Unidos pelo Federal Reserve, elevando o custo de oportunidade do metal.",
+    "vitima": "Investidores e fundos expostos ao ouro.",
+    "culpado": "Não apontado.",
+    "solucao": "Projeção de recuperação das cotações em 2027 a partir da futura flexibilização monetária nos EUA e compras contínuas de bancos centrais.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Por se tratar de análise puramente financeira sobre cotações e projeções de mercado, a inversão ideológica não se aplica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 11,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "1ab09196281b",
+   "url": "https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/",
+   "titulo": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia factual sobre geopolítica internacional e infraestrutura de transporte na guerra entre Rússia e Ucrânia durante a trégua de Natal, com baixa repercussão na disputa político-ideológica brasileira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 482,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Danos na ponte da Crimeia que impõem restrições ao tráfego ferroviário e rodoviário pesado.",
+    "causa": "Ataques ucranianos com drones e mísseis contra a ponte sobre o estreito de Kerch.",
+    "vitima": "Passageiros e logística de transporte civil e comercial na Crimeia.",
+    "culpado": "Não há imputação moral de culpa pela redação, limitando-se a registrar as ações militares mútuas.",
+    "solucao": "Abertura de desvio provisório para automóveis de passeio e cumprimento da trégua temporária de Natal.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Sendo uma cobertura geopolítica estritamente descritiva sobre infraestrutura logística e trégua, a inversão entre as partes não alteraria a sobriedade do relato.",
+   "atores": [
+    {
+     "nome": "Governo da Rússia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo e Forças da Ucrânia",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "vice-primeiro-ministro russo, Marat Khusnullin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério dos Transportes da Rússia",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "fabricante ucraniana de drones e mísseis Fire Point Technology",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Até agora, ambos os lados reconhecem que a trégua tem sido amplamente respeitada, apesar dos relatos de algumas violações.",
+     "paragrafo": "P18",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto registra de forma equânime a avaliação compartilhada por ambos os lados do conflito acerca da observância do cessar-fogo.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "8f0a26b77e93",
+   "url": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+   "titulo": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "governo-adia-inicio-da-reforma-tributaria-para-m",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto de jornalismo de serviço e utilidade pública focado em tirar dúvidas de contribuintes e empresas sobre prazos operacionais e emissão de notas fiscais, sem disputa política ou ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1211,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Dúvidas e necessidade de adaptação operacional das empresas às exigências fiscais decorrentes da prorrogação do cronograma da reforma tributária.",
+    "causa": "Acordo homologado pelo STF entre o governo federal e o setor produtivo adiando a vigência de janeiro para março de 2027.",
+    "vitima": "Não há vítimas; trata-se de impacto regulatório sobre empresas e contadores.",
+    "culpado": "Não apontado.",
+    "solucao": "Orientações detalhadas da Receita Federal e manutenção de ambiente de testes sem aplicação de multas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Por se tratar de um guia de serviço fiscal orientativo e técnico, não há polaridade ideológica para aplicar o teste de inversão.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2020f65705ad",
+   "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/apos-seis-horas-de-operacao-bombeiros-encerram-trabalhos-em-incendio-que-matou-14-pessoas-em-sc/",
+   "titulo": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "incendio-em-casa-de-repouso-deixa-ao-menos-13-mo",
+   "origem": "materia",
+   "data_publicacao": "2026-12-26",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Cobertura jornalística factual e de defesa civil sobre incêndio com vítimas fatais em uma casa de repouso, sem debate ideológico ou controvérsia partidária."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 521,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Incêndio de rápida propagação em casa de repouso que vitimou 14 idosos em Porto Belo (SC).",
+    "causa": "Causa ainda indeterminada e sujeita à perícia técnica do CBMSC e Polícia Científica.",
+    "vitima": "Idosos moradores da casa de repouso Lírios do Campo.",
+    "culpado": "Não apontado.",
+    "solucao": "Combate ao fogo, rescaldo, decretação de luto oficial pelas autoridades e investigação das causas pelo Ministério Público e perícia.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Sendo uma crônica factual de socorro e luto perante uma tragédia coletiva, a inversão de campos políticos não se aplica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "39ac8ef6abe7",
+   "url": "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto informativo de utilidade pública e orientação sobre regras do Código de Defesa do Consumidor para trocas de presentes, sem debate político ou ideológico."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 501,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Dúvidas dos consumidores quanto às condições e prazos para devolução ou troca de compras natalinas",
+    "causa": "Diferença nas previsões legais para compras presenciais versus realizadas no ambiente virtual",
+    "vitima": "Consumidores desinformados sobre seus direitos",
+    "culpado": "Comércios que venham a descumprir as normas estabelecidas pelo CDC",
+    "solucao": "Guardar notas fiscais, atentar-se às políticas da loja e acionar órgãos de defesa do consumidor em caso de irregularidade",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica a guia de serviço e legislação ao consumidor sem viés partidário ou ideológico.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f6122931db4b",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+   "titulo": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "finlandia-abate-suposto-missil-russo-e-relata-no",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de incidente militar internacional envolvendo violação de espaço aéreo finlandês pela Rússia no contexto da guerra na Ucrânia e tensões com a Otan."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 695,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Suspeita de invasão do espaço aéreo da Finlândia por aeronave e míssil militares russos",
+    "causa": "Operações militares russas no contexto da guerra contra a Ucrânia transbordando para países vizinhos",
+    "vitima": "Soberania e segurança territorial da Finlândia e da Europa",
+    "culpado": "Rússia",
+    "solucao": "Investigação dos fatos, alerta de defesa aérea e união entre países da Otan e União Europeia",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria relata fatos de segurança nacional com base em comunicados oficiais das autoridades finlandesas e registra a recusa prudencial de comentários por parte do Kremlin, mantendo tom descritivo.",
+   "atores": [
+    {
+     "nome": "Governo da Finlândia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo da Rússia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "União Europeia e Otan",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro da Defesa, Antii Hakkanen",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "Alexander Stubb",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": false
+    },
+    {
+     "rotulo": "primeiro-ministro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "porta-voz do Kremlin, Dmitri Peskov",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 6,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente da Comissão Europeia, Ursula von der Leyen",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 8,
+     "ultima": false
+    },
+    {
+     "rotulo": "chefe da diplomacia do bloco, Kaja Kallas",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mark Rutte, em nome da Otan",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 14,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Questionado pela AFP na quinta-feira (24), o porta-voz do Kremlin, Dmitri Peskov, afirmou que não faria comentários \"até que aconteça uma investigação adequada\".",
+     "paragrafo": "P17",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria inclui a busca pelo contraponto do lado russo e reporta a posição oficial de Moscou.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "seguranca"
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "\"Nada nos permite pensar que se trate de um ato deliberado dirigido especificamente contra a Finlândia\", acrescentou.",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem traz a moderação do presidente finlandês que descarta a tese de ataque proposital contra o país, evitando inflar o conflito.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca",
+     "favorece": "Governo da Rússia"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "2a1c340ab8ff",
+   "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/",
+   "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
+   "veiculo": "InfoMoney",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "sao-paulo-registra-36-6-c-e-tem-o-natal-mais-que",
+   "origem": "materia",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto de divulgação meteorológica sobre temperatura recorde no Natal em São Paulo e demanda por água, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 705,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Onda de calor extremo e temperaturas recordes registradas na capital paulista e no interior",
+    "causa": "Atuação combinada de bloqueio atmosférico e o fenômeno El Niño",
+    "vitima": "População afetada pelo calor e sob risco de sobrecarga na rede hídrica",
+    "culpado": "Fatores meteorológicos e climáticos",
+    "solucao": "Monitoramento meteorológico, avisos à população e economia de água",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica por tratar de dados meteorológicos e serviços de abastecimento sem viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "e744c427602d",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "veiculo": "Agência Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria da Agência Brasil de utilidade pública com esclarecimentos sobre regras do CDC para trocas de presentes natalinos, sem embate político."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 418,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Possíveis dificuldades e dúvidas de consumidores na troca pós-Natal de presentes",
+    "causa": "Diferenciação legal entre compras presenciais e virtuais e prazos para bens duráveis e não duráveis",
+    "vitima": "Consumidores",
+    "culpado": "Comerciantes que venham a infringir os direitos do comprador",
+    "solucao": "Exigir o cumprimento da lei e acionar canais de defesa do consumidor quando houver recusa",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica a texto de serviço ao consumidor de agência pública de notícias.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "757a9ed70548",
+   "url": "https://www.cnnbrasil.com.br/saude/nova-variante-da-covid-19-se-espalha-por-todas-as-regioes-do-brasil/",
+   "titulo": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-25",
+   "analisado_em": "2026-12-26",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto informativo de saúde pública e vigilância genômica da Fiocruz sobre prevalência de variante da covid-19, sem viés ou disputa política."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 477,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Disseminação de nova variante da covid-19 por estados brasileiros e aumento sazonal de casos",
+    "causa": "Transição biológica natural e maior facilidade de replicação celular da linhagem viral",
+    "vitima": "População sob risco de contágio de infecções respiratórias",
+    "culpado": "O vírus Sars-CoV-2",
+    "solucao": "Manutenção da vigilância genômica, adesão às vacinas e medidas básicas de prevenção",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Não se aplica a texto técnico-científico baseado em boletim epidemiológico institucional.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-26T10:31:37+00:00",
+   "provedor": "gemini",
+   "modelo": "gemini-flash-latest",
+   "candidatos": 80,
+   "textos_curtos": 20,
+   "falhas": 40,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 32509,
+    "saida": 13583
+   },
+   "analises": [
+    "34c21d7c03c9",
+    "ad2d1a021895",
+    "e2da55504378",
+    "995232f16f9c",
+    "1791f499b5c3",
+    "f3c5f60bce7d",
+    "91cbc7cd0182",
+    "9b55f1eaa216",
+    "b8d822fd75f0",
+    "cf88652d2e8b",
+    "fbcb2ab4b996",
+    "9f4c0084ebae",
+    "1ab09196281b",
+    "8f0a26b77e93",
+    "2020f65705ad",
+    "39ac8ef6abe7",
+    "f6122931db4b",
+    "2a1c340ab8ff",
+    "e744c427602d",
+    "757a9ed70548"
+   ]
+  }
+ ]
+}
