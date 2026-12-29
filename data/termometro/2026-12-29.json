@@ -1,0 +1,6357 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-29",
+ "analises": [
+  {
+   "id": "fec739f877a5",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/28/futuro-ministro-kassab-diz-que-governo-lula-ter-base-mais-ampla-no-congresso-em-novo-mandato.ghtml",
+   "titulo": "Futuro ministro, Kassab diz que governo Lula terá base mais ampla no Congresso em novo mandato",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "kassab-e-anunciado-nas-cidades-e-projeta-base-am",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "O texto aborda articulações políticas para o governo federal, negociações no Congresso, planos para reformas e prioridades econômicas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 79,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1303,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A necessidade de consolidar uma base ampla no Congresso e equilibrar contas públicas e promessas de campanha.",
+    "causa": "A fragmentação política e os desafios herdados na economia e no Judiciário.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Ampliação de alianças políticas, responsabilidade fiscal e reformas pontuais.",
+    "motor_moral": "governabilidade"
+   },
+   "teste_inversao": "Se o interlocutor fosse de outro espectro político com propostas semelhantes, o texto manteria a mesma estrutura de relatoria baseada em declarações.",
+   "atores": [
+    {
+     "nome": "Gilberto Kassab",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "PL",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gilberto Kassab",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 234,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Kassab avaliou que",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro para relatar as declarações da fonte principal.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "favorece": "Gilberto Kassab"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "cce41449da36",
+   "url": "https://www1.folha.uol.com.br/ambiente/2026/12/em-2026-mudanca-climatica-influenciou-mais-eventos-extremos-do-que-el-nino.shtml",
+   "titulo": "Em 2026, mudança climática influenciou mais eventos extremos do que El Niño",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "aquecimento-global-causou-mais-eventos-extremos",
+   "origem": "materia",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "economico"
+    ],
+    "justificativa": "Trata de mudanças climáticas globais, relatórios científicos e implicações políticas e econômicas associadas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 845,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Eventos climáticos extremos potencializados pelas mudanças climáticas provocadas pelo homem.",
+    "causa": "Queima de combustíveis fósseis e emissão de gases de efeito estufa.",
+    "vitima": "Populações afetadas por desastres naturais",
+    "culpado": "Emissores globais de gases de efeito estufa",
+    "solucao": "Parar de queimar combustíveis fósseis e adotar medidas de adaptação.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata dados de um relatório científico internacional, mantendo um padrão informativo comum a reportagens de meio ambiente.",
+   "atores": [
+    {
+     "nome": "World Weather Attribution (WWA)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Theo Keeping",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 103,
+     "ultima": false
+    },
+    {
+     "rotulo": "Friederike Otto",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 102,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Dos 24 que conseguiu estudar, 19 tinham a digital do aquecimento global",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação de dados estatísticos com base informada pelo relatório citado.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "9ce82ca7dbe5",
+   "url": "https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/",
+   "titulo": "Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda indicadores econômicos nacionais, mercado de trabalho, além de repercutir temas internacionais e diplomáticos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 536,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Conflitos internacionais e expectativas econômicas internas.",
+    "causa": "Ações geopolíticas e divulgações de dados econômicos.",
+    "vitima": "Cuba",
+    "culpado": "Estados Unidos",
+    "solucao": "Respeito ao direito internacional e monitoramento de indicadores econômicos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Sendo um resumo diário de mercado, a estrutura de tópicos variados seria mantida independentemente dos atores envolvidos.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 16
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira",
+     "paragrafo": "P0",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O boletim matinal mescla destaques econômicos nacionais com resumos de notícias internacionais variadas.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "534977a5fdad",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de proposta do governo federal para monitoramento e avaliação de benefícios tributários e renúncias fiscais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 483,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Falhas na gestão de incentivos fiscais e renúncias bilionárias sem avaliação adequada de resultados.",
+    "causa": "Fragmentação administrativa e extinção de ministérios anteriores.",
+    "vitima": "Orçamento público",
+    "culpado": "Gestão anterior dos benefícios",
+    "solucao": "Implementação de sistema de monitoramento, metas e limites globais para renúncias fiscais.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A cobertura de relatórios governamentais de controle fiscal segue padrões técnicos padronizados de agências estatais.",
+   "atores": [
+    {
+     "nome": "Governo federal",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Débora Freire",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Em 2024, esses benefícios representaram R$ 547 bilhões em renúncias fiscais, segundo a Receita Federal.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dados numéricos apresentados com indicação da fonte oficial (Receita Federal) e período específico.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "8d9ad072dbbe",
+   "url": "https://braziljournal.com/briga-por-chips-pode-favorecer-o-agro-brasileiro",
+   "titulo": "Briga por chips pode favorecer o agro brasileiro",
+   "veiculo": "Brazil Journal",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Discute impactos geopolíticos entre EUA e China sobre comércio agrícola e repercussões para o agronegócio brasileiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 681,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Disputa comercial e restrições a exportações de tecnologia entre EUA e China.",
+    "causa": "Legislação americana endurecendo controle de chips e reações diplomáticas.",
+    "vitima": "Produtores agrícolas americanos",
+    "culpado": "Legislativo americano / Tensões geopolíticas",
+    "solucao": "Reorientação de fluxos comerciais globais beneficiando terceiros países como o Brasil.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "A análise de impacto econômico internacional manteria o mesmo formato analítico independentemente do país beneficiado.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Agro brasileiro",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mao Ning",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 41
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "As exportações agrícolas dos Estados Unidos para a China haviam recuado para US$ 8,4 bilhões em 2025, uma queda de 65,7%",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de dados quantitativos precisos com citação de fonte (Reuters) para contextualizar o histórico comercial.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "03950763461a",
+   "url": "https://www.bloomberglinea.com.br/crypto/dos-juros-nos-eua-a-ameaca-quantica-o-que-pode-influenciar-o-bitcoin-em-2027/",
+   "titulo": "Dos juros nos EUA à ameaça quântica: o que pode influenciar o bitcoin em 2027",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "O texto aborda o mercado de criptomoedas, fatores macroeconômicos e regulação."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 299 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 73,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 299,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda do bitcoin em 2026 devido a juros altos e preocupações de segurança.",
+    "causa": "Taxas de juros elevadas nos EUA, concorrência com IA e ameaças quânticas.",
+    "vitima": "Investidores de criptomoedas.",
+    "culpado": "Ambiente macroeconômico e desafios tecnológicos.",
+    "solucao": "Regulação e adaptação do ecossistema.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre o mercado financeiro e não apresenta viés político.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "especialisitas ouvidos pela Bloomberg Línea",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d2bd9c520279",
+   "url": "https://www.suno.com.br/noticias/etfs-de-ouro-b3-gold11/",
+   "titulo": "ETFs de ouro quase dobram giro na B3, e GOLD11 lidera a corrida pelo metal",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia informativa sobre o desempenho de ETFs de ouro e produtos financeiros na B3."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 403,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Incerteza econômica que leva investidores à busca por ativos de proteção.",
+    "causa": "Cenário econômico global.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Investimento em ETFs e derivativos de ouro.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é puramente descritivo de dados de mercado financeiro.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4d4f5f1ccf3f",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/como-montar-uma-carteira-de-etfs-da-renda-fixa-as-acoes-globais/",
+   "titulo": "Como montar uma carteira de ETFs — da renda fixa às ações globais",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto de orientação financeira sobre montagem de carteira de ETFs."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 346,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Concentração indesejada de portfólio por compra inadequada de ETFs.",
+    "causa": "Falta de diversificação real.",
+    "vitima": "Investidores iniciantes.",
+    "culpado": "Falta de estratégia.",
+    "solucao": "Educação financeira e escolha consciente de ativos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto traz recomendações de finanças pessoais sem viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4313177222c1",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/28/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana.ghtml",
+   "titulo": "País terá 953 municípios em alerta para excesso de calor nesta semana",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "costumes",
+     "geral"
+    ],
+    "justificativa": "O texto aborda alertas de saúde pública para ondas de calor extremo, citando declarações de um ministro de Estado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 687,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ondas de calor extremo e riscos à saúde da população.",
+    "causa": "Crise climática.",
+    "vitima": "População vulnerável e trabalhadores expostos ao sol.",
+    "culpado": "Mudanças climáticas.",
+    "solucao": "Ações preventivas do SUS, painéis de monitoramento e pausas para trabalhadores.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto divulga dados oficiais e orientações de saúde pública, mantendo tom institucional.",
+   "atores": [
+    {
+     "nome": "Alexandre Padilha",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro Alexandre Padilha",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 78,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 78,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "27ef667b8117",
+   "url": "https://www.poder360.com.br/poder-brasil/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
+   "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre concurso público do Banco Central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 612,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Demanda por novos servidores no Banco Central.",
+    "causa": "Necessidade de reposição e expansão do quadro técnico.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Realização de concurso público.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é um serviço informativo sobre edital de concurso público.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "027c963f7dd4",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/drones-de-cuba-mostrados-por-trump-nao-indicam-ameaca-imediata-aos-eua-apontam-especialistas.shtml",
+   "titulo": "Drones de Cuba mostrados por Trump não indicam ameaça imediata aos EUA, apontam especialistas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de ataques militares dos EUA a Cuba e da disputa de narrativas sobre a existência de ameaça."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1199,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares dos EUA a instalações em Cuba.",
+    "causa": "Acusações americanas sobre um suposto programa ofensivo de drones e mísseis em Cuba.",
+    "vitima": "Cuba (alvo dos ataques).",
+    "culpado": "Governo dos EUA (segundo Cuba) ou governo de Cuba (segundo os EUA).",
+    "solucao": "Ataques militares e retórica de pressão.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata declarações de ambos os lados e traz análises técnicas de especialistas. Seria escrito de forma similar se os papéis estivessem invertidos.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Miguel Díaz-Canel",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "analistas independentes e ex-funcionários do Pentágono",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 52,
+     "ultima": false
+    },
+    {
+     "rotulo": "Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": false
+    },
+    {
+     "rotulo": "Wim Zwijnenburg",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": false
+    },
+    {
+     "rotulo": "Fabian Hoffmann",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 12,
+     "ultima": false
+    },
+    {
+     "rotulo": "Samuel Bendett",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Jim Himes",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 19,
+    "direita": 46
+   },
+   "falas": 15,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Os drones visados pelos ataques dos Estados Unidos a Cuba na madrugada desta segunda-feira (28) não representariam risco imediato à segurança do território continental americano, segundo analistas independentes e ex-funcionários do…",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contrapõe a versão oficial de Trump ouvindo diversos especialistas técnicos e independentes que questionam a gravidade da ameaça.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "desfavorece": "Donald Trump"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bb9a799aa6b8",
+   "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-que-tensao-entre-eua-e-cuba-nao-escale-fets/",
+   "titulo": "Bolsas da Ásia fecham em alta com expectativa de que tensão entre EUA e Cuba não escale",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Noticiário financeiro sobre o fechamento das bolsas asiáticas e o impacto geopolítico limitado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 382,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensão geopolítica entre EUA e Cuba.",
+    "causa": "Ataques americanos em Cuba.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Reação moderada dos mercados financeiros.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto descreve dados objetivos de mercado e análises financeiras padrão.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Matt Weller",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 60,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "No Japão, o Nikkei 225 subiu 1,35%, para 60.755,81 pontos.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados de desempenho de mercado com precisão e contexto.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "14bd70554c3b",
+   "url": "https://www.infomoney.com.br/onde-investir/como-montar-uma-carteira-moderada-em-2027-renda-fixa-na-base-bolsa-com-cautela/",
+   "titulo": "Como montar uma carteira moderada em 2027: renda fixa na base, Bolsa com cautela",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Orientações de investimentos e alocação de carteiras para o ano de 2027."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 923,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dificuldade de alocação de investimentos com juros elevados.",
+    "causa": "Selic em patamar elevado.",
+    "vitima": "Investidor moderado.",
+    "culpado": "Nenhum.",
+    "solucao": "Diversificação e alongamento da renda fixa.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Reportagem técnica de finanças pessoais, sem viés político partidário.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Fernando Benavenuto",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": true
+    },
+    {
+     "rotulo": "Denilson Oliveira",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gustavo Agripino",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": false
+    },
+    {
+     "rotulo": "Guilherme Almeida",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Gabriel Magno",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 12,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O InfoMoney ouviu especialistas sobre como montar a carteira do perfil moderado em 2027",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Diversas fontes do mercado financeiro com visões complementares e divergentes são ouvidas.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bb79cbe7a657",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml",
+   "titulo": "Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
+   "veiculo": "g1",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Cobertura de missão humanitária de bombeiros brasileiros no Paraguai."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 540,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HUMANIZACAO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Inundações no Paraguai deixando pessoas ilhadas.",
+    "causa": "Cheia do Rio Paraguai e chuvas intensas.",
+    "vitima": "Famílias afetadas pelas inundações.",
+    "culpado": "Nenhum.",
+    "solucao": "Missão humanitária e resgate por bombeiros brasileiros.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Notícia estritamente factual e humanitária.",
+   "atores": [
+    {
+     "nome": "Pedro Alliana",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "tenente-coronel Cecília Lima",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HUMANIZACAO",
+     "citacao": "Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
+     "paragrafo": "P0",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Enfoque humanitário na atuação de salvamento sem viés político.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "67e46d8bd9f8",
+   "url": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
+   "titulo": "Mongabay conquista Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia",
+   "veiculo": "Mongabay Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Premiação jornalística obtida pelo veículo Mongabay por série investigativa ambiental."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 448,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Contaminação por mercúrio na Amazônia.",
+    "causa": "Garimpo e atividades ilegais.",
+    "vitima": "Povos indígenas e ribeirinhos.",
+    "culpado": "Atividades de mineração ilegal.",
+    "solucao": "Investigação jornalística e conscientização pública.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Nota comemorativa de premiação jornalística.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "609fecfc22fa",
+   "url": "https://www.cnnbrasil.com.br/economia/eua-tem-deficit-comercial-recorde-com-alta-das-importacoes-impulsionadas-pela-ia/",
+   "titulo": "EUA têm déficit comercial recorde com alta das importações impulsionadas pela IA",
+   "veiculo": "CNN Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de dados macroeconômicos de comércio exterior dos EUA, sem disputa político-ideológica interna."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 303,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Déficit comercial recorde nos Estados Unidos.",
+    "causa": "Investimentos intensos no setor de inteligência artificial e alta nas importações.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Nenhuma.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente descritivo e baseado em relatórios econômicos, logo a troca de viés não se aplica.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Departamento do Censo",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "aumento de 8,7% no saldo negativo",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação de dados oficiais com base e período claros.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fad65d19d45d",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-soma-23-mortes-em-decorrencia-das-chuvas-desde-setembro",
+   "titulo": "SP soma 23 mortes em decorrência das chuvas desde setembro",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Notícia sobre impacto de chuvas fortes e mortes no estado de São Paulo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 257 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 257,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Mortes e danos causados por fortes chuvas em São Paulo.",
+    "causa": "Fenômenos meteorológicos e volume elevado de chuva em curto período.",
+    "vitima": "População afetada pelas chuvas e enxurradas.",
+    "culpado": "Nenhum.",
+    "solucao": "Atendimento e monitoramento pela Defesa Civil.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Reportagem factual sobre tragédia climática, sem viés editorial identificável.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Defesa Civil estadual",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "choveram, em duas horas, 71 milímetros",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de dados quantitativos precisos fornecidos pelo órgão competente.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "d22350f671b1",
+   "url": "https://www.seudinheiro.com/2026/criptomoedas/bitcoin-btc-caiu-quase-50-mas-estas-5-criptomoedas-subiram-ate-156-em-2026-veja-as-campeas-do-ano-rens/",
+   "titulo": "Bitcoin (BTC) caiu quase 50%, mas estas 5 criptomoedas subiram até 156% em 2026; veja as campeãs do ano",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Análise de desempenho de criptomoedas no mercado financeiro durante o ano de 2026."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1190,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Retração do mercado de criptomoedas em contraponto a ativos específicos que subiram.",
+    "causa": "Fatores especulativos, geração de receitas e adoção tecnológica de projetos específicos.",
+    "vitima": "Investidores do bitcoin.",
+    "culpado": "Nenhum.",
+    "solucao": "Avaliação criteriosa de fundamentos de projetos de ativos digitais.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de um levantamento de mercado e portfólio de ativos; o texto manteria a mesma estrutura independentemente da orientação editorial geral.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Mercado Bitcoin (MB)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "time de research da Vault Capital",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "bitcoin (BTC) acumula perdas próximas de 48% em 2026",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Dados estatísticos detalhados embasam a comparação de mercado.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "219213b52d88",
+   "url": "https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/",
+   "titulo": "Em último Boletim Focus do ano, economistas projetam Selic em 12,75% em 2027",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Divulgação de projeções econômicas do Boletim Focus do Banco Central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 217 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 217,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Projeções de inflação e juros acima das metas oficiais.",
+    "causa": "Cenário de atividade econômica e preços pressionados.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Condução da política monetária pelo Banco Central.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Matéria puramente informativa sobre dados macroeconômicos.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Banco Central",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "mediana para o IPCA de 2027 ficou em 5,38%",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de dados objetivos provenientes do relatório oficial do Banco Central.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a8a30cecc083",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-petrobras-ataque-eua-cuba/",
+   "titulo": "Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ataque-dos-eua-a-cuba-e-cautela-com-chips-afetam",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Resumo do fechamento do mercado financeiro e desempenho da bolsa brasileira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 386,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensão geopolítica internacional e volatilidade nos mercados financeiros.",
+    "causa": "Ataques dos EUA a Cuba e restrições comerciais de chips.",
+    "vitima": "Investidores e bolsas internacionais.",
+    "culpado": "Governo dos EUA.",
+    "solucao": "Ações de empresas como Petrobras sustentando o índice local.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Relato de fechamento de bolsa baseado em cotações e análises técnicas de mercado.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Rebecca Nossig",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "76fbd069c0f8",
+   "url": "https://www.poder360.com.br/poder-internacional/saiba-quais-paises-apoiam-ou-condenam-os-ataques-dos-eua-a-cuba/",
+   "titulo": "Saiba quais países apoiam ou condenam os ataques dos EUA a Cuba",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "O texto aborda a repercussão internacional e diplomática de ataques militares dos EUA a Cuba, envolvendo diversos governos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "10 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 645,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Ataques militares dos Estados Unidos a Cuba",
+    "causa": "Alegação de programa militar ofensivo em Cuba que ameaçaria a segurança dos EUA",
+    "vitima": "Povo e governo de Cuba",
+    "culpado": "Governo dos Estados Unidos",
+    "solucao": "Diplomacia, diálogo ou moderação internacional",
+    "motor_moral": "soberania_internacional"
+   },
+   "teste_inversao": "O texto adota um formato estritamente descritivo e catalogador de reações diplomáticas, sem juízos de valor na voz da redação, sendo igualmente aplicável a qualquer evento geopolítico.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Miguel Díaz-Canel",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo do Brasil (Lula)",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "o presidente Javier Milei celebrou a ação militar",
+     "paragrafo": "P17",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo descritivo e neutro para registrar a posição do líder argentino.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a04b4b6622aa",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml",
+   "titulo": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Aborda declarações geopolíticas do presidente dos EUA sobre Taiwan e a China, além de impactos em leis de tecnologia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 693,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Declarações de Donald Trump sobre o estatuto de Taiwan e impacto em projeto de semicondutores",
+    "causa": "Conflito geopolítico entre EUA e China e disputas comerciais de tecnologia",
+    "vitima": "Taiwan",
+    "culpado": "Donald Trump / China",
+    "solucao": "Manutenção da dissuasão e cooperação sem anexação forçada",
+    "motor_moral": "soberania"
+   },
+   "teste_inversao": "O texto relata fatos e posições de autoridades internacionais de forma equilibrada e sem juízos próprios da redação.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo de Taiwan",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério das Relações Exteriores da ilha",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 74,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 74
+   },
+   "falas": 8,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "afirmou que o território e a China não são subordinados um ao outro",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Emprego de verbo de atribuição neutro para relatar a resposta oficial de Taiwan.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "34f82c33a02f",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml",
+   "titulo": "Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Registra reações políticas no Brasil (direita e esquerda) a um evento internacional de grande impacto (ataque dos EUA a Cuba)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 731,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Polarização interna no Brasil sobre a intervenção militar dos EUA em Cuba",
+    "causa": "Diferentes visões ideológicas sobre o regime cubano e o direito internacional",
+    "vitima": "Povo cubano",
+    "culpado": "EUA (para a esquerda) / Regime cubano (para a direita)",
+    "solucao": "Respeito ao direito internacional ou condenação de ditaduras",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A estrutura simétrica que contrapõe falas da direita e da esquerda seria mantida independentemente de qual facção estivesse no poder.",
+   "atores": [
+    {
+     "nome": "Aliados de Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo Lula e partidos de esquerda",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Eduardo Bolsonaro",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 21,
+     "ultima": false
+    },
+    {
+     "rotulo": "Governo brasileiro",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 43,
+    "direita": 21
+   },
+   "falas": 9,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Aliados de Bolsonaro celebram a ofensiva em Havana enquanto o governo Lula e a esquerda condenam",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta de forma simétrica as posições e reações tanto da direita quanto da esquerda brasileira.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "708a148ac2de",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/",
+   "titulo": "Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho",
+   "veiculo": "Money Times",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de indicadores econômicos, decisões corporativas, negociações políticas de governo e declarações de figuras públicas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 867,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Reação dos mercados financeiros a dados econômicos de fim de ano e atualizações políticas",
+    "causa": "Ambiente macroeconômico e reconfigurações políticas",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Adaptação dos mercados e articulação política",
+    "motor_moral": "desenvolvimento"
+   },
+   "teste_inversao": "O texto em formato de tempo real econômico e político mantém tom informativo independente de vieses partidários.",
+   "atores": [
+    {
+     "nome": "Governo Lula",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Gilberto Kassab",
+     "campo": "centro"
+    },
+    {
+     "nome": "Silas Malafaia",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gilberto Kassab",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 49,
+     "ultima": false
+    },
+    {
+     "rotulo": "Pastor Silas Malafaia",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 26
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "3dc8f79590d7",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/",
+   "titulo": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Compila projeções de grandes bancos e corretoras para o mercado acionário (Ibovespa) em 2027."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1059,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Incertezas sobre o rumo da Bolsa brasileira (Ibovespa) em 2027",
+    "causa": "Juros elevados, desaceleração econômica e incertezas fiscais",
+    "vitima": "Investidores e mercado de capitais",
+    "culpado": "Ambiente macroeconômico e fiscal",
+    "solucao": "Cautela e seletividade na escolha de ativos",
+    "motor_moral": "prosperidade"
+   },
+   "teste_inversao": "O levantamento de projeções de mercado segue padrões técnicos de jornalismo econômico sem interferência ideológica.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Inter",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": false
+    },
+    {
+     "rotulo": "BB Investimentos",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "As projeções de grandes bancos e corretoras para o Ibovespa no fim de 2027 variam de 160 mil a 210 mil pontos.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação equilibrada e fundamentada de dados e estimativas de várias instituições financeiras diferentes.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "65bda0350c31",
+   "url": "https://www.cnnbrasil.com.br/infra/israelense-de-ciberseguranca-negocia-compra-de-mineradora-com-terras-raras-em-mg/",
+   "titulo": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG",
+   "veiculo": "CNN Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda uma grande negociação empresarial envolvendo mineração e regulação governamental de minerais críticos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 941,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Empresa de cibersegurança negocia controle de mineradora de terras raras em meio a reestruturação.",
+    "causa": "Interesse global na cadeia de minerais críticos.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Operação societária e avaliação regulatória do CIMCE.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo sobre um negócio corporativo, sem viés político evidente, logo a inversão não alteraria a estrutura da notícia.",
+   "atores": [
+    {
+     "nome": "HUB Cyber Security",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "BTM (Brazilian Transition Metals)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luciano Borges",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 34,
+     "ultima": false
+    },
+    {
+     "rotulo": "Richard Paolone",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4964fba12d09",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de dados da Receita Federal sobre o andamento da reforma tributária."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 89,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 486,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Empresas enfrentam dificuldades operacionais na reforma tributária.",
+    "causa": "Mudanças complexas no sistema tributário nacional.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Adiamento do início da cobrança e período de testes.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Reportagem baseada em dados fiscais e acordos judiciais, mantendo tom estritamente descritivo.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Receita Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "693ccf3bb083",
+   "url": "https://www.seudinheiro.com/2026/empresas/de-queda-a-salto-de-mais-de-10-magazine-luiza-mglu3-vive-montanha-russa-na-bolsa-apos-entrar-na-mira-de-gigante-chinesa-mlem/",
+   "titulo": "De queda a salto de 12%: Magazine Luiza (MGLU3) vive montanha-russa na bolsa após entrar na mira de gigante chinesa",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "magazine-luiza-negocia-venda-de-fatia-minoritari",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de oscilação de ações de empresa varejista na bolsa de valores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 558,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Volatilidade nas ações da varejista após boatos de aquisição.",
+    "causa": "Negociações envolvendo investidores estrangeiros e remoção de regra estatutária.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Articulações de mercado e reestruturações societárias.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto de mercado financeiro sem viés político ideológico.",
+   "atores": [
+    {
+     "nome": "Magazine Luiza",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "JD",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6a9ee521934d",
+   "url": "https://www.bloomberglinea.com.br/mercados/dolar-sobe-na-america-latina-apos-ataque-dos-eua-a-cuba-real-se-desvaloriza/",
+   "titulo": "Dólar sobe na América Latina após ataque dos EUA a Cuba; real se desvaloriza",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ataque-dos-eua-a-cuba-e-cautela-com-chips-afetam",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Aborda o impacto econômico de um ataque militar internacional no mercado de câmbio."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 230 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 63,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 230,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Desvalorização de moedas latino-americanas e alta do dólar.",
+    "causa": "Ataque militar dos EUA a Cuba gerando busca por ativos seguros.",
+    "vitima": "Moedas da América Latina",
+    "culpado": "EUA",
+    "solucao": "Nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A notícia relata fatos econômicos e geopolíticos sem juízos de valor por parte da redação.",
+   "atores": [
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo de Cuba",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Andrew Hazlett",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 10,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "45d768b92f6a",
+   "url": "https://www.poder360.com.br/poder-internacional/assista-ao-discurso-do-presidente-de-cuba-apos-ataque-dos-eua/",
+   "titulo": "Assista ao discurso do presidente de Cuba após ataque dos EUA",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Relata o pronunciamento oficial do presidente de Cuba após um ataque militar dos EUA."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 86,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 505,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque militar dos EUA a instalações em Cuba.",
+    "causa": "Agressão imperialista e fabricação de armas, segundo a ótica em disputa.",
+    "vitima": "Cuba",
+    "culpado": "Estados Unidos",
+    "solucao": "Mobilização popular e resistência soberana.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto reporta as falas do líder cubano com ampla abertura para sua versão dos fatos, mantendo o padrão de cobertura de pronunciamentos internacionais.",
+   "atores": [
+    {
+     "nome": "Miguel Díaz-Canel",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 126,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 126,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "223be227d4f7",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/28/tesouro-projeta-divida-bruta-do-governo-geral-em-838percent-do-pib-em-2026-e-trajetoria-crescente-ate-2031.ghtml",
+   "titulo": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "tesouro-eleva-projecoes-e-preve-pico-da-divida-p",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda projeções fiscais da Dívida Bruta do Governo Geral e esforço fiscal do governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 465,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Crescimento projetado da Dívida Bruta do Governo Geral e restrição de despesas discricionárias.",
+    "causa": "Taxas de juros mais elevadas e crescimento das despesas obrigatórias.",
+    "vitima": "O Estado brasileiro e o orçamento público.",
+    "culpado": "Fatores macroeconômicos como juros altos e despesas obrigatórias.",
+    "solucao": "Cumprimento de metas de resultado primário e esforço fiscal adicional.",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto é estritamente informativo e baseado em relatório oficial, mantendo-se idêntico independentemente da orientação ideológica do governo.",
+   "atores": [
+    {
+     "nome": "Tesouro Nacional",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "nota do Tesouro",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 55,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026",
+     "paragrafo": "P0",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação de projeções fiscais oficiais com dados, base e período definidos.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1990b7a95735",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml",
+   "titulo": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de incidente militar envolvendo invasão de espaço aéreo soberano e reações diplomáticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 83,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 412,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Invasão de espaço aéreo da Finlândia por míssil russo.",
+    "causa": "Falha técnica no equipamento militar.",
+    "vitima": "Finlândia.",
+    "culpado": "Rússia (atribuído a falha técnica).",
+    "solucao": "Investigação conjunta e garantia de que o fato não se repita.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O relato dos fatos e das declarações de ambas as partes seria mantido com qualquer outro governo na presidência finlandesa ou russa.",
+   "atores": [
+    {
+     "nome": "Vladimir Putin",
+     "campo": "direita"
+    },
+    {
+     "nome": "Alexander Stubb",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Putin",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    },
+    {
+     "rotulo": "Presidência finlandesa",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 53
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "O presidente da Rússia, Vladimir Putin, reconheceu nesta segunda-feira (28)",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo neutro de atribuição para relatar o reconhecimento do fato pela autoridade russa.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "seguranca",
+     "favorece": "Alexander Stubb",
+     "desfavorece": "Vladimir Putin"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5e3473567092",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-socias-governo-reage.ghtml",
+   "titulo": "Trump diz que Taiwan é parte da China; governo da ilha reage",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Aborda declaração geopolítica do presidente dos EUA sobre Taiwan e as reações internacionais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 537,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Declaração de Donald Trump sobre a soberania de Taiwan e impacto nas relações internacionais.",
+    "causa": "Posicionamento político e comercial dos EUA sobre chips de IA e relações com Pequim.",
+    "vitima": "Taiwan.",
+    "culpado": "Donald Trump (segundo Taiwan) / Políticas norte-americanas.",
+    "solucao": "Respeito ao princípio de uma só China e preservação de parcerias democráticas.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A cobertura imparcial das reações de Taipé e Pequim permaneceria a mesma, independentemente de quem fizesse a declaração.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo de Taiwan",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério das Relações Exteriores de Taiwan",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mao Ning",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 25,
+    "direita": 35
+   },
+   "falas": 8,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A Casa Branca e o Departamento de Estado dos Estados Unidos não responderam imediatamente a pedidos de comentários.",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O veículo registra a tentativa de ouvir o governo dos EUA, demonstrando busca por contraponto.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "instituicoes",
+     "desfavorece": "Donald Trump"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5c975762dd12",
+   "url": "https://www.moneytimes.com.br/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios-fets/",
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "veiculo": "Money Times",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de proposta do governo federal para avaliação de benefícios tributários e renúncias fiscais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 465,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Fragilidade na gestão e controle de benefícios tributários e renúncias fiscais.",
+    "causa": "Fragmentação administrativa e extinção de ministérios.",
+    "vitima": "Orçamento público e contas da União.",
+    "culpado": "Gestão anterior ou falta de monitoramento adequado.",
+    "solucao": "Implementação de sistema de monitoramento, metas e prazos para incentivos fiscais.",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto apresenta dados técnicos de relatórios governamentais e seria redigido com a mesma estrutura independentemente da administração.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Débora Freire",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Em 2024, esses benefícios representaram R$ 547 bilhões em renúncias fiscais, segundo a Receita Federal.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de dados oficiais com citação explícita da fonte (Receita Federal) e período determinado.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "a7e2b17b12a4",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/investidores-em-etfs-somam-1-milhao-de-pessoas-segundo-b3/",
+   "titulo": "Investidores em ETFs somam 1 milhão de pessoas, segundo B3",
+   "veiculo": "CNN Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Informa sobre o crescimento do número de investidores em ETFs na Bolsa brasileira, com foco em educação financeira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 435,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Falta de conhecimento de investidores iniciantes sobre modalidades de investimento acessíveis.",
+    "causa": "Complexidade do mercado financeiro tradicional.",
+    "vitima": "Investidores iniciantes.",
+    "culpado": "Nenhum.",
+    "solucao": "Educação financeira e investimento em ETFs.",
+    "motor_moral": "prosperidade"
+   },
+   "teste_inversao": "A notícia de utilidade pública e mercado financeiro não possui viés político-ideológico que exija teste de inversão.",
+   "atores": [
+    {
+     "nome": "B3",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Bernardo Pascowitch",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Bernardo Pascowitch",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "b235b7da7953",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+   "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda novas regras regulatórias anunciadas pelo Banco Central para o crédito no Pix, afetando o mercado financeiro e a proteção ao consumidor."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 86,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 467,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O risco de endividamento impulsivo e falta de transparência em empréstimos oferecidos durante pagamentos por Pix.",
+    "causa": "A facilidade atual de contratação de crédito de forma imediata nos aplicativos de pagamento.",
+    "vitima": "O consumidor.",
+    "culpado": "A falta de regras mais estritas para a oferta de crédito no momento do Pix.",
+    "solucao": "Imposição de carência, transparência de custos e autorização prévia pelo Banco Central.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o regulador fosse um órgão de perfil diferente, a estrutura da notícia regulatória seria mantida, pois descreve normativas técnicas.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Banco Central",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "O BC esclareceu que as regras de segurança",
+     "paragrafo": "P11",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Usa verbo neutro de atribuição para relatar o posicionamento do Banco Central.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico",
+     "favorece": "Banco Central"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fd9f0f03124a",
+   "url": "https://www.seudinheiro.com/2026/economia/credito-perde-forca-no-brasil-com-endividamento-das-familias-em-nivel-recorde-e-goldman-sachs-ve-mais-obstaculos-pela-frente-mazv/",
+   "titulo": "Crédito perde força no Brasil com endividamento das famílias em nível recorde, e Goldman Sachs vê mais obstáculos pela frente",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "inadimplencia-de-pessoas-fisicas-e-endividamento",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de indicadores econômicos recentes, como endividamento das famílias e juros, com base em dados do Banco Central e análise de mercado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 589,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O alto endividamento das famílias e o aumento da inadimplência.",
+    "causa": "Juros mais altos e orçamento apertado das famílias.",
+    "vitima": "As famílias brasileiras.",
+    "culpado": "A conjuntura de juros elevados e economia fraca.",
+    "solucao": "Contrapeso do setor público com empréstimos de instituições estatais.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto relata dados de mercado e projeções econômicas de forma impessoal, mantendo-se o mesmo padrão caso os dados fossem mais positivos.",
+   "atores": [
+    {
+     "nome": "Goldman Sachs",
+     "campo": "centro"
+    },
+    {
+     "nome": "Governo Federal",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "economista Alberto Ramos, do Goldman",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O saldo de crédito no país cresceu 2,4% acima da inflação nos 12 meses até novembro",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados numéricos com fonte informada (Banco Central e relatório de banco).",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ef31952f0b24",
+   "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba/",
+   "titulo": "O que esperar da China e da Rússia após o ataque aéreo dos EUA a Cuba",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Aborda um ataque aéreo dos Estados Unidos em Cuba e as reações diplomáticas de potências internacionais como China e Rússia."
+   },
+   "estado": "ok",
+   "T": -4,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 83,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 548,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -3.92,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -3.92
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ação militar dos Estados Unidos em território cubano.",
+    "causa": "Decisão de Washington de destruir supostas instalações de drones.",
+    "vitima": "Cuba.",
+    "culpado": "Estados Unidos.",
+    "solucao": "Respeito ao direito internacional e cessação das operações militares.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve o fato central (o ataque) e pondera as reações internacionais de forma simétrica ao que ocorre em coberturas de conflitos geopolíticos.",
+   "atores": [
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo da Rússia",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "porta-voz do Ministério das Relações Exteriores da China, Guo Jiakun",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 6,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério das Relações Exteriores da Rússia",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 60,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 66,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Os governos da China e da Rússia condenaram veementemente a ação militar dos Estados Unidos",
+     "paragrafo": "P2",
+     "direcao": "esquerda",
+     "contribuicao": -3.92,
+     "explicacao": "Dá amplo espaço e voz para as condenações de China e Rússia à ação dos EUA, embora também traga a justificativa de Donald Trump.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral",
+     "desfavorece": "Governo dos Estados Unidos",
+     "ressalva": "Reportar reações internacionais a um evento geopolítico é prática jornalística padrão."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "035435345f30",
+   "url": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/",
+   "titulo": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de declaração conjunta de ministros das Relações Exteriores do Brasil, Canadá e México sobre ataque militar dos EUA a Cuba."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 631,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -3.27,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": -3.27
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ofensiva militar dos EUA em Cuba e ameaça à estabilidade regional.",
+    "causa": "Ataques realizados pelas Forças Armadas dos EUA.",
+    "vitima": "Cuba e população civil cubana.",
+    "culpado": "Estados Unidos.",
+    "solucao": "Apelo à moderação, à diplomacia e ao respeito ao direito internacional.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A escolha de colocar a declaração conjunta no lead e no título reflete o foco editorial na posição regional frente a eventos internacionais.",
+   "atores": [
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Brasil, Canadá e México",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministros das Relações Exteriores",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 269,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 269,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+     "paragrafo": "P0",
+     "direcao": "esquerda",
+     "contribuicao": -3.27,
+     "explicacao": "O título coloca o apelo dos três países em destaque, priorizando a reação diplomática em detrimento da justificativa americana, que aparece mais abaixo no corpo.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral",
+     "favorece": "Brasil, Canadá e México",
+     "desfavorece": "Governo dos Estados Unidos"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "84a5046e0203",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/28/inadimplencia-no-credito-sobe-para-52percent-em-novembro-novo-recorde.ghtml",
+   "titulo": "Inadimplência de pessoa física bate recorde e endividamento é o maior desde 2005",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "inadimplencia-de-pessoas-fisicas-e-endividamento",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda dados oficiais do Banco Central sobre inadimplência e endividamento das famílias, com análises de economistas e técnicos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 950,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Recorde de inadimplência e endividamento das pessoas físicas.",
+    "causa": "Patamar elevado da taxa de juros e aperto monetário.",
+    "vitima": "As famílias brasileiras.",
+    "culpado": "Condições macroeconômicas e juros altos.",
+    "solucao": "Concessão responsável, transparência na precificação e renegociação efetiva.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto apresenta dados macroeconômicos e contrapõe a visão do Banco Central com análises de analistas de mercado de forma neutra e técnica.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "chefe adjunto do Departamento de Estatísticas do BC, Renato Baldini",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "economista da Genial Investimentos, Yihao Lin",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 82,
+     "ultima": false
+    },
+    {
+     "rotulo": "economista Leandro Padulla, do ASA",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 21,
+     "ultima": false
+    },
+    {
+     "rotulo": "coordenador do Centro de Estudos Fipe do Endividamento das Empresas Brasileiras…",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 9,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "A inadimplência das pessoas físicas atingiu o maior patamar da série histórica em novembro",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Usa dados estatísticos oficiais do Banco Central com detalhamento de percentuais, bases e períodos.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "66dd2f8e7ce2",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/mortes-em-gaza-chegam-a-75-mil-desde-inicio-da-guerra-com-israel-diz-hamas.shtml",
+   "titulo": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de balanço de vítimas e operações militares em conflito geopolítico de grande relevância."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 531,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Elevado número de mortes em Gaza decorrentes da guerra",
+    "causa": "Operações militares de Israel",
+    "vitima": "População civil e profissionais de saúde em Gaza",
+    "culpado": "Conflito armado e ações militares",
+    "solucao": "Cessar-fogo e investigações de incidentes",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta os dados de um lado e traz o contraponto do outro (Exército israelense), mantendo padrão informativo neutro.",
+   "atores": [
+    {
+     "nome": "Hamas / Ministério da Saúde de Gaza",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Exército de Israel",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Saúde do território palestino",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Zaher al-Wahidi",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": true
+    },
+    {
+     "rotulo": "Exército israelense",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "segundo pasta controlada por grupo terrorista",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A menção contextualiza a origem oficial dos dados informando a classificação do grupo.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "desfavorece": "Hamas / Ministério da Saúde de Gaza",
+     "ressalva": "Corresponde à designação internacional do grupo e alerta sobre a verificação."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c81297f70ff5",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml",
+   "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Envolve incidente internacional entre Rússia, Finlândia e Otan."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 779,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Violação do espaço aéreo finlandês por míssil e avião russos",
+    "causa": "Falha técnica e desvios de rota segundo o lado russo",
+    "vitima": "Finlândia e segurança europeia",
+    "culpado": "Rússia",
+    "solucao": "Investigações conjuntas e pedidos de desculpas",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata os fatos ouvindo ambas as partes de maneira equilibrada.",
+   "atores": [
+    {
+     "nome": "Vladimir Putin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Alexander Stubb",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Alexander Stubb",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": true
+    },
+    {
+     "rotulo": "Vladimir Putin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f6ebe306c0fe",
+   "url": "https://www.cnnbrasil.com.br/economia/investimentos/taxas-dos-dis-variam-pouco-em-dia-de-liquidez-reduzida-e-foco-no-exterior/",
+   "titulo": "Taxas dos DIs variam pouco em dia de liquidez reduzida e foco no exterior",
+   "veiculo": "CNN Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda dados econômicos brasileiros (DIs, inflação, inadimplência e dívida pública) e impactos geopolíticos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 467,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Oscilações de mercado e deterioração de indicadores fiscais",
+    "causa": "Ações militares externas e cenário fiscal interno",
+    "vitima": "Economia brasileira",
+    "culpado": "Conjuntura internacional e juros elevados",
+    "solucao": "Monitoramento de mercados e ajustes fiscais",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto mantém tom estritamente informativo sobre indicadores econômicos e repercussões internacionais.",
+   "atores": [
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo de Cuba",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Banco Central do Brasil",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Banco Central",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Tesouro Nacional",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "9eaa21606cbd",
+   "url": "https://www.moneytimes.com.br/kassab-diz-que-convite-a-trabuco-e-ao-psd-mostra-que-novo-governo-lula-sera-mais-amplo-fets/",
+   "titulo": "Kassab diz que convite a Trabuco e ao PSD mostra que novo governo Lula será mais amplo",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "kassab-e-anunciado-nas-cidades-e-projeta-base-am",
+   "origem": "materia",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": "Entrevista",
+   "genero": "entrevista",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Entrevista com futuro ministro e presidente de partido sobre articulação política e reformas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 61,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 735,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de articulação política e aprovação de reformas no Congresso",
+    "causa": "Complexidade legislativa e negociações de base governista",
+    "vitima": "Sociedade que pode se decepcionar com atrasos em reformas",
+    "culpado": "Lentitude institucional",
+    "solucao": "Ampliação da base do governo e fatiamento da reforma do Judiciário",
+    "motor_moral": "pragmatismo"
+   },
+   "teste_inversao": "A estrutura baseia-se nas declarações do entrevistado, formato padrão de cobertura de entrevistas.",
+   "atores": [
+    {
+     "nome": "Gilberto Kassab",
+     "campo": "centro"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gilberto Kassab",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 433,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 17,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5bc21caa1f7e",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
+   "titulo": "País terá 953 municípios em alerta para excesso de calor nesta semana",
+   "veiculo": "Agência Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de alertas de saúde pública relacionados a mudanças climáticas e ondas de calor."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 422,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Riscos à saúde pública decorrentes de ondas de calor extremo",
+    "causa": "Crise climática",
+    "vitima": "População vulnerável e trabalhadores expostos ao sol",
+    "culpado": "Mudanças climáticas",
+    "solucao": "Monitoramento, alertas e adoção de medidas preventivas de hidratação e pausas",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto transmite informações de utilidade pública e avisos oficiais sem viés partidário direto.",
+   "atores": [
+    {
+     "nome": "Ministério da Saúde / Alexandre Padilha",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro Alexandre Padilha",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 78,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 78,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4d0e312aaffa",
+   "url": "https://www.seudinheiro.com/2026/economia/crise-entre-eua-e-cuba-chega-ao-ibovespa-entenda-os-impactos-no-seu-bolso-e-onde-investir-davs/",
+   "titulo": "Crise entre EUA e Cuba chega à bolsa brasileira: entenda os impactos no seu bolso e onde investir",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ataque-dos-eua-a-cuba-e-cautela-com-chips-afetam",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda reflexos econômicos e de mercado de tensões geopolíticas envolvendo os EUA e Cuba."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 833,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensão geopolítica entre EUA e Cuba pressiona mercados e economia brasileira.",
+    "causa": "Ataques dos EUA a Cuba e instabilidade internacional.",
+    "vitima": "Investidores e economia brasileira.",
+    "culpado": "Conflito geopolítico.",
+    "solucao": "Cautela, diversificação e monitoramento de riscos.",
+    "motor_moral": "prudência"
+   },
+   "teste_inversao": "O texto apresenta análises técnicas de mercado sobre riscos macroeconômicos de forma neutra em relação a atores políticos partidários, mantendo padrão similar independentemente da orientação ideológica dos analistas.",
+   "atores": [
+    {
+     "nome": "Governo dos EUA",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Mohamad Abou Wadi, sócio-fundador da PIB The New College",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Sidney Lima, analista da Ouro Preto Investimentos",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 39,
+     "ultima": true
+    },
+    {
+     "rotulo": "Cassio Viana de Jesus, CIO da Pilar Capital",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "48d19b936bb3",
+   "url": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-carta-de-lula-sobre-o-ataque-dos-eua-a-cuba/",
+   "titulo": "Leia a íntegra da carta de Lula sobre o ataque dos EUA a Cuba",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de carta oficial do presidente Lula criticando ações militares dos EUA."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 354,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares dos EUA contra Cuba.",
+    "causa": "Unilateralismo das grandes potências.",
+    "vitima": "Povo cubano.",
+    "culpado": "Governo dos Estados Unidos.",
+    "solucao": "Ação do Conselho de Segurança da ONU e multilateralismo.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O veículo publica a íntegra e os trechos principais de uma carta oficial de um chefe de Estado, formato padrão de cobertura documental.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 262,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 262,
+    "direita": 0
+   },
+   "falas": 13,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "35fbc2c2b222",
+   "url": "https://www.bloomberglinea.com.br/internacional/encurralado-por-inflacao-e-ira-trump-busca-inimigo-externo-em-cuba-diz-sergio-vale/",
+   "titulo": "Encurralado por inflação e Irã, Trump busca ‘inimigo externo’ em Cuba, diz Sergio Vale",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Análise de especialista sobre motivações geopolíticas da política externa dos EUA."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 305,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque militar a Cuba como manobra tática de política externa.",
+    "causa": "Pressões internas e internacionais sobre a administração americana.",
+    "vitima": "Cuba e estabilidade internacional.",
+    "culpado": "Governo dos EUA.",
+    "solucao": "Monitoramento das próximas ações do governo americano.",
+    "motor_moral": "prudência"
+   },
+   "teste_inversao": "O texto reproduz a avaliação de um analista econômico e de relações internacionais, mantendo o padrão para artigos de opinião especializada.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Sergio Vale",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 92,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "af054ffef4ea",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-critica-ataques-dos-eua-contra-cuba-e-cobra-conselho-de-seguranca-da-onu.ghtml",
+   "titulo": "Lula critica ataques dos EUA contra Cuba e cobra Conselho de Segurança da ONU",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Cobre a reação do governo brasileiro e a justificativa do governo norte-americano sobre os ataques."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 520,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares dos EUA contra Cuba e reação diplomática do Brasil.",
+    "causa": "Disputa geopolítica e programa militar cubano alegado pelos EUA.",
+    "vitima": "Povo cubano / civis.",
+    "culpado": "Governo dos EUA (na visão do Brasil) / Regime cubano (na visão dos EUA).",
+    "solucao": "Solução diplomática e reforço do multilateralismo.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta as posições oficiais de ambos os lados envolvidos (governo brasileiro e governo dos EUA) com espaço proporcional.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 180,
+     "ultima": false
+    },
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 57,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 180,
+    "direita": 57
+   },
+   "falas": 12,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "78bb866c80f4",
+   "url": "https://c-level.folha.uol.com.br/ia/2026/12/teste-revela-risco-de-vazamento-de-dados-no-assistente-de-saude-de-ia-da-amazon.shtml",
+   "titulo": "Teste revela risco de vazamento de dados no assistente de saúde de IA da Amazon",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata de falhas de segurança cibernética em inteligência artificial corporativa."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 714,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Risco de vazamento de dados em assistentes de saúde baseados em IA.",
+    "causa": "Vulnerabilidades e manipulação de comandos em modelos de inteligência artificial.",
+    "vitima": "Usuários de serviços de saúde.",
+    "culpado": "Falhas de segurança em sistemas de IA.",
+    "solucao": "Correções e atualizações de segurança implementadas pelas empresas.",
+    "motor_moral": "prudência"
+   },
+   "teste_inversao": "O texto relata um teste de segurança cibernética relatando tanto as descobertas da pesquisadora quanto a resposta oficial da empresa acusada, mantendo neutralidade factual.",
+   "atores": [
+    {
+     "nome": "Amazon",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Rein Security",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Netanel Rubin, diretor de tecnologia da Rein",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 27,
+     "ultima": false
+    },
+    {
+     "rotulo": "Amazon",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 32,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "69af011aaff6",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/pm-resgata-familia-e-animal-de-estimacao-ilhados-em-alagamento-em-sp/",
+   "titulo": "PM resgata família e animal de estimação ilhados em alagamento em SP",
+   "veiculo": "CNN Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata resgates e ocorrências decorrentes de fortes chuvas e alagamentos em São Paulo, sem debate partidário ou ideológico direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 63,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 652,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Fortes chuvas causam alagamentos, mortes e transtornos em São Paulo.",
+    "causa": "Condições climáticas severas e temporais.",
+    "vitima": "Moradores ilhados e afetados pelas enchentes.",
+    "culpado": "Nenhum atribuído.",
+    "solucao": "Atuação de resgate da Polícia Militar e emissão de alertas pela Defesa Civil.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto é estritamente factual e descritivo sobre um desastre natural, sem viés político perceptível.",
+   "atores": [
+    {
+     "nome": "Polícia Militar de São Paulo",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Defesa Civil estadual",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "nota da PM",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Defesa Civil estadual",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6ed9eeb37cc3",
+   "url": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
+   "titulo": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "costumes",
+     "geral"
+    ],
+    "justificativa": "Divulga diretrizes e alertas do Ministério da Saúde sobre ondas de calor extremo, envolvendo políticas públicas de prevenção."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 948,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ondas de calor extremo afetam a saúde pública e vulneráveis.",
+    "causa": "Mudanças climáticas e aumento das temperaturas.",
+    "vitima": "População vulnerável, especialmente idosos e crianças.",
+    "culpado": "Nenhum atribuído.",
+    "solucao": "Orientações de hidratação e cuidados preventivos do Ministério da Saúde.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto reproduz avisos oficiais de saúde pública de forma informativa e utilitária.",
+   "atores": [
+    {
+     "nome": "Alexandre Padilha",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Ministério da Saúde",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Alexandre Padilha, ministro da Saúde",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 82,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 82,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "dc0843049daf",
+   "url": "https://www.moneytimes.com.br/procuradores-espreitam-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027-fets/",
+   "titulo": "Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-29",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Aborda balanço de operações do Ministério Público Federal contra o crime organizado e metas para 2027."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 764,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ação de organizações criminosas e lavagem de dinheiro.",
+    "causa": "Atuação de redes ilícitas nacionais e internacionais.",
+    "vitima": "Sociedade e cofres públicos.",
+    "culpado": "Crime organizado.",
+    "solucao": "Investigações coordenadas, bloqueios de bens e asfixia financeira pelos Gaecos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria relata dados institucionais de órgãos de controle e investigação sem juízos de valor político partidário.",
+   "atores": [
+    {
+     "nome": "Ministério Público Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "José Adonis Callou de Araújo Sá",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "José Adonis Callou de Araújo Sá",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": true
+    },
+    {
+     "rotulo": "MPF / Procuradoria",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5ee4df6b4182",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+   "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Relata previsões do boletim Focus do Banco Central sobre inflação, PIB e juros."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 609,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Inflação acima da meta e baixo crescimento econômico projetados para o país.",
+    "causa": "Conjuntura econômica e política de juros.",
+    "vitima": "Economia nacional e consumidores.",
+    "culpado": "Nenhum atribuído.",
+    "solucao": "Controle da inflação via taxa Selic pelo Banco Central.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto apresenta projeções técnicas de mercado e dados oficiais do Banco Central de forma neutra.",
+   "atores": [
+    {
+     "nome": "Banco Central / Copom",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Mercado financeiro",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "boletim Focus",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4861bee33139",
+   "url": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg/",
+   "titulo": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata da reação oficial do governo brasileiro (presidente Lula e Itamaraty) a um ataque militar dos EUA a Cuba."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 56,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 699,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque militar dos EUA contra Cuba e crise no Conselho de Segurança da ONU.",
+    "causa": "Ações unilaterais de grandes potências e bloqueios econômicos.",
+    "vitima": "Povo cubano.",
+    "culpado": "Governo dos Estados Unidos.",
+    "solucao": "Reunião de emergência da ONU e defesa do multilateralismo.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata as notas oficiais emitidas pelo governo brasileiro e por seu representante na ONU, dando amplo espaço às declarações do presidente Lula.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Itamaraty / Sérgio França Danese",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 175,
+     "ultima": false
+    },
+    {
+     "rotulo": "Sérgio França Danese",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 53,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 175,
+    "direita": 0
+   },
+   "falas": 14,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "98fabe8e8bff",
+   "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/",
+   "titulo": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-atacam-instalacoes-militares-em-havana-e-ger",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Ataque militar dos EUA a Cuba e declarações do secretário de Estado sobre ameaça à segurança nacional; disputa geopolítica entre potências."
+   },
+   "estado": "ok",
+   "T": 11,
+   "rotulo": "Leve à direita",
+   "confianca": "baixa",
+   "motivos_confianca": [
+    "2 critérios concordantes em 1 famílias"
+   ],
+   "resumo": "Leve à direita (confiança baixa). Principais sinais: fontes e espaço (E1) e título, lead e 'mas' (E2).",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 451,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 10.85,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 6.27,
+    "HIERARQUIA": 4.58
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Cuba possui armas que ameaçam a segurança nacional dos EUA",
+    "causa": "Programa ofensivo de drones e mísseis desenvolvido por Cuba",
+    "vitima": "Estados Unidos",
+    "culpado": "Governo cubano",
+    "solucao": "Ataque militar preventivo dos EUA",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se Cuba tivesse atacado os EUA e Rubio fosse cubano, o texto daria mais espaço à resposta americana? Provavelmente sim, mas o padrão de dar mais espaço ao agressor e minimizar a resposta do agredido se manteria. O que mudaria: o título destacaria a fala de Díaz-Canel e a resposta de Rubio seria resumida.",
+   "atores": [
+    {
+     "nome": "EUA (governo Trump)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Cuba (governo Díaz-Canel)",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Marco Rubio",
+     "campo": "direita"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o secretário de Estado dos Estados Unidos, Marco Rubio (Partido Republicano)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 70,
+     "ultima": true
+    },
+    {
+     "rotulo": "o presidente Donald Trump (Partido Republicano)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "O presidente de Cuba, Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 70
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "O governo cubano informou que uma pessoa ficou ferida e que houve danos a uma instalação ligada às Forças Armadas",
+     "paragrafo": "P17",
+     "direcao": "direita",
+     "contribuicao": 6.27,
+     "explicacao": "A versão americana (Rubio, Trump) ocupa a maior parte do texto, com várias falas diretas; a resposta de Cuba é resumida em uma única frase no final, sem fala direta.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "geral",
+     "favorece": "EUA (governo Trump)",
+     "desfavorece": "Cuba (governo Díaz-Canel)",
+     "ressalva": "A notícia é sobre a declaração de Rubio, então o foco pode ser justificado; mas a resposta cubana é minimizada."
+    },
+    {
+     "id": "E2",
+     "criterio": "HIERARQUIA",
+     "citacao": "Rubio diz ser \"intolerável\" Cuba ter armas que ameacem os EUA",
+     "paragrafo": "P0",
+     "direcao": "direita",
+     "contribuicao": 4.58,
+     "explicacao": "Título e linha fina destacam a fala de Rubio; a negação de Cuba e a ausência de provas ficam enterradas no final do texto.",
+     "intensidade": 2,
+     "certeza": 0.7,
+     "eixo": "geral",
+     "favorece": "EUA (governo Trump)",
+     "desfavorece": "Cuba (governo Díaz-Canel)",
+     "ressalva": "O título reflete o fato principal do dia (declaração de Rubio), não necessariamente um viés."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "2a23df9bf351",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/28/bolsas-de-ny-caem-apos-ataque-dos-eua-a-cuba-e-preocupacoes-com-restricoes-a-chips.ghtml",
+   "titulo": "Bolsas de NY caem após ataque dos EUA a Cuba e preocupações com restrições a chips",
+   "veiculo": "Valor Econômico",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "ataque-dos-eua-a-cuba-e-cautela-com-chips-afetam",
+   "origem": "materia",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Queda das bolsas de NY ligada a ataque dos EUA a Cuba e restrições a chips para a China; envolve geopolítica e política econômica, mas sem disputa ideológica explícita."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 242 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 242,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Bolsas de NY caem por incertezas geopolíticas",
+    "causa": "Ataque dos EUA a Cuba e restrições a chips para a China",
+    "vitima": "Investidores",
+    "culpado": "Incertezas geopolíticas",
+    "solucao": "Nenhuma apresentada",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Se a queda fosse causada por um ataque de Cuba aos EUA, o texto seria similar, pois o foco é o impacto no mercado. O que mudaria: a menção a Cuba seria substituída por menção aos EUA como agressor.",
+   "atores": [
+    {
+     "nome": "EUA (governo Trump)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Cuba",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "China",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ryan Detrick, estrategista-chefe de mercado da Carson Group",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Segundo a Reuters",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "No fechamento, o índice Dow Jones caiu 0,11%, aos 50.482,18 pontos",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Números de fechamento com fonte (bolsas), base (índices) e período (nesta segunda-feira) são apresentados de forma contextualizada.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fa32a7992e2f",
+   "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml",
+   "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Decisão do STF sobre visita de pastor a ex-presidente condenado; disputa interna na direita e papel do Judiciário."
+   },
+   "estado": "ok",
+   "T": -2,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 663,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -1.96,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": -1.96
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Disputa na direita sobre visita de Malafaia a Bolsonaro",
+    "causa": "Críticas de Malafaia aos filhos de Bolsonaro",
+    "vitima": "Malafaia e Bolsonaro (ambos constrangidos)",
+    "culpado": "Nenhum claramente; a decisão de Moraes é o gatilho",
+    "solucao": "Decisão judicial que veta a visita",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se a decisão fosse de um ministro de esquerda vetando visita de um pastor de esquerda a um ex-presidente de esquerda, o texto provavelmente usaria 'ala mais radical da esquerda'? Talvez. O que mudaria: o rótulo 'radical' seria aplicado ao outro campo, mas a estrutura de dar espaço ao reclamante se manteria.",
+   "atores": [
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Silas Malafaia",
+     "campo": "direita"
+    },
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Carlos Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Nikolas Ferreira",
+     "campo": "direita"
+    },
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Michelle Bolsonaro",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 7,
+     "ultima": false
+    },
+    {
+     "rotulo": "Malafaia",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 79,
+     "ultima": false
+    },
+    {
+     "rotulo": "Carlos fez uma publicação no X",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": true
+    },
+    {
+     "rotulo": "a defesa do ex-presidente",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Nikolas Ferreira (PL-MG)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Flávio Bolsonaro (PL-RJ)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michelle [Bolsonaro]",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "o padre Paulo Marcelo Jordão",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 96
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "A família de Bolsonaro e aliados da ala mais radical do bolsonarismo criticaram a atuação do deputado federal",
+     "paragrafo": "P9",
+     "direcao": "esquerda",
+     "contribuicao": -1.96,
+     "explicacao": "O rótulo 'ala mais radical do bolsonarismo' é usado na voz da redação para descrever críticos de Nikolas, carregando conotação negativa que desfavorece o campo da direita.",
+     "intensidade": 1,
+     "certeza": 0.6,
+     "eixo": "geral",
+     "desfavorece": "Jair Bolsonaro",
+     "ressalva": "O termo pode ser descritivo, já que o texto fala de uma disputa interna; não há comparação com um rótulo equivalente para outro campo."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "79b554955d52",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-dizem-especialistas-sobre-a-suposta-ameaca-de-drones-de-cuba-aos-eua-e-qual-e-a-capacidade-militar-da-ilha.ghtml",
+   "titulo": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Reportagem sobre ataque dos EUA a Cuba e capacidade militar cubana; envolve geopolítica e disputa de narrativas entre Washington e Havana."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1251,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Suposta ameaça de drones de Cuba aos EUA",
+    "causa": "Programa de armas cubano, segundo Washington",
+    "vitima": "EUA (segundo Washington); Cuba (segundo Havana)",
+    "culpado": "Cuba (segundo Washington); EUA (segundo Havana)",
+    "solucao": "Verificação independente das acusações",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se Cuba tivesse atacado os EUA e Washington negasse, o texto provavelmente daria espaço a especialistas questionando a capacidade cubana? A estrutura de ouvir múltiplos especialistas e declarar incerteza se manteria. O que mudaria: os papéis de agressor e agredido seriam trocados.",
+   "atores": [
+    {
+     "nome": "EUA (governo Trump)",
+     "campo": "direita"
+    },
+    {
+     "nome": "Cuba (governo Díaz-Canel)",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Especialistas (Pedreira, Peters, Pettyjohn, Joshi, Isacson, Mulroy)",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o presidente Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    },
+    {
+     "rotulo": "O governo do presidente cubano Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "o ministro das Relações Exteriores cubano, Bruno Rodríguez",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "o professor de ciência política Daniel Pedreira, da Florida International University (FIU)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 91,
+     "ultima": true
+    },
+    {
+     "rotulo": "Bob Peters, diretor do Centro Scowcroft do Atlantic Council",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": false
+    },
+    {
+     "rotulo": "Stacie Pettyjohn, diretora do programa de Defesa do Center for a New American Security…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 1,
+     "ultima": false
+    },
+    {
+     "rotulo": "Shashank Joshi, chefe do escritório de Washington da The Economist",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 36,
+     "ultima": false
+    },
+    {
+     "rotulo": "Adam Isacson, especialista em segurança do Escritório de Assuntos Latino-Americanos de…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mick Mulroy, ex-funcionário da CIA e do Pentágono durante o primeiro governo Trump",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 14,
+     "ultima": false
+    },
+    {
+     "rotulo": "O veículo de mídia americano Axios",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "um relatório do Departamento de Estado dos EUA",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 2
+   },
+   "falas": 14,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "a ilha havia adquirido mais de 300 drones militares da Rússia e do Irã desde 2023",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número com fonte (Axios, informações confidenciais) e período (desde 2023) é contextualizado, sem inflar ou encolher o fato.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "geral"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Por enquanto, não foi possível verificar de forma independente o grau de envolvimento desses países no suposto programa de drones cubano",
+     "paragrafo": "P23",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto ouve especialistas de diferentes instituições e declara explicitamente a falta de verificação independente, equilibrando as versões de Washington e Havana.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "fad9a6b99a9a",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bitcoin-caiu-cerca-de-55-em-relacao-ao-pico-registrado-em-2026/",
+   "titulo": "Bitcoin caiu cerca de 55% em relação ao pico registrado em 2026",
+   "veiculo": "CNN Brasil",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-28",
+   "analisado_em": "2026-12-29",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria sobre desempenho do bitcoin em 2026; sem dimensão político-ideológica, apenas mercado financeiro."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 614,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Queda de 55% do bitcoin em 2026",
+    "causa": "Juros altos nos EUA, concorrência da IA e ataque hacker à Binance",
+    "vitima": "Investidores de criptomoedas",
+    "culpado": "Fatores de mercado e insegurança",
+    "solucao": "Reembolso prometido pela Binance",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois não há disputa político-ideológica; o texto seria igual se o ativo fosse outro.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-29T10:41:16+00:00",
+   "provedor": "gemini_lite → sensenova",
+   "modelo": "gemini-flash-lite-latest + sensenova-6.8-flash-lite",
+   "candidatos": 120,
+   "textos_curtos": 28,
+   "falhas": 0,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 98340,
+    "saida": 54577
+   },
+   "analises": [
+    "fec739f877a5",
+    "cce41449da36",
+    "9ce82ca7dbe5",
+    "534977a5fdad",
+    "8d9ad072dbbe",
+    "03950763461a",
+    "d2bd9c520279",
+    "4d4f5f1ccf3f",
+    "4313177222c1",
+    "27ef667b8117",
+    "027c963f7dd4",
+    "bb9a799aa6b8",
+    "14bd70554c3b",
+    "bb79cbe7a657",
+    "67e46d8bd9f8",
+    "609fecfc22fa",
+    "fad65d19d45d",
+    "d22350f671b1",
+    "219213b52d88",
+    "a8a30cecc083",
+    "76fbd069c0f8",
+    "a04b4b6622aa",
+    "34f82c33a02f",
+    "708a148ac2de",
+    "3dc8f79590d7",
+    "65bda0350c31",
+    "4964fba12d09",
+    "693ccf3bb083",
+    "6a9ee521934d",
+    "45d768b92f6a",
+    "223be227d4f7",
+    "1990b7a95735",
+    "5e3473567092",
+    "5c975762dd12",
+    "a7e2b17b12a4",
+    "b235b7da7953",
+    "fd9f0f03124a",
+    "ef31952f0b24",
+    "035435345f30",
+    "84a5046e0203",
+    "66dd2f8e7ce2",
+    "c81297f70ff5",
+    "f6ebe306c0fe",
+    "9eaa21606cbd",
+    "5bc21caa1f7e",
+    "4d0e312aaffa",
+    "48d19b936bb3",
+    "35fbc2c2b222",
+    "af054ffef4ea",
+    "78bb866c80f4",
+    "69af011aaff6",
+    "6ed9eeb37cc3",
+    "dc0843049daf",
+    "5ee4df6b4182",
+    "4861bee33139",
+    "98fabe8e8bff",
+    "2a23df9bf351",
+    "fa32a7992e2f",
+    "79b554955d52",
+    "fad9a6b99a9a"
+   ]
+  }
+ ]
+}
