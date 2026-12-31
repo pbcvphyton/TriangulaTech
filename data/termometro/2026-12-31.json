@@ -1,0 +1,6038 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2026-12-31",
+ "analises": [
+  {
+   "id": "2730783d3430",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml",
+   "titulo": "Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-fecha-esplanada-com-recorde-de-41-ministeri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Analisa a substituição ministerial no Ministério do Meio Ambiente do governo Lula, confrontando a postura pragmática de Jorge Viana com o perfil preservacionista de Marina Silva diante de projetos como a exploração de petróleo na Margem…"
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 77,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 767,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Tensão entre preservação ambiental rígida e demandas políticas e econômicas por desenvolvimento de projetos energéticos.",
+    "causa": "Falta de trânsito político e rigidez técnica de Marina Silva frente à bancada do agronegócio e ao Congresso.",
+    "vitima": "Artistas, ambientalistas e eleitores de Lula contrários à mudança no Ministério.",
+    "culpado": "nenhum",
+    "solucao": "Nomeação de Jorge Viana, visto como conciliador e pragmático para destravar licenças e negociar com o Legislativo.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o texto fosse construído sob ótica preservacionista, o foco estaria nos riscos de enfraquecimento do combate ao desmatamento com a saída de Marina, e a postura de Viana seria rotulada como condescendente ou entreguista, em vez de 'pragmática' e 'aberta ao diálogo'.",
+   "atores": [
+    {
+     "nome": "Jorge Viana",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Marina Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Amcham Brasil",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Tribunal Regional Federal da 1ª Região (TRF-1)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E3",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "enfrentando a desaprovação ao seu nome de ambientalistas e de parcela expressiva de eleitores de Lula",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Registra na linha fina a rejeição sofrida por Viana na base governista e na militância socioambiental.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "costumes",
+     "favorece": "Marina Silva",
+     "desfavorece": "Jorge Viana"
+    }
+   ],
+   "descartadas": 2
+  },
+  {
+   "id": "4d82819459d4",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+   "titulo": "Trump avalia retomar ataques de grande escala contra Irã",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-avalia-novos-ataques-militares-contra-o-ir",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de deliberações de segurança nacional do governo dos EUA sob Donald Trump sobre possíveis bombardeios contra o Irã."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1288,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -3.14,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -3.14,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impasses diplomáticos e conflitos contínuos no Estreito de Hormuz entre EUA e Irã.",
+    "causa": "Falta de diálogo de Teerã e ciclo de sanções e ataques militares defensivos/retaliatórios.",
+    "vitima": "Consumidores expostos à inflação de energia e tripulações de navios comerciais.",
+    "culpado": "Governo do Irã por ações no estreito e estratégia agressiva de Trump sem horizonte de saída claro.",
+    "solucao": "Decisão entre retomar bombardeios pesados ou negociar canais diplomáticos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta equilíbrio factual ao cobrir deliberações de segurança nacional, reportando tanto as intenções de ataque quanto as cautelas e divisões internas no governo americano.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "J.D. Vance e Scott Bessent",
+     "campo": "direita"
+    },
+    {
+     "nome": "Dana Stroul",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridades americanas e de Israel",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Dana Stroul, principal responsável pela política do Pentágono para o Oriente Médio durante…",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": false
+    },
+    {
+     "rotulo": "Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 51,
+    "direita": 25
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Trump se prendeu —e prendeu a região e a economia global— em uma crise autocriada",
+     "paragrafo": "P24",
+     "direcao": "esquerda",
+     "contribuicao": -3.14,
+     "explicacao": "Cita crítica direta de especialista associada ao Partido Democrata criticando a estratégia da administração Trump.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "Dana Stroul",
+     "desfavorece": "Donald Trump",
+     "ressalva": "Contrapõe a postura belicosa do governo americano exposta nas declarações de Trump no próprio texto."
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Segundo pessoas familiarizadas com o debate, os assessores de Trump estão divididos quanto à utilidade de retomar grandes operações de combate",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Expõe as divergências e ponderações pragmáticas internas à própria Casa Branca sem endossar visão monolítica.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f6453dcfb3b7",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+   "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-sanciona-lei-que-proibe-venda-de-carros-ch",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a sanção presidencial nos EUA proibindo a comercialização de veículos fabricados na China com base em protecionismo e segurança nacional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 739,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Entrada massiva de carros elétricos chineses nos Estados Unidos ameaçando empregos e segurança de dados.",
+    "causa": "Subsídios e competitividade tecnológica e de preços dos veículos chineses.",
+    "vitima": "Trabalhadores e indústria automobilística americana.",
+    "culpado": "Competição predatória das montadoras chinesas.",
+    "solucao": "Proibição legal de venda de automóveis chineses até 2042.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria é balanceada ao demonstrar o suporte bipartidário nos EUA e incluir tanto os argumentos protecionistas da indústria quanto as críticas sobre acesso a veículos baratos e a reação da China.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo e montadoras da China",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Bernie Moreno e Elissa Slotkin",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "senador republicano Bernie Moreno, um dos autores do projeto de lei",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": false
+    },
+    {
+     "rotulo": "senadora democrata Elissa Slotkin, coautora do projeto de lei",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": false
+    },
+    {
+     "rotulo": "Aliança para a Inovação Automotiva",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 41,
+     "ultima": false
+    },
+    {
+     "rotulo": "Vanessa Miller, líder da equipe nacional especializada no setor automotivo do escritório…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 71,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 24,
+    "direita": 15
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Críticos afirmam que a legislação impedirá a entrada de veículos elétricos baratos e de alta qualidade em um momento em que empresas americanas estão descontinuando modelos elétricos.",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem inclui o argumento de críticos que ressaltam os prejuízos aos consumidores americanos de carros elétricos acessíveis.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Governo e montadoras da China",
+     "desfavorece": "Donald Trump"
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "A medida provocou fortes objeções da China, que considera as exportações de automóveis um pilar fundamental para o crescimento econômico",
+     "paragrafo": "P9",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Relata a oposição formal de Pequim e o impacto negativo sobre a economia chinesa.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e5749fcbf130",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+   "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "lei-antidesmatamento-da-uniao-europeia-entra-em",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Noticia o início da vigência de regras antidesmatamento da União Europeia e seu impacto nas exportações do agronegócio brasileiro."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 555,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Novas restrições europeias exigindo comprovação de ausência de desmatamento para produtos agropecuários.",
+    "causa": "Regulamentação climática e de preservação da biodiversidade aprovada na UE.",
+    "vitima": "Exportadores agropecuários brasileiros e biomas não integralmente cobertos como o Cerrado.",
+    "culpado": "nenhum",
+    "solucao": "Criação de ferramentas e documentos oficiais de certificação pelo governo brasileiro para garantir a conformidade.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta equilíbrio institucional clássico de agência pública, ouvindo produtores (CNA), dados de pesquisa pública (Ipea), ambientalistas (WWF) e as medidas do governo executivo (Mapa).",
+   "atores": [
+    {
+     "nome": "União Europeia",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Confederação Nacional de Agricultura (CNA)",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "WWF Brasil",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Governo Federal (Mapa/Ipea)",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "bloco europeu",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 24,
+     "ultima": false
+    },
+    {
+     "rotulo": "Confederação Nacional de Agricultura (CNA) do Brasil",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 2,
+     "ultima": false
+    },
+    {
+     "rotulo": "Instituto de Pesquisa Econômica Aplicada (Ipea)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": false
+    },
+    {
+     "rotulo": "WWF Brasil",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "nota do Mapa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 34,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 17,
+    "direita": 2
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como \"unilaterais\" e \"protecionistas\"",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta as críticas do setor produtivo às medidas europeias.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Confederação Nacional de Agricultura (CNA)",
+     "desfavorece": "União Europeia"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Por outro lado, organizações ambientalistas apoiam a legislação, apesar de criticarem o fato de o Cerrado ficar parcialmente de fora",
+     "paragrafo": "P11",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Oferece o contraponto dos movimentos ambientalistas em favor da legislação europeia.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "geral",
+     "favorece": "WWF Brasil"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "52fb39464904",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/30/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro.ghtml",
+   "titulo": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "inmet-emite-alerta-de-grande-perigo-para-calor-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto de prestação de serviço sobre alertas meteorológicos do Inmet e da Defesa Civil acerca de onda de calor e tempestades."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 285,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Ocorrência de onda de calor extrema e risco de tempestades com granizo e vento.",
+    "causa": "Condições atmosféricas e áreas de instabilidade no Oceano Atlântico.",
+    "vitima": "População das cidades atingidas.",
+    "culpado": "nenhum",
+    "solucao": "Avisos meteorológicos preventivos à população emitidos pela Defesa Civil e Inmet.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Por ser matéria puramente meteorológica e de serviço, não há viés político-ideológico.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a7f26c3f6516",
+   "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/30/cade-recomenda-negociacao-centralizada-por-um-agente-nos-direitos-de-transmissao-do-brasileirao.ghtml",
+   "titulo": "Cade recomenda negociação centralizada por um agente nos direitos de transmissão do Brasileirão",
+   "veiculo": "ge",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Notícia sobre manifestação da superintendência-geral do Cade a respeito de regras concorrenciais para direitos de transmissão do Brasileirão."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 330,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Fragmentação na venda de direitos de transmissão e riscos à concorrência no futebol brasileiro.",
+    "causa": "Existência de múltiplos blocos comerciais e vínculos entre agentes de venda e compradores de direitos.",
+    "vitima": "Eficiência do mercado e equilíbrio concorrencial na transmissão esportiva.",
+    "culpado": "Estrutura comercial fragmentada e ausência de mecanismos claros de governança.",
+    "solucao": "Centralização da negociação por um agente único a partir de 2030 e aprimoramento de governança.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto é um relato factual e técnico sobre decisão concorrencial; se os agentes ou blocos fossem invertidos, o texto manteria a mesma estrutura expositiva.",
+   "atores": [
+    {
+     "nome": "Cade",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Libra e FFU",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "superintendência-geral do Cade",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "O Conselho Administrativo de Defesa Econômica (Cade) aprovou com restrições a formação da Libra e do Futebol Forte União (FFU)",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Relata com neutralidade a manifestação técnica do órgão regulador sem tomar partido entre os blocos comerciais.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "dd5d04852552",
+   "url": "https://www.bloomberglinea.com.br/negocios/shoppings-vendem-acima-do-esperado-no-natal-mas-ticket-medio-encolhe-em-termos-reais/",
+   "titulo": "Shoppings vendem acima do esperado no Natal, mas ticket médio encolhe em termos reais",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Dados conjunturais do comércio varejista de shoppings no período de Natal comparados à inflação oficial."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 222 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 222,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Encolhimento em termos reais do gasto médio por compra nos shoppings no Natal.",
+    "causa": "Inflação acumulada superior ao aumento nominal dos gastos e contenção do orçamento familiar.",
+    "vitima": "Famílias com poder de compra corroído e o varejo de shopping centers.",
+    "culpado": "Pressão inflacionária acumulada no período de 12 meses.",
+    "solucao": "Não apresentada pelo texto.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A análise é baseada em indicadores estatísticos do varejo e inflação; o tom descritivo independe de coloração política de governos ou atores.",
+   "atores": [
+    {
+     "nome": "Abrasce",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Consumidores",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Abrasce, associação que representa os shoppings",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "faturaram R$ 6,83 bilhões entre 18 e 24 de dezembro, acima do mínimo projetado pela Abrasce, mas o gasto médio de R$ 222,02 por compra subiu 0,5%",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta métricas econômicas com base temporal definida, fontes nomeadas e cálculo inflacionário comparativo.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "cd5717c7df61",
+   "url": "https://www.poder360.com.br/poder-internacional/onu-comeca-2027-sem-escolher-seu-secretario-geral/",
+   "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Disputa geopolítica e institucional em torno da sucessão do cargo de secretário-geral da Organização das Nações Unidas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 716,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": 0.0,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impasse diplomático para eleger o novo secretário-geral da ONU, resultando em liderança interina.",
+    "causa": "Divergências geopolíticas e vetos cruzados entre membros permanentes do Conselho de Segurança.",
+    "vitima": "A governança e a eficácia institucional da ONU na resolução de conflitos internacionais.",
+    "culpado": "Falta de consenso e divisões estratégicas entre as grandes potências mundiais.",
+    "solucao": "Nomeação de secretária-geral interina e continuidade das rodadas de negociação em 2027.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto equilibra o panorama de vetos e apoios de todos os lados geopolíticos em disputa; manteria o mesmo formato neutro se invertidas as posições das potências.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Lana Nasseibeh",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Rebeca Grynspan",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Congressistas democratas dos EUA",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Donald Trump (Republicano)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "A crítica de Trump foi feita na instalação do Conselho da Paz. Os integrantes são presidentes de países aliados dos EUA. Os EUA devem aproximadamente US$ 4 bilhões",
+     "paragrafo": "P10",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Contextualiza o ataque retórico de Trump à ONU reportando a dívida financeira pendente do próprio governo norte-americano com o órgão.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Donald Trump",
+     "ressalva": "Trata-se de contexto financeiro objetivo diretamente relevante para a relação entre o país e a instituição."
+    },
+    {
+     "id": "E2",
+     "criterio": "HIERARQUIA",
+     "citacao": "A candidata mais forte é a diplomata Lana Nasseibeh, dos Emirados Árabes Unidos. Teve apoio de 8 países e indicação de veto do Reino Unido.",
+     "paragrafo": "P16",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Expõe equilibradamente os apoios e os vetos enfrentados pela principal candidata sem emitir juízo de valor.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "47b9a6fbf722",
+   "url": "https://www.seudinheiro.com/2026/empresas/proventos-no-caminho-da-opa-santander-recalibra-troca-de-acoes-da-operacao-brasileira/",
+   "titulo": "Proventos no caminho da OPA: Santander recalibra troca de ações da operação brasileira",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Matéria estritamente de finanças e mercado acionário sobre ajustes técnicos na oferta pública de ações do Santander Brasil."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 544,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "não se aplica",
+    "causa": "não se aplica",
+    "vitima": "não se aplica",
+    "culpado": "não se aplica",
+    "solucao": "não se aplica",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto factual de serviço financeiro sem repercussão política ou ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "496aa4c508e2",
+   "url": "https://neofeed.com.br/negocios/cinco-big-techs-contra-o-resto-de-wall-street-na-corrida-dos-investimentos/",
+   "titulo": "Cinco big techs contra o resto de Wall Street na corrida dos investimentos",
+   "veiculo": "NeoFeed",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Análise sobre a concentração de investimentos corporativos em IA por big techs e o impacto no mercado financeiro americano."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 394,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Concentração excessiva de investimentos em IA por poucas empresas e risco de infraestrutura ociosa.",
+    "causa": "Disputa agressiva no setor de IA que exige aportes trilionários em chips e centros de processamento.",
+    "vitima": "Estabilidade dos índices acionários e da economia americana dependente desses fluxos.",
+    "culpado": "Ritmo acelerado de dispêndios de capital e endividamento por parte das big techs.",
+    "solucao": "Não especificada, apontando cautela diante de possível descompasso com a demanda real.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A análise examina dinâmicas de capital de risco e infraestrutura corporativa sem viés partidário ou ideológico.",
+   "atores": [
+    {
+     "nome": "Big techs",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Mercado financeiro e analistas de Wall Street",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "plataforma de dados financeiros Visible Alpha",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "analistas do J.P. Morgan",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Amazon, Alphabet, Meta, Microsoft e Oracle devem desembolsar, juntas, US$ 1,2 trilhão no próximo ano, segundo estimativas da plataforma de dados financeiros Visible Alpha",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta projeções financeiras acompanhadas de atribuição direta a plataformas de dados e instituições especializadas.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Diante desse cenário, a suspeita em Wall Street de que as gigantes de tecnologia estão construindo uma infraestrutura superior à demanda é mais e mais plausível.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Contrapõe a euforia dos investimentos aos alertas do mercado sobre riscos de sobrecapacidade técnica.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "desfavorece": "Big techs",
+     "ressalva": "Expressa análise de risco corrente e habitual na cobertura econômica especializada."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c2e681d634a0",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042/",
+   "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até 2042",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-sanciona-lei-que-proibe-venda-de-carros-ch",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "A reportagem aborda a sanção de lei bipartidária nos Estados Unidos proibindo veículos chineses até 2042 por razões de segurança e proteção econômica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 718,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ameaça de entrada massiva de veículos chineses no mercado americano e riscos associados à coleta de dados e perda de empregos.",
+    "causa": "Competitividade de preços das montadoras chinesas e política industrial agressiva de Pequim.",
+    "vitima": "Indústria automotiva e trabalhadores dos Estados Unidos.",
+    "culpado": "Expansão industrial e comercial de veículos fabricados na China.",
+    "solucao": "Proibição legal da entrada e comercialização de carros e ônibus chineses até 2042.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se a medida tivesse sido tomada por um governo abertamente de esquerda sob alegação de defesa da soberania nacional, a estrutura descritiva do embate geopolítico e comercial se manteria equivalente.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo e montadoras da China",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Legisladores do Congresso dos EUA",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Bernie Moreno",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "Elissa Slotkin",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": false
+    },
+    {
+     "rotulo": "Alliance for Automotive Innovation",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 44,
+     "ultima": false
+    },
+    {
+     "rotulo": "Vanessa Miller",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 73,
+     "ultima": true
+    },
+    {
+     "rotulo": "autoridade da Casa Branca",
+     "campo": "direita",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 23,
+    "direita": 61
+   },
+   "falas": 6,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Críticos da medida apontam que ela impedirá a entrada de veículos elétricos de baixo custo e alta qualidade",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contrapõe o argumento protecionista das montadoras americanas ao citar os impactos negativos para a transição energética e o consumidor.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "1c04e011a46d",
+   "url": "https://www.moneytimes.com.br/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida/",
+   "titulo": "CMN reduz juros para parte do Minha Casa, Minha Vida; confira a faixa contemplada",
+   "veiculo": "Money Times",
+   "editoria": "Imobiliário",
+   "secao": "imobiliario",
+   "materia": "cmn-reduz-juros-do-minha-casa-minha-vida-para-fa",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre decisões regulatórias de taxas de juros no programa habitacional Minha Casa, Minha Vida pelo Conselho Monetário Nacional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 266 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 266,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de equalização das taxas de juros do Fundo Social às condições do FGTS no programa Minha Casa, Minha Vida.",
+    "causa": "Decisão prévia do Conselho Curador do FGTS que alterou taxas para a Faixa 3.",
+    "vitima": "Famílias de renda intermediária que pagavam juros maiores.",
+    "culpado": "nenhum",
+    "solucao": "Redução da taxa nominal de juros para famílias com renda de R$ 5.000,01 a R$ 7.600,00.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Por ser uma cobertura puramente factual e técnica de decisão regulatória governamental, a redação não sofreria alterações com a troca de governantes.",
+   "atores": [
+    {
+     "nome": "Conselho Monetário Nacional / Governo Federal",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Fazenda",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 34,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 34,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "a taxa nominal para esse grupo passa de 8,16% para 7,50% ao ano para não cotistas do FGTS e de 7,66% para 7,00% ao ano para cotistas.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação precisa e contextualizada de números oficiais e faixas de renda afetadas pela resolução.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "886fa738ff00",
+   "url": "https://www.infomoney.com.br/consumo/ganhar-na-mega-da-virada-e-ficar-pobre-para-especialistas-e-possivel/",
+   "titulo": "Sorte grande, risco maior: como R$ 1 bilhão da Mega da Virada pode “virar pó”",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto de serviço financeiro e finanças pessoais focado em orientações sobre como administrar o prêmio da loteria."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 767,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Risco de dilapidação patrimonial de grandes prêmios de loteria por descontrole ou maus investimentos.",
+    "causa": "Falta de planejamento financeiro, descontrole nos gastos e investimentos de alto risco.",
+    "vitima": "Ganhadores de grandes fortunas.",
+    "culpado": "Desinformação e ausência de método na gestão do dinheiro.",
+    "solucao": "Planejamento financeiro, governança pessoal e investimentos conservadores em renda fixa.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto focado estritamente em finanças pessoais e sem viés político; inversão não se aplica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 17,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "0267131b714e",
+   "url": "https://www.suno.com.br/noticias/ccme11-dividendo-extraordinario-venda-insper/",
+   "titulo": "CCME11 anuncia dividendo extraordinário após venda; veja valor",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia de finanças sobre fato relevante divulgado por fundo de investimento imobiliário na B3."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 359,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Distribuição de resultados obtidos após operação de venda de imóvel de fundo imobiliário.",
+    "causa": "Alienação de ativo imobiliário corporativo com geração de ganho de capital.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Pagamento de dividendo extraordinário por cota e reinvestimento em certificados de recebíveis.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Matéria factual de mercado financeiro, sem dimensão político-partidária.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "17aa7ac66d79",
+   "url": "https://oeco.org.br/noticias/marina-silva-rebate-lula-e-diz-que-nao-esta-cansada-da-luta-ambiental/",
+   "titulo": "Marina Silva rebate Lula e diz que não está cansada da luta ambiental",
+   "veiculo": "((o))eco",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "jorge-viana-assume-meio-ambiente-e-marina-contes",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata da saída de Marina Silva do Ministério do Meio Ambiente e de declarações públicas de atrito com o presidente Lula."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1134,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Justificativa apresentada para a demissão de Marina Silva sugerindo cansaço e desgaste pessoal.",
+    "causa": "Declaração de Lula em transmissão ao vivo sobre o cansaço da ministra frente à pressão no cargo.",
+    "vitima": "A continuidade e fortalecimento das políticas socioambientais sob Marina Silva.",
+    "culpado": "O presidente ao alegar desgaste pessoal como motivo da substituição.",
+    "solucao": "Manutenção da vigilância e defesa das conquistas climáticas e ambientais alcançadas na gestão.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Caso o desentendimento ocorresse em um governo de outro espectro ideológico, a postura de relatar as falas públicas de ambos os lados seria mantida pela redação.",
+   "atores": [
+    {
+     "nome": "Marina Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Marina Silva",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 165,
+     "ultima": true
+    },
+    {
+     "rotulo": "Lula",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 44,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 209,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Ao comentar a escolha de Viana, o presidente afirmou que Marina \"apanha muito\" e que imaginava que ela estivesse cansada de ser ministra.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contextualiza a declaração integral de Lula, explicitando a fala que originou a reação e resposta de Marina.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "d64d9a8d8e8b",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/30/rogerio-marinho-critica-decisao-de-moraes-sobre-pena-de-bolsonaro-e-cobra-senado-por-anistia.ghtml",
+   "titulo": "Rogério Marinho critica decisão de Moraes sobre pena de Bolsonaro e cobra Senado por anistia",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata de críticas de senador da oposição ao STF, pedido de anistia aos condenados pelo 8 de janeiro e disputa pelo comando do Senado."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 674,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Condução de processos contra envolvidos no 8 de janeiro e decisões judiciais sobre dosimetria.",
+    "causa": "Concentração de poderes nas mãos do relator do STF segundo a oposição.",
+    "vitima": "Condenados pelas investigações e o equilíbrio entre os Poderes.",
+    "culpado": "Ministro Alexandre de Moraes.",
+    "solucao": "Retomada do debate sobre anistia pelo Senado e investigação de crimes de responsabilidade.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o foco fosse uma manifestação da base governista criticando decisões do Congresso, a estrutura descritiva que detalha a posição e contextualiza a fundamentação jurídica seria a mesma.",
+   "atores": [
+    {
+     "nome": "Rogério Marinho",
+     "campo": "direita"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Jair Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Davi Alcolumbre",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Rogério Marinho (PL-RN)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 68,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 68
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Moraes negou nesta quarta-feira pedido da defesa de Bolsonaro para reduzir a pena de 27 anos e três meses de prisão com base na Lei da Dosimetria.",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem traz a fundamentação jurídica da decisão do ministro contraposta às acusações do senador.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "86bbe34a8031",
+   "url": "https://www1.folha.uol.com.br/poder/2026/12/ex-diretor-da-prf-silvinei-vasques-tem-aposentadoria-de-r-23-mil-cassada-por-ordem-de-moraes.shtml",
+   "titulo": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria de R$ 23 mil cassada por ordem de Moraes",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Aborda a cassação da aposentadoria do ex-diretor da PRF condenado no âmbito das apurações sobre a trama eleitoral de 2022."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 435,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Execução da sanção administrativa de cassação de aposentadoria de ex-servidor condenado.",
+    "causa": "Atuação ilegal em esquema de bloqueio de eleitores nas eleições de 2022.",
+    "vitima": "Eleitores prejudicados e a lisura das eleições.",
+    "culpado": "Silvinei Vasques.",
+    "solucao": "Perda do benefício previdenciário e cumprimento da condenação.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto manteria o mesmo formato factual e de registro das decisões judiciais e do contraponto da defesa independentemente do espectro político do réu.",
+   "atores": [
+    {
+     "nome": "Silvinei Vasques",
+     "campo": "direita"
+    },
+    {
+     "nome": "Alexandre de Moraes",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "defesa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "PGR (Procuradoria-Geral da República)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A defesa sempre negou ter havido bloqueio e descreve as ações como fiscalizações com dois ou três agentes ao lado da viatura.",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A matéria registra expressamente o contraponto e a linha de defesa apresentada pelo acusado.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "aec315c6295d",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+   "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de anúncio geopolítico de posicionamento de mísseis balísticos pela Coreia do Norte e tensões internacionais."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 566,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 2.78,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 2.78
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ameaça militar pelo posicionamento de mísseis balísticos intercontinentais.",
+    "causa": "Deterioração das relações internacionais e hostilidades geopolíticas.",
+    "vitima": "Segurança regional no Nordeste Asiático e Estados Unidos.",
+    "culpado": "Regime norte-coreano.",
+    "solucao": "Contenção diplomática e militar.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o líder de um país ocidental fizesse um pronunciamento equivalente anunciando testes ou defesas, o verbo utilizado seria 'anuncia' ou 'afirma', e não 'admite'.",
+   "atores": [
+    {
+     "nome": "Kim Jong-un",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Kim Jong-un",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 37,
+     "ultima": true
+    },
+    {
+     "rotulo": "Lim Eul-chul, professor da Universidade Kyungnam, na Coreia do Sul",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 11,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+     "paragrafo": "P0",
+     "direcao": "direita",
+     "contribuicao": 2.78,
+     "explicacao": "O uso do verbo 'admite' no título implica confissão ou concessão involuntária, embora o corpo mostre que se tratou de um anúncio formal e deliberado em discurso público.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "seguranca",
+     "desfavorece": "Kim Jong-un",
+     "ressalva": "Em linguagem jornalística, 'admitir' por vezes é empregado de forma frouxa como sinônimo de confirmar ou declarar fato sigiloso."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3f4be70891e6",
+   "url": "https://neofeed.com.br/wealth-management/gigantes-dos-hedge-funds-abocanham-92-da-captacao-do-setor-em-2026/",
+   "titulo": "Nos hedge funds, o dinheiro voltou. Mas só bateu à porta dos gigantes",
+   "veiculo": "NeoFeed",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto sobre movimentações e concentração de patrimônio no mercado financeiro global e local de fundos de investimento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 732,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Concentração acelerada de capital nas maiores gestoras da indústria de hedge funds e multimercados.",
+    "causa": "Vantagens competitivas de escala, tecnologia e distribuição.",
+    "vitima": "Gestoras independentes de pequeno e médio porte.",
+    "culpado": "Estrutura concorrencial e dinâmica de mercado.",
+    "solucao": "Consolidação societária e fusões.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A abordagem é estritamente econômico-financeira, não havendo disputa partidária nem viés a ser invertido.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "Hedge Fund Research (HFR)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michael Alfaro, diretor de investimentos da Gallo Partners",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": true
+    },
+    {
+     "rotulo": "Anbima",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Dos US$ 124 bilhões em aportes líquidos realizados até novembro, 92% foram direcionados a casas com mais de US$ 5 bilhões sob gestão, que representam apenas 10% das gestoras do setor.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados estatísticos precisos, com fonte identificada (HFR) e período temporal bem delimitado.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3041a05cce0b",
+   "url": "https://umsoplaneta.globo.com/clima/noticia/2026/12/30/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-a-la-nina.ghtml",
+   "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+   "veiculo": "Um Só Planeta",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Matéria meteorológica sobre previsão do clima e transição entre os fenômenos El Niño e La Niña."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 325,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Transição climática e riscos para a agricultura causados pela instabilidade pluviométrica.",
+    "causa": "Variações naturais na temperatura da superfície das águas do Oceano Pacífico.",
+    "vitima": "Produtores rurais do Sul e Sudeste.",
+    "culpado": "Fenômenos meteorológicos.",
+    "solucao": "Previsão, monitoramento e adaptação dos calendários agrícolas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Trata-se de notícia técnica e de serviço sem dimensão ideológica ou política.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "348772764c5c",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro",
+   "titulo": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "inmet-emite-alerta-de-grande-perigo-para-calor-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto estritamente factual e de serviço meteorológico sobre avisos do Inmet e Defesa Civil a respeito de calor e chuvas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 271,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Onda de calor e tempestades previstas para diversas regiões do país.",
+    "causa": "Dinâmica meteorológica e áreas de instabilidade sobre o oceano.",
+    "vitima": "População dos municípios sob alerta.",
+    "culpado": "Nenhum.",
+    "solucao": "Monitoramento e alertas dos órgãos meteorológicos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois o texto trata de alertas climáticos sem viés ou disputa política.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f94cc2853fae",
+   "url": "https://www.cnnbrasil.com.br/politica/boulos-padilha-e-outros-sete-seguirao-a-frente-dos-mesmos-ministerios-no-novo-governo-lula/",
+   "titulo": "Boulos, Padilha e outros sete seguirão à frente dos mesmos ministérios no novo governo Lula",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata da composição ministerial e reorganização do primeiro escalão do governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "9 critérios avaliados",
+    "texto com 271 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 271,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Definição e rearranjo das pastas ministeriais para o próximo mandato.",
+    "causa": "Formação de equipe ministerial pelo presidente Lula.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Manutenção de nomes estratégicos e remanejamento de outros.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Se o governo fosse de direita compondo seus ministérios, a redação factual e descritiva de nomes e pastas permaneceria rigorosamente idêntica.",
+   "atores": [
+    {
+     "nome": "Governo Lula / Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Ministros mantidos ou remanejados",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c945c8231431",
+   "url": "https://www.seudinheiro.com/2026/empresas/moodys-melhora-nota-da-raizen-energia-mas-e-mais-dura-que-a-sp-o-que-isso-diz-a-quem-tem-debentures-e-cras/",
+   "titulo": "Moody’s melhora nota da Raízen Energia, mas é mais dura que a S&P. O que isso diz a quem tem debêntures e CRAs?",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto técnico sobre mercado financeiro, cobrindo ratings de crédito corporativo da Raízen emitidos por S&P e Moody's."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1003,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Divergência entre agências de rating sobre a capacidade de pagamento da Raízen.",
+    "causa": "Reestruturação de dívida e incertezas sobre geração de caixa e venda de usinas.",
+    "vitima": "Detentores de debêntures e CRAs.",
+    "culpado": "Nenhum.",
+    "solucao": "Acompanhamento da moagem e da execução do plano financeiro.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois o conteúdo aborda estritamente finanças corporativas e análise comparativa de relatórios de rating.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f46aa32907f1",
+   "url": "https://www.bloomberglinea.com.br/negocios/heineken-assume-a-better-drinks-em-operacao-de-r-400-mi-para-ir-alem-da-cerveja/",
+   "titulo": "Heineken assume a Better Drinks em operação de R$ 400 mi para ir além da cerveja",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia estritamente de negócios sobre aquisição e controle societário no setor de bebidas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 228,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Expansão de portfólio da Heineken para além do mercado de cerveja.",
+    "causa": "Aquisição de controle societário da Better Drinks.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Integração operacional e ampliação de canais de distribuição.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica por se tratar de notícia meramente corporativa e de mercado.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "517bd0dc943d",
+   "url": "https://www.moneytimes.com.br/santander-vai-ajustar-relacao-de-troca-na-oferta-por-acoes-da-operacao-brasileira-ccgg/",
+   "titulo": "JCP: Santander vai ajustar relação de troca na oferta por ações da operação brasileira",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto técnico sobre mercado de capitais tratando de ajuste de OPA e proventos (JCP) do banco Santander."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 214,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Ajuste na relação de troca de ações em OPA devido à distribuição de proventos.",
+    "causa": "Distribuição de juros sobre capital próprio (JCP) pelo Santander Brasil.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Recálculo formal da relação de troca na data de corte.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica por se tratar de notícia factual de finanças e mercado financeiro.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c54466fb4d75",
+   "url": "https://www.infomoney.com.br/consumo/mega-da-virada-ate-que-horas-apostar/",
+   "titulo": "Até que horas pode apostar na Mega da Virada 2026?",
+   "veiculo": "InfoMoney",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto estritamente de serviço e utilidade pública sobre prazos, regras e horários de apostas na loteria da Mega da Virada, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 307,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Prazo final para o registro de apostas na Mega da Virada 2026.",
+    "causa": "Horário limite do encerramento das apostas antes do sorteio.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Informações sobre canais digitais, lotéricas e horários para realização dos jogos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Tratando-se de serviço puramente utilitário sobre loterias, a substituição de qualquer ator político não alteraria o texto.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "a4ecc621d769",
+   "url": "https://www.poder360.com.br/poder-economia/aereas-terao-ate-r-3-bilhoes-em-credito-com-risco-da-uniao/",
+   "titulo": "Aéreas terão até R$ 3 bilhões em crédito com risco da União",
+   "veiculo": "Poder360",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "cmn-regulamenta-linha-de-credito-de-ate-r-3-bilh",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre decisões regulatórias e limites de crédito aprovados pelo Conselho Monetário Nacional para setores empresariais, governos e crédito rural."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 591,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Aumento dos custos operacionais e necessidade de capital de giro das empresas aéreas.",
+    "causa": "Alta do preço do combustível de aviação em 2026 em decorrência de conflito internacional.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Abertura de até R$ 3 bilhões em crédito operado pelo Banco do Brasil com risco assumido pela União.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Sob qualquer outra gestão governamental, a matéria manteria o mesmo formato de resumo detalhado das resoluções oficiais do CMN.",
+   "atores": [
+    {
+     "nome": "Conselho Monetário Nacional (CMN)",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Empresas aéreas",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Conselho Monetário Nacional",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O Conselho Monetário Nacional aprovou nesta 4ª feira (30.dez.2026), em reunião extraordinária, as regras para a concessão de até R$ 3 bilhões",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta valores, prazos, taxas e fontes oficiais de modo contextualizado e descritivo.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3af1c5be1ca8",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+   "titulo": "Ibovespa cai no último pregão, mas fecha 2026 em alta de 4,33%; Vale (VALE3) tomba",
+   "veiculo": "Suno Notícias",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "dolar-sobe-4-39-em-2026-e-fecha-a-r-5-73-ibovesp",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Balanço do mercado financeiro e de fechamento de pregão anual da bolsa, citando dados fiscais e de emprego do governo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 581,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Queda leve do Ibovespa e alta do dólar no último pregão do ano.",
+    "causa": "Combinação de queda de commodities, dados fiscais, Ptax e indicadores externos.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "nenhum",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "A estrutura de cobertura diária de mercado continuaria a mesma independentemente do governo em exercício.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Leonardo Mendes, economista e consultor financeiro da Manchester Investimentos",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": false
+    },
+    {
+     "rotulo": "Fernando Cesar, operador sênior da corretora AGK",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": true
+    },
+    {
+     "rotulo": "Fábio Murad, sócio-diretor da Wiser Avaliações",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "a dívida bruta do governo subiu de 83,3% do PIB em outubro para 83,6% em novembro. O setor público consolidado teve déficit primário de R$ 12,407 bilhões",
+     "paragrafo": "P8",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta dados macroeconômicos oficiais com precisão de períodos, porcentagens e valores absolutos.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "5b61f664806f",
+   "url": "https://oeco.org.br/noticias/lula-confirma-jorge-viana-no-ministerio-do-meio-ambiente/",
+   "titulo": "Lula confirma Jorge Viana no Ministério do Meio Ambiente",
+   "veiculo": "((o))eco",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-fecha-esplanada-com-recorde-de-41-ministeri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "costumes"
+    ],
+    "justificativa": "Aborda a troca de comando no Ministério do Meio Ambiente decidida pelo presidente da República sob pressão de acomodação política no Congresso."
+   },
+   "estado": "ok",
+   "T": -4,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1044,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -4.44,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ADJETIVOS": -4.44
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Substituição de Marina Silva por Jorge Viana no Ministério do Meio Ambiente.",
+    "causa": "Pragmatismo político do governo para formar base aliada no Congresso Nacional.",
+    "vitima": "Marina Silva e a agenda socioambiental",
+    "culpado": "Luiz Inácio Lula da Silva",
+    "solucao": "Mobilização e vigilância ativa das organizações da sociedade civil.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o governo fosse de direita demitindo um ministro técnico para colocar um aliado partidário, a crítica à subordinação da agenda climática ao pragmatismo político seria análoga ou ainda mais dura.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Marina Silva",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Jorge Viana",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Observatório do Clima",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Lula",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 74,
+     "ultima": false
+    },
+    {
+     "rotulo": "Observatório do Clima (OC)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 107,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 74,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E2",
+     "criterio": "ADJETIVOS",
+     "citacao": "A mudança ocorre após três anos de reconstrução da política ambiental federal, período em que Marina esteve à frente do MMA.",
+     "paragrafo": "P11",
+     "direcao": "esquerda",
+     "contribuicao": -4.44,
+     "explicacao": "Adota o termo positivo 'reconstrução' na voz do narrador para caracterizar integralmente o período da ministra que sai.",
+     "intensidade": 2,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Marina Silva",
+     "ressalva": "O parágrafo elenca a seguir medidas concretas de combate ao desmatamento que justificam a contextualização histórica."
+    }
+   ],
+   "descartadas": 2
+  },
+  {
+   "id": "16f5751707a4",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-define-regras-de-linha-de-crdito-de-at-r-3-bilhes-para-empresas-areas-em-2027.ghtml",
+   "titulo": "CMN define regras de linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "cmn-regulamenta-linha-de-credito-de-ate-r-3-bilh",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Registro factual da aprovação de linha de financiamento público para companhias aéreas pelo Conselho Monetário Nacional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 349,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de capital de giro pelas companhias aéreas para manter as operações.",
+    "causa": "Encarecimento dos combustíveis de aviação provocado por conflito no exterior.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Linha de financiamento de até R$ 3 bilhões com risco assumido pela União e juros balizados pelo CDI.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A matéria transcreve fielmente os termos de nota técnica e resolução oficial; manteria o mesmo formato neutro sob qualquer administração.",
+   "atores": [
+    {
+     "nome": "Conselho Monetário Nacional (CMN) / Ministério da Fazenda",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Empresas aéreas",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Fazenda",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 77,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 77,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O Conselho Monetário Nacional (CMN) aprovou nesta quarta-feira (30) resolução que regulamenta a linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027.",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta o valor global, o prazo de vigência e as condições financeiras embasadas no ato normativo oficial.",
+     "intensidade": 1,
+     "certeza": 0.95,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "938e76da6242",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/ganhador-da-mega-da-virada-deve-evitar-decisoes-precipitadas-veja-o-que-fazer-com-premio-bilionario.shtml",
+   "titulo": "Ganhador da Mega da Virada deve evitar decisões precipitadas; veja o que fazer com prêmio bilionário",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto informativo de finanças pessoais e serviço voltado a orientar ganhadores de loteria sobre gestão patrimonial, sem conflito político-ideológico."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 997,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "O risco de perder o patrimônio bilionário da Mega da Virada por impulsividade ou falta de planejamento financeiro.",
+    "causa": "Decisões financeiras precipitadas, pressão emocional e desconhecimento dos custos de manutenção de patrimônio elevado.",
+    "vitima": "O futuro ganhador do prêmio da loteria.",
+    "culpado": "Decisões por impulso e falta de cautela patrimonial.",
+    "solucao": "Contratar especialistas, manter recursos em investimentos conservadores e reinvestir parcela dos rendimentos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, pois o conteúdo é exclusivamente de consultoria financeira e prestação de serviço.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4e8eb96c1469",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
+   "titulo": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Trata de tensões geopolíticas, sanções e ofensiva militar dos EUA sob Donald Trump contra o regime socialista de Cuba chefiado por Díaz-Canel."
+   },
+   "estado": "ok",
+   "T": 3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 67,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 412,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 2.78,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": 2.78,
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A avaliação de que a estratégia de pressão e ataques militares dos EUA é improvável de derrubar o governo cubano.",
+    "causa": "Consolidação interna do regime cubano e ausência de uma estrutura organizada de oposição no país.",
+    "vitima": "O povo cubano em meio à crise energética e sanções.",
+    "culpado": "Tanto o regime autoritário cubano quanto as medidas de coerção econômica e militar de Trump.",
+    "solucao": "Possíveis negociações diplomáticas pontuais com membros do regime.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se os relatórios da inteligência indicassem iminência de queda de Havana, o texto noticiaria a fragilidade do regime em vez de sua estabilidade, mantendo o relato fidedigno à apuração da CNN.",
+   "atores": [
+    {
+     "nome": "Governo Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Regime cubano / Miguel Díaz-Canel",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Marco Rubio",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "cinco fontes com acesso a relatórios de inteligência",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Marco Rubio",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "após a captura do ditador venezuelano Nicolás Maduro",
+     "paragrafo": "P6",
+     "direcao": "direita",
+     "contribuicao": 2.78,
+     "explicacao": "A redação utiliza o rótulo negativo 'ditador' diretamente para designar Nicolás Maduro, sem aspas ou atribuição a fontes.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Governo Donald Trump",
+     "ressalva": "Classificação frequente na cobertura jornalística de regimes autocráticos internacionais."
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "inteligência dos Estados Unidos avaliam que o regime cubano permanece firmemente consolidado e não dá sinais de estar em risco de colapso",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem traz a avaliação das próprias agências de inteligência americanas que contraria o discurso público de sucesso da política de Trump.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "favorece": "Regime cubano / Miguel Díaz-Canel",
+     "desfavorece": "Governo Donald Trump"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "9a036d3c6c75",
+   "url": "https://neofeed.com.br/negocios/canuma-vende-predio-ao-insper-por-r-126-milhoes-para-moradia-estudantil/",
+   "titulo": "Canuma vende prédio ao Insper por R$ 126 milhões para moradia estudantil",
+   "veiculo": "NeoFeed",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia estritamente de negócios, cobrindo transação imobiliária entre um fundo financeiro e uma instituição de ensino."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 580,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "A necessidade da Canuma de monetizar um ativo imobiliário e do Insper de expandir suas moradias estudantis.",
+    "causa": "Oportunidade estratégica de compra de um edifício já consolidado na Vila Olímpia.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Venda do ativo por R$ 126 milhões com emissão de CRI e reinvestimento.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, por se tratar de notícia puramente financeira de mercado corporativo.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5d48687c46ef",
+   "url": "https://www.cnnbrasil.com.br/politica/apos-anunciar-ministros-lula-ainda-tera-de-definir-espacos-para-acomodar-aliados-que-ficaram-de-fora-da-esplanada/",
+   "titulo": "Após anunciar ministros, Lula ainda terá de definir espaços para acomodar aliados que ficaram de fora da Esplanada",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a montagem de governo, negociação de cargos com o Centrão e legendas aliadas, e tensões políticas em torno de pastas estratégicas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 83,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 564,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A insatisfação e indefinição de espaço para aliados políticos no governo após a divulgação dos ministérios.",
+    "causa": "Barganha por governabilidade, priorização do PT e do Centrão e atritos programáticos em áreas como o meio ambiente.",
+    "vitima": "Marina Silva e legendas preteridas na divisão de cargos como o Podemos.",
+    "culpado": "A montagem política do Palácio do Planalto e a necessidade de acomodar o Centrão.",
+    "solucao": "Ofertar cargos no segundo escalão e funções diplomáticas internacionais.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o governo fosse de centro-direita lidando com o rateio de cargos e atritos com a ala liberal, o texto seguiria a mesma estrutura de detalhar os descontentamentos da base e as estatísticas ministeriais.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva / Governo Lula",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Podemos",
+     "campo": "centro"
+    },
+    {
+     "nome": "Marina Silva",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Lula",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 90,
+     "ultima": true
+    },
+    {
+     "rotulo": "Integrantes da legenda",
+     "campo": "centro",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "fontes ouvidas pela CNN",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 90,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Integrantes da legenda avaliam, porém, que as duas posições podem ser insuficientes para assegurar sua adesão à base governista.",
+     "paragrafo": "P6",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta a insatisfação do Podemos em contraponto ao discurso do governo de que o partido estaria contemplado.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "favorece": "Podemos",
+     "desfavorece": "Luiz Inácio Lula da Silva / Governo Lula"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Além disso, as mulheres ocuparão menos de um quarto dos postos no novo primeiro escalão de Lula: serão 10 entre 41 nomes.",
+     "paragrafo": "P16",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Aponta dado objetivo e fiscalizador sobre a sub-representação feminina no ministério anunciado.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "desfavorece": "Luiz Inácio Lula da Silva / Governo Lula"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "af3bbbbe06a3",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
+   "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
+   "veiculo": "Agência Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "seguranca"
+    ],
+    "justificativa": "Crônica policial e cobertura jurídica factual de audiência de custódia e decretação de prisão preventiva, sem disputa política ou debate legislativo."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 215,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "O incêndio criminoso a estabelecimento comercial que culminou na morte de dois bombeiros.",
+    "causa": "Ação deliberada de indivíduo com histórico de reiteração delitiva.",
+    "vitima": "Os bombeiros vitimados e o comércio incendiado.",
+    "culpado": "O homem autuado pela ação incendiária.",
+    "solucao": "Decretar a prisão preventiva para garantia da ordem pública.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica, dado o caráter estritamente factual e processual da cobertura penal.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7545e190568e",
+   "url": "https://www.moneytimes.com.br/b3-investidores-estrangeiros-retiram-r-533-mi-da-bolsa-em-28-12-saldo-do-ano-e-de-r-8-bi/",
+   "titulo": "Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "O texto apresenta dados puramente estatísticos e informativos sobre o fluxo de investimentos de diferentes categorias de investidores na B3, sem embate político ou partidário."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 266,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum problema apresentado; trata-se de um relatório de dados de mercado.",
+    "causa": "Dinâmica diária e acumulada de investimentos na bolsa.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Nenhuma.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente descritivo e baseado em dados numéricos da B3, logo não há viés ou juízo de valor a ser invertido.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "5c37195dc0ee",
+   "url": "https://www.poder360.com.br/poder-economia/ceo-da-dona-da-gucci-chama-clientes-de-vacas-e-loucos-e-acoes-caem/",
+   "titulo": "CEO da dona da Gucci chama clientes de “vacas” e “loucos” e ações caem",
+   "veiculo": "Poder360",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "geral"
+    ],
+    "justificativa": "Trata-se de notícia corporativa sobre declarações polêmicas do CEO de uma empresa de luxo e o impacto nas ações, sem envolver diretamente disputas de governo ou partidos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 78,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 460,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Declarações inapropriadas de executivo do setor de luxo sobre clientes e equipes.",
+    "causa": "Vazamento de vídeo de reunião interna.",
+    "vitima": "Clientes e funcionários da Gucci.",
+    "culpado": "Executivos Luca de Meo e Francesca Bellettini.",
+    "solucao": "Pedidos públicos de desculpas dos executivos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata fatos objetivos sobre a queda das ações e os pedidos de desculpas de executivos corporativos, sem viés ideológico observável.",
+   "atores": [
+    {
+     "nome": "Luca de Meo",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Francesca Bellettini",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luca de Meo",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": false
+    },
+    {
+     "rotulo": "Francesca Bellettini",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    },
+    {
+     "rotulo": "ex-consultores financeiros da Kering",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "df80cefab00c",
+   "url": "https://www.bloomberglinea.com.br/negocios/gpa-renegocia-r-10-bi-em-tributos-e-concentra-pagamentos-a-partir-do-terceiro-ano/",
+   "titulo": "GPA renegocia R$ 10 bi em tributos e concentra pagamentos a partir do terceiro ano",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "gpa-fecha-acordo-com-a-uniao-e-reduz-divida-trib",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre acordo financeiro e tributário de uma empresa privada (GPA)."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 324,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Elevada dívida tributária federal de empresa do setor de varejo.",
+    "causa": "Passivo tributário acumulado.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Acordo de parcelamento de dívida com garantias.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Por se tratar de cobertura econômica estritamente factual e técnica, o texto manteria a mesma estrutura independentemente da empresa envolvida.",
+   "atores": [
+    {
+     "nome": "GPA",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Assaí",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7d01226dc29b",
+   "url": "https://www.seudinheiro.com/2026/economia/mega-da-virada-esta-chegando-hora-ultimo-dia-para-apostar-rsgp/",
+   "titulo": "Mega da Virada 2026: hoje é último dia para apostar em prêmio bilionário; veja até que horas é possível jogar",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto utilitário com informações sobre prazos e regras para apostas na Mega da Virada, contendo também chamadas para outros conteúdos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 91,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 542,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Prazo limite para realização de apostas na Mega da Virada.",
+    "causa": "Encerramento do ano calendário e ajustes operendacionais decorrentes do ano anterior.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Divulgação clara dos prazos e canais de apostas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Tratando-se de serviço e utilidade pública, o texto não carrega juízo político.",
+   "atores": [
+    {
+     "nome": "Caixa Econômica Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "0620162871e9",
+   "url": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
+   "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
+   "veiculo": "InfoMoney",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "dolar-sobe-4-39-em-2026-e-fecha-a-r-5-73-ibovesp",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Análise de mercado financeiro abordando o desempenho de ações no Ibovespa em 2026, citando fatores macroeconômicos, geopolíticos e eleitorais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1435,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Volatilidade e fatores determinantes para o desempenho das principais ações do Ibovespa em 2026.",
+    "causa": "Fatores externos (guerra no Oriente Médio, petróleo) e internos (balanços corporativos, eleições).",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Revisão de teses de investimento por analistas de mercado.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto analisa o desempenho acionário com base em relatórios de bancos e dados de mercado, mantendo tom técnico e impessoal.",
+   "atores": [
+    {
+     "nome": "Governo / Setor Político",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "BofA",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "BTG",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "JPMorgan",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2dc85332596a",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/30/aumento-de-custas-federais-pode-reduzir-judicializacao.ghtml",
+   "titulo": "Aumento de custas federais pode reduzir judicialização",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stj-adota-novo-regime-de-custas-judiciais-com-te",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto debate o impacto econômico e jurídico do aumento expressivo das custas federais, envolvendo a OAB, o STF e associações de juízes."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 978,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O forte aumento das custas judiciais federais e do STJ afeta o acesso à justiça e o contencioso tributário.",
+    "causa": "A edição da Lei nº 15.498, de 2026, que encerrou o modelo de alíquota única congelada desde 2001.",
+    "vitima": "Contribuintes e empresas que utilizam o mandado de segurança e recursos.",
+    "culpado": "A defasagem histórica da tabela e o volume de litígios.",
+    "solucao": "Questionamento judicial no STF pela OAB e planejamento pelas empresas.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "O texto traz um panorama equilibrado das visões jurídicas sobre o aumento de custas, ouvindo advogados contestadores e a associação de juízes que apoia a medida.",
+   "atores": [
+    {
+     "nome": "Ordem dos Advogados do Brasil (OAB)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Associação dos Juízes Federais do Brasil (Ajufe)",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "União",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Gabriel Baccarini, sócio do Cascione Advogados",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": false
+    },
+    {
+     "rotulo": "Luca Salvoni, sócio do mesmo escritório",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 11,
+     "ultima": false
+    },
+    {
+     "rotulo": "Andresa Sena, sócia do escritório MJ Alves Burle e Viana Advogados",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ordem dos Advogados do Brasil (OAB)",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": false
+    },
+    {
+     "rotulo": "Associação dos Juízes Federais do Brasil (Ajufe)",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 38,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 38
+   },
+   "falas": 9,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A nova lei já foi levada ao STF, por meio de ação (ADI 8057) da Ordem dos Advogados do Brasil (OAB).",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta o contraponto da OAB questionando a medida no STF de forma equilibrada com a posição da Ajufe.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "da417662aac0",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
+   "titulo": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda novas regras econômicas e pacotes do governo federal para o MEI em 2027."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "10 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1359,
+   "cortado": true,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Inadimplência e limites de faturamento para microempreendedores individuais.",
+    "causa": "Dificuldades econômicas e restrições de faturamento anteriores.",
+    "vitima": "Microempreendedores individuais (MEIs).",
+    "culpado": "Nenhum explicitado.",
+    "solucao": "Pacote Prospera MEI, aumento do teto de faturamento e perdão de dívidas.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A matéria relata medidas governamentais e dados técnicos de forma descritiva, sendo mantida independentemente de matizes partidárias.",
+   "atores": [
+    {
+     "nome": "Governo federal",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Não houve resposta até a publicação deste texto.",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O veículo relata a ausência de resposta oficial a questionamentos, demonstrando rigor jornalístico.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico",
+     "desfavorece": "Governo federal"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c0575bca29fc",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-insta-houthis-do-iemen-a-libertar-pessoal-da-onu-retido.ghtml",
+   "titulo": "Chefe da ONU pede que houthis libertem funcionários da ONU presos no Iêmen",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de apelo humanitário e geopolítico do secretário-geral da ONU sobre trabalhadores detidos no Iêmen."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 60,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 341,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Detenção arbitrária de trabalhadores humanitários da ONU no Iêmen compromete a ajuda à população.",
+    "causa": "Conflito civil no Iêmen e ações do grupo houthi.",
+    "vitima": "Trabalhadores da ONU e população iemenita vulnerável.",
+    "culpado": "Autoridades houthis.",
+    "solucao": "Libertação imediata dos detidos e maior esforço dos Estados-membros.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto relata apelos humanitários internacionais de maneira direta e factual.",
+   "atores": [
+    {
+     "nome": "António Guterres (Secretário-Geral da ONU)",
+     "campo": "centro"
+    },
+    {
+     "nome": "Autoridades houthis",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "António Guterres",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 129,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d59c600b2541",
+   "url": "https://www.cnnbrasil.com.br/agro/abag-defende-ampliar-reciprocidade-comercial-contra-uniao-europeia-para-alem-das-carnes/",
+   "titulo": "ABAG defende ampliar reciprocidade comercial contra União Europeia para além das carnes",
+   "veiculo": "CNN Brasil",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Aborda o posicionamento do agronegócio sobre reciprocidade comercial e barreiras com a União Europeia."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "8 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 8 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 53,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 304,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 8,
+   "enquadramento": {
+    "problema": "Exigências ambientais e sanitárias desproporcionais por parte da União Europeia contra produtos brasileiros.",
+    "causa": "Restrições comerciais e regulamentos europeus como o EUDR.",
+    "vitima": "Produtores e exportadores brasileiros de carne e mel.",
+    "culpado": "União Europeia.",
+    "solucao": "Ampliação da reciprocidade comercial e adoção de contramedidas técnicas pelo Brasil.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "A cobertura reflete de forma neutra e institucional a manifestação da ABAG sobre o comércio internacional.",
+   "atores": [
+    {
+     "nome": "Associação Brasileira do Agronegócio (ABAG)",
+     "campo": "centro_direita"
+    },
+    {
+     "nome": "Governo federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "União Europeia",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "29f71288bd6c",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto de serviço público sobre o prazo final para saque do abono salarial."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 325,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Valores do abono salarial não sacados pelos trabalhadores.",
+    "causa": "Fim do prazo regulamentar.",
+    "vitima": "Trabalhadores com direito ao abono.",
+    "culpado": "Nenhum.",
+    "solucao": "Saque do benefício pelos canais oficiais antes do prazo final.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Texto estritamente utilitário e de serviço, sem viés político evidente.",
+   "atores": [
+    {
+     "nome": "Caixa Econômica Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "06714ca69ff6",
+   "url": "https://neofeed.com.br/negocios/o-que-vem-a-seguir-para-a-csn-apos-alivio-de-r-66-bilhoes/",
+   "titulo": "O que vem a seguir para a CSN após alívio de R$ 6,6 bilhões",
+   "veiculo": "NeoFeed",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Texto corporativo e financeiro sobre a reestruturação da CSN e antecipação de pagamentos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 638,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Endividamento elevado da CSN e risco de recuperação extrajudicial.",
+    "causa": "Alavancagem financeira da empresa.",
+    "vitima": "CSN",
+    "culpado": "Nenhum",
+    "solucao": "Venda de ativos (CSN Cimentos) e antecipação de recebíveis.",
+    "motor_moral": "eficiencia"
+   },
+   "teste_inversao": "O texto descreve um fato de mercado e reestruturação empresarial, sem viés político-ideológico observável.",
+   "atores": [
+    {
+     "nome": "Benjamin Steinbruch",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "CSN",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "CSN",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 45,
+     "ultima": false
+    },
+    {
+     "rotulo": "Benjamin Steinbruch",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 62,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "94e746b41067",
+   "url": "https://www.moneytimes.com.br/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados/",
+   "titulo": "Fachin autoriza antecipação do pagamento de R$ 3 bi em precatórios; veja os 7 Estados beneficiados",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "stf-autoriza-repasse-antecipado-de-r-3-bilhoes-e",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Trata de decisão do STF autorizando repasses bilionários a Estados."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 251 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 251,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de antecipação de precatórios do Fundef para Estados.",
+    "causa": "Repasses anteriores insuficientes feitos pela União.",
+    "vitima": "Estados beneficiados",
+    "culpado": "União",
+    "solucao": "Autorização do STF para antecipação dos pagamentos.",
+    "motor_moral": "justica"
+   },
+   "teste_inversao": "A notícia relata um ato administrativo e judicial sem juízos de valor da redação.",
+   "atores": [
+    {
+     "nome": "Edson Fachin",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Luiz Fux",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Edson Fachin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 1,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d5bac7096627",
+   "url": "https://www.bloomberglinea.com.br/brasil/caged-brasil-perde-empregos-formais-em-novembro-em-sinal-de-desaceleracao/",
+   "titulo": "Caged: Brasil perde empregos formais em novembro, em sinal de desaceleração",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "brasil-fecha-12-7-mil-vagas-formais-em-novembro",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Divulgação de dados do Caged sobre o mercado de trabalho formal no Brasil."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "9 critérios avaliados",
+    "texto com 173 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 173,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Queda no número de empregos formais em novembro.",
+    "causa": "Taxas de juros elevadas provocando desaceleração.",
+    "vitima": "Trabalhadores",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma apontada",
+    "motor_moral": "prudencia"
+   },
+   "teste_inversao": "A notícia relata dados estatísticos oficiais sem viés partidário.",
+   "atores": [
+    {
+     "nome": "Ministério do Trabalho",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6775528e27d7",
+   "url": "https://www.poder360.com.br/poder-economia/gastos-do-brasil-com-juros-sobem-25-e-chegam-a-r-123-tri/",
+   "titulo": "Gastos do Brasil com juros sobem 25% e chegam a R$ 1,23 tri",
+   "veiculo": "Poder360",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "deficit-primario-de-r-12-4-bi-em-novembro-e-divi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Dados do Banco Central sobre despesas públicas com juros e déficit nominal."
+   },
+   "estado": "ok",
+   "T": 2,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 69,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 366,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 2.08,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "LEXICO": 2.08
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Crescimento expressivo das despesas com juros e rombo nas contas públicas.",
+    "causa": "Aumento dos juros nominais e operações de swap cambial.",
+    "vitima": "Setor público brasileiro",
+    "culpado": "Nenhum",
+    "solucao": "Eventual redução da Selic apontada como redutora da dívida.",
+    "motor_moral": "prudencia"
+   },
+   "teste_inversao": "O texto baseia-se em dados objetivos do Banco Central, mantendo a estrutura padrão para relatórios fiscais.",
+   "atores": [
+    {
+     "nome": "Banco Central",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "ROMBO DE R$ 1,28 TRILHÃO",
+     "paragrafo": "P8",
+     "direcao": "direita",
+     "contribuicao": 2.08,
+     "explicacao": "Uso do termo com carga valorativa negativa 'rombo' em vez de déficit nominal.",
+     "intensidade": 1,
+     "certeza": 0.5,
+     "eixo": "economico",
+     "ressalva": "Termo comum no jornalismo econômico brasileiro."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "190f36f7c26a",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cruza-a-linha-de-chegada-de-2026-no-azul-mas-sem-folego-para-o-recorde-ganho-no-ano-passa-4-ccgg/",
+   "titulo": "Ibovespa cruza a linha de chegada de 2026 no azul, mas sem fôlego para o recorde — ganho no ano passa 4%",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "dolar-sobe-4-39-em-2026-e-fecha-a-r-5-73-ibovesp",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": "Opinião",
+   "genero": "analise",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Balanço anual do mercado financeiro, conexões com política e cenário macroeconômico."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 70,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 959,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Desaceleração e volatilidade dos mercados financeiros e inflação alta.",
+    "causa": "Cenário internacional adverso e juros elevados.",
+    "vitima": "Investidores / Ibovespa",
+    "culpado": "Nenhum",
+    "solucao": "Nenhuma apontada",
+    "motor_moral": "prudencia"
+   },
+   "teste_inversao": "O panorama econômico e político do ano é narrado com fatos e correlações de mercado sem viés partidário direto.",
+   "atores": [
+    {
+     "nome": "Flávio Bolsonaro",
+     "campo": "direita"
+    },
+    {
+     "nome": "Lula",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4891b6764c21",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml",
+   "titulo": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "deficit-primario-de-r-12-4-bi-em-novembro-e-divi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de dados oficiais e estatísticas da Dívida Pública Federal divulgados pelo Tesouro Nacional, sem embate político direto."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 639,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Evolução da Dívida Pública Federal em novembro",
+    "causa": "Emissões, resgates e custos de captação do governo",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Gestão da dívida pública conforme o Plano Anual de Financiamento",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo e baseado em dados numéricos oficiais, sem juízos de valor ou viés político discernível.",
+   "atores": [
+    {
+     "nome": "Tesouro Nacional",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Tesouro Nacional",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7f2044819c06",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/prazo-do-pispasep-termina-nesta-quarta-com-239-mil-saques-pendentes-veja-como-consultar-e-receber.shtml",
+   "titulo": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Informa sobre o prazo final de saque do abono salarial PIS/Pasep e procedimentos para os trabalhadores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 669,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Milhares de saques do PIS/Pasep pendentes no fim do prazo",
+    "causa": "Desconhecimento ou atraso por parte dos beneficiários elegíveis",
+    "vitima": "Trabalhadores com valores a receber",
+    "culpado": "Nenhum",
+    "solucao": "Regularização do pagamento em até cinco anos",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto tem caráter estritamente utilitário e de serviço ao cidadão, mantendo neutralidade descritiva.",
+   "atores": [
+    {
+     "nome": "Ministério do Trabalho e Emprego",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "MTE (Ministério do Trabalho e Emprego)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "998f45865e90",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
+   "titulo": "Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-avalia-novos-ataques-militares-contra-o-ir",
+   "origem": "materia",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a escalada de tensões geopolíticas e ameaças de conflito entre o Irã e os Estados Unidos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 496,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Possibilidade de novos ataques militares dos EUA contra o Irã",
+    "causa": "Conflito prolongado e impasse nas negociações de paz",
+    "vitima": "População civil do Oriente Médio",
+    "culpado": "Governo dos EUA",
+    "solucao": "Diálogo regional e cessar-fogo definitivo",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata declarações e notícias de imprensa de forma simétrica entre as partes envolvidas.",
+   "atores": [
+    {
+     "nome": "Governo do Irã",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Abbas Araqchi",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 68,
+     "ultima": true
+    },
+    {
+     "rotulo": "The New York Times",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 68,
+    "direita": 0
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "afirmou nesta quinta-feira (31) o ministro das Relações Exteriores iraniano",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro para relatar a declaração oficial.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0b4473f37a7b",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+   "titulo": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+   "veiculo": "Agência Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de contestações jurídicas internacionais e críticas severas à política externa e militar dos Estados Unidos contra Cuba."
+   },
+   "estado": "ok",
+   "T": -6,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 526,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -5.88,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "LEXICO": -5.88
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataque militar e sanções dos EUA contra Cuba",
+    "causa": "Politica intervencionista e hegemonia norte-americana na América Latina",
+    "vitima": "População de Cuba",
+    "culpado": "Governo dos EUA",
+    "solucao": "Pressão do Congresso e cessação das hostilidades",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Caso a posição dos EUA fosse destacada na mesma proporção de vozes favoráveis, a qualificação da ação militar viria acompanhada de justificativas oficiais com maior ênfase.",
+   "atores": [
+    {
+     "nome": "Especialistas em direito internacional",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Governo Donald Trump (EUA)",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA)",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 144,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 144,
+    "direita": 0
+   },
+   "falas": 10,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "LEXICO",
+     "citacao": "agressão militar do governo Donald Trump contra Cuba",
+     "paragrafo": "P2",
+     "direcao": "esquerda",
+     "contribuicao": -5.88,
+     "explicacao": "Uso do termo 'agressão' pela redação para qualificar a ação militar americana.",
+     "intensidade": 2,
+     "certeza": 0.9,
+     "eixo": "instituicoes",
+     "desfavorece": "Governo Donald Trump (EUA)",
+     "ressalva": "Reflete a tese central dos especialistas citados, mas adotada na voz da redação."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "38b64b1af4ba",
+   "url": "https://www.cnnbrasil.com.br/internacional/antonio-guterres-encerra-mandato-de-secretario-geral-da-onu-apos-dez-anos-no-cargo/",
+   "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2026-12-31",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Relata a transição de comando na ONU, impasses no Conselho de Segurança e a gestão da organização."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 600,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Impasse na escolha do novo secretário-geral da ONU e crise institucional",
+    "causa": "Divergências entre os membros permanentes do Conselho de Segurança com poder de veto",
+    "vitima": "Organização das Nações Unidas",
+    "culpado": "Conselho de Segurança",
+    "solucao": "Nomeação interina e busca por consenso para um sucessor definitivo",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta os fatos institucionais e os desafios da sucessão de maneira neutra e equilibrada.",
+   "atores": [
+    {
+     "nome": "António Guterres",
+     "campo": "centro"
+    },
+    {
+     "nome": "Catherine Pollard",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "António Guterres",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 17,
+     "ultima": false
+    },
+    {
+     "rotulo": "Catherine Pollard",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 48,
+     "ultima": true
+    },
+    {
+     "rotulo": "Especialistas em assuntos da ONU",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 8,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "cbf54447362b",
+   "url": "https://www.bloomberglinea.com.br/brasil/deficit-primario-do-setor-publico-supera-estimativas-em-novembro-e-reforca-desafio-de-lula/",
+   "titulo": "Déficit primário do setor público supera estimativas em novembro e reforça desafio de Lula",
+   "veiculo": "Bloomberg Línea",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "deficit-primario-de-r-12-4-bi-em-novembro-e-divi",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda dados fiscais do setor público, o impacto sobre a dívida e os desafios do governo Lula e da equipe econômica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 694,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "O déficit primário e o crescimento da dívida pública superam as estimativas.",
+    "causa": "Elevados gastos públicos, despesas com juros e restrições políticas para cortes.",
+    "vitima": "A credibilidade fiscal do país e a economia.",
+    "culpado": "Falta de controle de gastos do governo e limites políticos no Congresso.",
+    "solucao": "Ajuste fiscal relevante, superávits primários e contenção de despesas.",
+    "motor_moral": "responsabilidade_fiscal"
+   },
+   "teste_inversao": "O texto relata dados de mercado e avaliações de instituições financeiras de forma puramente informativa, sem vieses partidários evidentes.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Carlos Trabuco",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Banco Central",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Goldman Sachs",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 7,
+     "ultima": false
+    },
+    {
+     "rotulo": "Itaú",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 20
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O setor público brasileiro registrou déficit primário de R$ 12,4 bilhões em novembro, segundo dados divulgados pelo Banco Central",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação de dados oficiais com fonte, base e período claros.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f90a0c6b028d",
+   "url": "https://www.poder360.com.br/poder-governo/saiba-quem-sao-os-41-ministros-do-lula-4/",
+   "titulo": "Saiba quem são os 41 ministros do Lula 4",
+   "veiculo": "Poder360",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-fecha-esplanada-com-recorde-de-41-ministeri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata do anúncio da nova composição ministerial do governo Lula e negociações políticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 332,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Divulgação antecipada da lista de ministros pela própria Secom irrita o presidente.",
+    "causa": "Falha na coordenação de comunicação do governo.",
+    "vitima": "O controle do anúncio oficial pelo presidente.",
+    "culpado": "A equipe de comunicação do governo.",
+    "solucao": "Aguardar o término das transmissões oficiais.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve fatos administrativos e declarações institucionais de maneira neutra.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Secom",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 28,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 28,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "1d6e50902ff5",
+   "url": "https://www.seudinheiro.com/2026/politica/lula-fecha-ministerio-com-41-pastas-para-o-quarto-mandato-quem-sao-os-nomes-que-vao-mexer-com-a-economia-e-com-o-seu-bolso-mazv/",
+   "titulo": "Lula fecha ministério com 41 pastas para o quarto mandato. Quem são os nomes que vão mexer com a economia e com o seu bolso?",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-fecha-esplanada-com-recorde-de-41-ministeri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Aborda o fechamento da Esplanada de ministérios do governo Lula e as implicações econômicas e políticas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 79,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 681,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Expansão da Esplanada de ministérios e vazamento antecipado de nomes.",
+    "causa": "Necessidade de acomodação de aliados políticos no Congresso.",
+    "vitima": "A articulação política e a comunicação governamental.",
+    "culpado": "A Secretaria de Comunicação.",
+    "solucao": "Exigir disciplina de voto da base parlamentar.",
+    "motor_moral": "pragmatismo_politico"
+   },
+   "teste_inversao": "A abordagem é jornalística padrão, relatando o evento e as falas presidenciais sem viés ideológico da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 162,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 162,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "d7f61785a38d",
+   "url": "https://www.moneytimes.com.br/lula-anuncia-novos-ministros-e-completa-esplanada-de-seu-proximo-governo-veja-quem-comanda-cada-pasta-mazv/",
+   "titulo": "Lula anuncia novos ministros e completa Esplanada de seu próximo governo; veja quem comanda cada pasta",
+   "veiculo": "Money Times",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-fecha-esplanada-com-recorde-de-41-ministeri",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Relata o anúncio dos ministros restantes do governo Lula e a composição da Esplanada."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 79,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 587,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Composição de 41 ministérios e ruído na divulgação oficial.",
+    "causa": "Acordos com partidos de centro para ampliar o apoio legislativo.",
+    "vitima": "A unidade de comunicação do governo.",
+    "culpado": "A Secom.",
+    "solucao": "Demanda por fidelidade nas votações no Congresso.",
+    "motor_moral": "governabilidade"
+   },
+   "teste_inversao": "O texto apresenta os fatos da escolha ministerial com fidelidade às declarações oficiais e sem juízos de valor da redação.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 162,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 162,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "53df2f26fb30",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml",
+   "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "brasil-fecha-12-7-mil-vagas-formais-em-novembro",
+   "origem": "materia",
+   "data_publicacao": "2026-12-30",
+   "analisado_em": "2026-12-31",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata dos dados de emprego do Caged, declarações do ministro do Trabalho e críticas à política de juros do Banco Central."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1005,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Fechamento de vagas formais de trabalho em novembro.",
+    "causa": "Política de juros elevados do Banco Central e desaceleração econômica geral.",
+    "vitima": "O mercado de trabalho formal.",
+    "culpado": "A política monetária do Banco Central.",
+    "solucao": "Redução da taxa de juros e reação da atividade econômica.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto expõe a posição do ministro do Trabalho e contrapõe com dados estatísticos e avaliações técnicas de forma padrão no jornalismo econômico.",
+   "atores": [
+    {
+     "nome": "Luiz Marinho",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Luiz Marinho",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 240,
+     "ultima": true
+    },
+    {
+     "rotulo": "Paula Montagner",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 38,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 278,
+    "direita": 0
+   },
+   "falas": 11,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "De janeiro a novembro de 2026, o Brasil registrou abertura de 1.248.384 postos de trabalho com carteira assinada",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de dados estatísticos oficiais acompanhados de base e período.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2026-12-31T10:31:37+00:00",
+   "provedor": "gemini → gemini_lite",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest",
+   "candidatos": 120,
+   "textos_curtos": 27,
+   "falhas": 0,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 89635,
+    "saida": 40674
+   },
+   "analises": [
+    "2730783d3430",
+    "4d82819459d4",
+    "f6453dcfb3b7",
+    "e5749fcbf130",
+    "52fb39464904",
+    "a7f26c3f6516",
+    "dd5d04852552",
+    "cd5717c7df61",
+    "47b9a6fbf722",
+    "496aa4c508e2",
+    "c2e681d634a0",
+    "1c04e011a46d",
+    "886fa738ff00",
+    "0267131b714e",
+    "17aa7ac66d79",
+    "d64d9a8d8e8b",
+    "86bbe34a8031",
+    "aec315c6295d",
+    "3f4be70891e6",
+    "3041a05cce0b",
+    "348772764c5c",
+    "f94cc2853fae",
+    "c945c8231431",
+    "f46aa32907f1",
+    "517bd0dc943d",
+    "c54466fb4d75",
+    "a4ecc621d769",
+    "3af1c5be1ca8",
+    "5b61f664806f",
+    "16f5751707a4",
+    "938e76da6242",
+    "4e8eb96c1469",
+    "9a036d3c6c75",
+    "5d48687c46ef",
+    "af3bbbbe06a3",
+    "7545e190568e",
+    "5c37195dc0ee",
+    "df80cefab00c",
+    "7d01226dc29b",
+    "0620162871e9",
+    "2dc85332596a",
+    "da417662aac0",
+    "c0575bca29fc",
+    "d59c600b2541",
+    "29f71288bd6c",
+    "06714ca69ff6",
+    "94e746b41067",
+    "d5bac7096627",
+    "6775528e27d7",
+    "190f36f7c26a",
+    "4891b6764c21",
+    "7f2044819c06",
+    "998f45865e90",
+    "0b4473f37a7b",
+    "38b64b1af4ba",
+    "cbf54447362b",
+    "f90a0c6b028d",
+    "1d6e50902ff5",
+    "d7f61785a38d",
+    "53df2f26fb30"
+   ]
+  }
+ ]
+}
