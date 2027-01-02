@@ -1,0 +1,5742 @@
+{
+ "versao_calculo": "1.1.0",
+ "data": "2027-01-02",
+ "analises": [
+  {
+   "id": "52579ae9c4e0",
+   "url": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml",
+   "titulo": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+   "veiculo": "Valor Econômico",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "lula-veta-blindagem-a-cortes-no-congresso-e-judi",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata dos vetos presidenciais à Lei de Diretrizes Orçamentárias (LDO), envolvendo disputa de poderes sobre cumprimento de metas fiscais e controle de emendas parlamentares."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 635,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -3.14,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -3.14,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dispositivos da LDO que blindavam outros poderes de cortes fiscais e flexibilizavam o controle de emendas parlamentares.",
+    "causa": "Inclusão de trechos pelo Congresso que concentravam o esforço de contingenciamento unicamente no Executivo e relaxavam regras de transparência.",
+    "vitima": "Equilíbrio fiscal e interesse público.",
+    "culpado": "Congresso Nacional e bancadas partidárias que formularam os dispositivos vetados.",
+    "solucao": "Vetos presidenciais restabelecendo a corresponsabilidade fiscal e a adimplência estrita para repasses.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Se o governo fosse de centro-direita vetando gastos do Legislativo, o texto manteria tom estritamente descritivo ao citar as mensagens oficiais de veto no DOU.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva / Governo Federal",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Poder Judiciário",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "governo",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 166,
+     "ultima": true
+    },
+    {
+     "rotulo": "Lei aprovada ano passado",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 23,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 166,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "A medida ainda será analisada pelo Congresso, que pode derrubar os vetos do presidente, a partir de 1 de fevereiro.",
+     "paragrafo": "P2",
+     "direcao": "esquerda",
+     "contribuicao": -3.14,
+     "explicacao": "A reportagem reproduz extensamente as justificativas oficiais do governo federal sem registrar contraponto de parlamentares que redigiram ou defenderam os dispositivos vetados.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "instituicoes",
+     "favorece": "Luiz Inácio Lula da Silva / Governo Federal",
+     "desfavorece": "Congresso Nacional",
+     "ressalva": "Os vetos foram recém-publicados no Diário Oficial e o Congresso estava em recesso de fim de ano."
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "Para 2027, a meta fiscal do governo é de superávit de R$ 73,2 bilhões. Pelas regras do arcabouço fiscal em vigor, há uma margem de tolerância",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta com precisão técnica a meta fiscal, margem de tolerância, teto e piso, contextualizando objetivamente a necessidade de contingenciamento.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "da630e4b2612",
+   "url": "https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
+   "titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "cuba-admite-fabricacao-de-drones-em-base-bombard",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "seguranca"
+    ],
+    "justificativa": "Aborda a escalada militar entre o governo Trump (EUA) e o regime cubano, com movimentação bélica e ataques anteriores."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 698,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Risco iminente de novos bombardeios militares dos EUA contra Cuba em meio a pressões diplomáticas e sanções.",
+    "causa": "Exigências de Washington para mudança de regime e suspeitas sobre capacidade de drones militares cubanos.",
+    "vitima": "População civil e soberania cubana sob alerta militar.",
+    "culpado": "Administração Trump pela ameaça militar de um lado, e regime cubano pela recusa em ceder a exigências de outro.",
+    "solucao": "Diálogo bilateral sem precondições ou capitulação diante da força.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto apresenta estrutura balanceada entre a apuração internacional sobre os planos do Pentágono e a resposta oficial cubana in loco, mantendo-se simétrico.",
+   "atores": [
+    {
+     "nome": "Donald Trump / Governo dos Estados Unidos",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo de Cuba (Miguel Díaz-Canel / Raúl Castro)",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridades americanas ouvidas pelo jornal Wall Street Journal",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "Raúl Castro",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 8,
+     "ultima": false
+    },
+    {
+     "rotulo": "Lázaro Hernández, diretor do complexo industrial-militar Granma",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Miguel Díaz-Canel",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 12,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 38,
+    "direita": 4
+   },
+   "falas": 7,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Não trabalhamos com armamentos ofensivos. Cuba nunca teve armas ofensivas para agredir ninguém. Nós é que fomos agredidos",
+     "paragrafo": "P13",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem confere espaço equivalente e voz direta tanto às pressões de Washington quanto à versão de defesa das autoridades cubanas após os bombardeios.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "82cd8a235758",
+   "url": "https://www.moneytimes.com.br/china-pede-controles-rigidos-sobre-ia-para-conter-riscos-extremos-em-novo-projeto-de-lei-mazv/",
+   "titulo": "China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’",
+   "veiculo": "Money Times",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "china-publica-projeto-de-lei-para-conter-riscos",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de legislação regulatória de inteligência artificial na China em meio à rivalidade tecnológica geopolítica com os Estados Unidos."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 420,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Riscos extremos de perda de controle e mau uso de sistemas de inteligência artificial de ponta.",
+    "causa": "Avanço rápido da tecnologia sem salvaguardas legais e de segurança robustas.",
+    "vitima": "Segurança pública, sociedade e estabilidade estatal.",
+    "culpado": "Desenvolvedores e modelos desregulados ou fora de controle.",
+    "solucao": "Legislação abrangente com penalidades financeiras, supervisão de 'IA crítica' e incentivo à inovação.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A abordagem é estritamente informativa, descrevendo pontos da proposta chinesa e opiniões de especialistas de modo neutro.",
+   "atores": [
+    {
+     "nome": "Governo da China / Assembleia Popular Nacional",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Estados Unidos / Líderes de tecnologia dos EUA",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Artigo 1 do rascunho",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 55,
+     "ultima": false
+    },
+    {
+     "rotulo": "Kyle Chan, pesquisador da Brookings Institution e especialista em tecnologia chinesa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 5,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "Estados Unidos e China estão em uma disputa acirrada pelo desenvolvimento de modelos de IA de ponta, com a China avançando rapidamente",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Contextualiza a lei no cenário de concorrência global e nas preocupações comuns a ambos os países com segurança e alinhamento de IA.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bbc3acfa7cf7",
+   "url": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+   "titulo": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
+   "veiculo": "g1",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Informa sobre a lista e o nível das delegações internacionais confirmadas para a posse presidencial de Lula."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 323,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Composição e nível diplomático das representações internacionais na posse presidencial.",
+    "causa": "Relações diplomáticas bilaterais e opções políticas de cada governo estrangeiro.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Organização do protocolo e acomodação de pedidos de reuniões bilaterais.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A listagem factual de presenças diplomáticas seria estruturada da mesma maneira para posse de qualquer chefe de Estado.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Donald Trump / Governo dos EUA",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governos de Rússia e China",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "lista à qual a TV Globo teve acesso",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "primeira-dama Janja da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Kremlin",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "A posse do presidente Luiz Inácio Lula da Silva (PT), na terça-feira (5), em Brasília, já tem presença confirmada de 170 delegações",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta contagem precisa e categorizada de chefes de Estado, governo e organismos segundo lista obtida.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "39e682a39722",
+   "url": "https://www.cnnbrasil.com.br/politica/posse-lula-presenca-delegacoes-confirmadas/",
+   "titulo": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Relata a confirmação de presenças diplomáticas e o roteiro cerimonial para a posse do quarto mandato de Lula."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 536,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Preparativos e confirmações protocolares para a solenidade de transmissão de cargo e ritos da posse presidencial.",
+    "causa": "Início de novo mandato presidencial e organização de segurança e logística com delegações estrangeiras.",
+    "vitima": "nenhum",
+    "culpado": "nenhum",
+    "solucao": "Execução do cronograma oficial entre Catedral, Congresso Nacional, Palácio do Planalto e Itamaraty.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A descrição do roteiro e da lista de autoridades segue o padrão estritamente cerimonial e factual da cobertura de posses presidenciais.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Lideranças do Congresso (Hugo Motta e Davi Alcolumbre)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "lista divulgada pelo Palácio do Planalto",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "apuração da CNN",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "A cerimônia de posse do presidente Luiz Inácio Lula da Silva (PT) para seu quarto mandato, marcada para a próxima terça-feira (5) em Brasília, já conta com a presença confirmada de representantes de 133 países e 37 organismos…",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Oferece números com fonte formal (Palácio do Planalto) e data de corte (registros até 30 de dezembro), explicitando que a lista pode sofrer acréscimos.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "instituicoes"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e93d9aeb7dda",
+   "url": "https://www.seudinheiro.com/2027/economia/o-que-muda-com-o-pacote-fiscal-veja-as-medidas-que-comecam-a-valer-nesta-sexta-feira-1-davs/",
+   "titulo": "O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1)",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "A matéria explica em formato de serviço e guia informativo as novas regras fiscais e tributárias que entram em vigor, aprovadas pelo Congresso a pedido do Executivo."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1054,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de controle das contas públicas e contenção do crescimento da dívida pública federal.",
+    "causa": "Descompasso entre receitas e despesas orçamentárias e expansão de gastos obrigatórios e incentivos fiscais.",
+    "vitima": "Setores beneficiados por isenções fiscais, estados, municípios e usuários do Sistema S.",
+    "culpado": "Déficit fiscal estrutural e aumento da dívida pública em relação ao PIB.",
+    "solucao": "Implementação do pacote fiscal composto por corte de incentivos, gatilhos no arcabouço fiscal e aumento de tributos.",
+    "motor_moral": "proporcionalidade"
+   },
+   "teste_inversao": "Caso o pacote tivesse sido aprovado sob uma gestão de centro-direita, o texto manteria a mesma estrutura didática e descritiva dos pontos de corte e das novas alíquotas.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "centro"
+    },
+    {
+     "nome": "Confederação Nacional da Indústria (CNI)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Confederação Nacional da Indústria (CNI)",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "A estimativa do governo é que a primeira etapa do pacote, estabelecida pela lei complementar, possa gerar uma economia de até R$ 56 bilhões no Orçamento de 2027.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Atribui expressamente a estimativa de impacto fiscal à fonte oficial (governo), fornecendo base e período temporal.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "FONTES",
+     "citacao": "Segundo a Confederação Nacional da Indústria (CNI), o aumento dos repasses ao Sistema S poderá resultar no corte de 300 mil vagas em cursos do Serviço Nacional de Aprendizagem Industrial (Senai).",
+     "paragrafo": "P17",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Inclui a manifestação crítica do setor industrial sobre os efeitos negativos colaterais do ajuste nas contas.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "economico",
+     "favorece": "Confederação Nacional da Indústria (CNI)",
+     "desfavorece": "Governo Federal"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "3a6bdbc94373",
+   "url": "https://www.poder360.com.br/poder-agro/inseguranca-hidrica-e-calor-desafiam-agropecuaria-no-semiarido/",
+   "titulo": "Insegurança hídrica e calor desafiam agropecuária no semiárido",
+   "veiculo": "Poder360",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "el-nino-severo-eleva-riscos-climaticos-no-brasil",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Texto informativo e agronômico sobre os efeitos do El Niño no semiárido e recomendações técnicas da Embrapa para o setor produtivo, sem disputa político-partidária ou ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1271,
+   "cortado": true,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Insegurança hídrica e temperaturas acima da média desafiando a produção agropecuária no semiárido.",
+    "causa": "Incidência do fenômeno climático El Niño no primeiro semestre de 2027.",
+    "vitima": "Produtores agropecuários e rebanhos da região semiárida.",
+    "culpado": "nenhum",
+    "solucao": "Planejamento preventivo e adoção de tecnologias de captação, reuso e gestão hídrica desenvolvidas pela Embrapa.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto não possui dimensão ideológica ou política; a cobertura é estritamente meteorológica e de serviço técnico ao produtor rural.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "51b487c67551",
+   "url": "https://www.infomoney.com.br/mundo/casa-branca-relatorio-inteligencia-operacoes-ira/",
+   "titulo": "O que diz o relatório de inteligência dos EUA para legitimar a ofensiva contra o Irã",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda relatório de inteligência governamental dos EUA divulgado para justificar ações bélicas contra o Irã em meio a bombardeios no Oriente Médio."
+   },
+   "estado": "ok",
+   "T": -3,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 764,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -2.61,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HIERARQUIA": -2.61,
+    "OMISSAO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Expansão de planos operacionais e ameaças terroristas iranianas contra alvos ocidentais, judeus e israelenses.",
+    "causa": "Ações dos serviços de segurança e da Guarda Revolucionária do Irã em escala internacional.",
+    "vitima": "Autoridades militares, diplomatas e populações civis de países ocidentais e de Israel.",
+    "culpado": "Regime de Teerã e suas redes procuradoras.",
+    "solucao": "Desarticulação de células operacionais e ofensivas militares contra posições iranianas.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o documento fosse um dossiê iraniano contra operações ocidentais, o jornalismo tenderia a aplicar aspas de ceticismo em mais trechos, mas a estrutura expositiva do conteúdo do relatório seria similar.",
+   "atores": [
+    {
+     "nome": "Governo dos Estados Unidos",
+     "campo": "centro"
+    },
+    {
+     "nome": "Governo do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Israel",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Centro Nacional de Contraterrorismo (NCTC, na sigla em inglês)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 13,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HIERARQUIA",
+     "citacao": "O que diz o relatório de inteligência dos EUA para legitimar a ofensiva contra o Irã",
+     "paragrafo": "P0",
+     "direcao": "esquerda",
+     "contribuicao": -2.61,
+     "explicacao": "O título enquadra a divulgação oficial com o propósito político de 'legitimar a ofensiva', explicitando a motivação estratégica da Casa Branca.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "geral",
+     "desfavorece": "Governo dos Estados Unidos",
+     "ressalva": "O parágrafo final P15 confirma que o relatório foi divulgado no contexto imediato de retomada dos bombardeios conjuntos."
+    },
+    {
+     "id": "E2",
+     "criterio": "OMISSAO",
+     "citacao": "O próprio relatório ressalva que a análise deriva principalmente de relatos de fontes abertas sobre desarticulações selecionadas publicamente atribuídas ao Irã.",
+     "paragrafo": "P10",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "A reportagem aponta a ressalva metodológica do próprio documento de inteligência, indicando o grau de incerteza da apuração.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "ae7e5e6a7981",
+   "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
+   "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "fux-propoe-extinguir-turmas-do-stf-e-limitar-dec",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata da dinâmica de funcionamento do STF, limites às decisões individuais de ministros e conflito interno de competências na cúpula do Judiciário."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 852,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ENQUADRAMENTO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Proliferação de decisões monocráticas divergentes e pulverização decisória nas duas turmas do STF.",
+    "causa": "Regimento interno que permite concessão de liminares individuais sem submissão imediata ao colegiado pleno.",
+    "vitima": "Segurança jurídica e coerência institucional da Suprema Corte.",
+    "culpado": "Modelo regimental descentralizado e uso excessivo de medidas cautelares individuais.",
+    "solucao": "Extinção das Turmas, julgamento de medidas urgentes pelo Plenário e instituição de Comissão de Ética.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Caso a proposta tivesse partido de ministros da outra ala ideológica do STF, o enquadramento factual de reforma regimental e menção aos atritos recentes seria preservado.",
+   "atores": [
+    {
+     "nome": "Luiz Fux",
+     "campo": "centro"
+    },
+    {
+     "nome": "Edson Fachin",
+     "campo": "centro"
+    },
+    {
+     "nome": "Flávio Dino",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "ministro Luiz Fux, do Supremo Tribunal Federal (STF)",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 40,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente do STF, ministro Edson Fachin",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 85,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "O próprio Fux protagonizou um embate recente com o colega Flávio Dino, ao derrubar individualmente decisões de Dino que impediam a diplomação do ex-procurador da República Deltan Dallagnol ao Senado pelo Paraná",
+     "paragrafo": "P15",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Contextualiza a proposta de Fux apontando que ele próprio recorreu recentemente à prática individual que propõe restringir.",
+     "intensidade": 1,
+     "certeza": 0.85,
+     "eixo": "instituicoes",
+     "desfavorece": "Luiz Fux"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "f6a59d8c79d4",
+   "url": "https://www1.folha.uol.com.br/mundo/2027/01/peru-decreta-emergencia-em-1296-municipios-apos-chuvas-associadas-ao-el-nino.shtml",
+   "titulo": "Peru decreta emergência em 1.296 municípios após chuvas associadas ao El Niño",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "el-nino-severo-eleva-riscos-climaticos-no-brasil",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Cobertura internacional sobre desastre natural, resgate de vítimas de enchentes e decretação de emergência civil pelo governo peruano, sem disputa ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 520,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Enchentes e deslizamentos de terra isolando pessoas e destruindo rodovias no Peru.",
+    "causa": "Intensificação de chuvas provocada pelo aquecimento das águas do oceano Pacífico associado ao El Niño.",
+    "vitima": "Moradores dos 1.296 municípios em emergência e pessoas retidas nas estradas de Arequipa.",
+    "culpado": "nenhum",
+    "solucao": "Decreto de emergência por 60 dias, mobilização das Forças Armadas e envio de maquinário pesado para desobstrução.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto descreve eventos climáticos e ações de resgate civil; a narrativa seria idêntica independentemente do governo em exercício no país.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6c1f505d4619",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "veiculo": "Agência Brasil",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto detalha medidas fiscais, cortes de despesas e leis aprovadas pelo governo e Congresso."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 977,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Controle das contas públicas e crescimento da dívida",
+    "causa": "Excesso de despesas e incentivos fiscais anteriores",
+    "vitima": "Contribuinte e setores afetados pelos cortes",
+    "culpado": "Nenhum apontado diretamente",
+    "solucao": "Pacote fiscal com corte de gastos e aumento de tributos",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto é estritamente descritivo de leis e medidas econômicas, sem juízos de valor da redação, sendo aplicado de forma idêntica para qualquer governo.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Congresso Nacional",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Confederação Nacional da Indústria (CNI)",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Confederação Nacional da Indústria (CNI)",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Segundo a Confederação Nacional da Indústria (CNI), o aumento dos repasses ao Sistema S poderá resultar no corte de 300 mil vagas em cursos do Serviço Nacional de Aprendizagem Industrial (Senai).",
+     "paragrafo": "P16",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresenta o contraponto de uma entidade empresarial sobre os impactos negativos das medidas.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico",
+     "favorece": "Confederação Nacional da Indústria (CNI)",
+     "desfavorece": "Governo Federal"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "da147425a0da",
+   "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2027/01/01/governador-reduz-pena-de-prisao-perpetua-de-brendan-dassey-da-serie-making-a-murderer.ghtml",
+   "titulo": "Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer'",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de decisão de clemência de um governador e das reações sobre segurança pública e justiça."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 776,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Justiça e proporcionalidade de pena em caso de grande repercussão midiática",
+    "causa": "Confissão sob possível coerção policial na adolescência",
+    "vitima": "Teresa Halbach",
+    "culpado": "Brendan Dassey",
+    "solucao": "Redução da pena pelo governador",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O relato de um ato executivo controverso apresenta os dois lados com igualdade de espaço e rigor na atribuição de falas.",
+   "atores": [
+    {
+     "nome": "Tony Evers",
+     "campo": "centro_esquerda"
+    },
+    {
+     "nome": "Brendan Dassey",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Ken Kratz",
+     "campo": "direita"
+    },
+    {
+     "nome": "Familiares da vítima",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Laura Nirider",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 30,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ken Kratz",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": false
+    },
+    {
+     "rotulo": "Brendan Dassey",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 47,
+     "ultima": false
+    },
+    {
+     "rotulo": "Jennifer Camp",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 43,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 31
+   },
+   "falas": 11,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "509ae9ac6c6b",
+   "url": "https://www.moneytimes.com.br/mega-da-virada-2026-rateio-ganhadores-rsgp/",
+   "titulo": "Uma aposta simples e 6 bolões com quase 300 ganhadores dividem prêmio de R$ 905 milhões da Mega da Virada de 2026",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Resultado de sorteio da loteria sem implicações político-ideológicas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 171,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhum",
+    "vitima": "Nenhum",
+    "culpado": "Nenhum",
+    "solucao": "Nenhum",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto estritamente informativo sobre resultados de loteria.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "53803c0348a2",
+   "url": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-faz-290-milionarios-rsgp/",
+   "titulo": "Mega da Virada de 2026 faz 290 milionários de uma vez só",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Divulgação de resultado da Mega da Virada com chamadas comerciais secundárias."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 307,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum",
+    "causa": "Nenhum",
+    "vitima": "Nenhum",
+    "culpado": "Nenhum",
+    "solucao": "Nenhum",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Notícia puramente utilitária de sorteio.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2e16ca6c721a",
+   "url": "https://www.cnnbrasil.com.br/politica/pela-primeira-vez-brasil-tera-posse-presidencial-em-5-de-janeiro-veja-roteiro-completo/",
+   "titulo": "Pela primeira vez, Brasil terá posse presidencial em 5 de janeiro; veja roteiro completo",
+   "veiculo": "CNN Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a mudança histórica na data de posse presidencial e o roteiro do evento."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1126,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Logística e conflito de datas nas posses presidenciais",
+    "causa": "Proximidade com o feriado de Ano Novo",
+    "vitima": "Nenhum",
+    "culpado": "Nenhum",
+    "solucao": "Mudança da data de posse para 5 de janeiro via Emenda Constitucional",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "A reportagem relata o histórico das datas de posse de forma totalmente imparcial e factual.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Carlos Sampaio",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "472e9e03925a",
+   "url": "https://www.infomoney.com.br/mundo/presidente-ira-promete-resposta-esmagadora-eua-israel/",
+   "titulo": "“Resposta será esmagadora”: presidente do Irã reage a ataques de EUA e Israel",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "O texto cobre reações geopolíticas de alto nível entre o Irã, os EUA e Israel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 271 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 271,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares de EUA e Israel contra o território iraniano.",
+    "causa": "Conflito geopolítico em andamento e retomada de bombardeios.",
+    "vitima": "População e governo do Irã.",
+    "culpado": "Estados Unidos e Israel.",
+    "solucao": "Resposta militar esmagadora e resistência nacional.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata declarações oficiais do líder iraniano de forma direta e sem juízos de valor da redação, mantendo o padrão usual para cobertura de governos estrangeiros em conflito.",
+   "atores": [
+    {
+     "nome": "Masoud Pezeshkian",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Estados Unidos e Israel",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "presidente do Irã, Masoud Pezeshkian",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 46,
+    "direita": 0
+   },
+   "falas": 7,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c7279f1d2edf",
+   "url": "https://www.poder360.com.br/poder-internacional/guerra-dos-eua-contra-ira-dura-10-meses-e-tem-ao-menos-3-600-mortos/",
+   "titulo": "Guerra dos EUA contra Irã dura 10 meses e tem ao menos 3.600 mortos",
+   "veiculo": "Poder360",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Trata de balanço de baixas e andamento diplomático/militar de guerra envolvendo EUA, Israel e Irã."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 328,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra prolongada e com milhares de mortes entre EUA/Israel e Irã.",
+    "causa": "Ofensivas militares iniciadas em fevereiro de 2026.",
+    "vitima": "Pessoas mortas e afetadas pelo conflito.",
+    "culpado": "Lados em conflito (EUA, Israel e Irã).",
+    "solucao": "Acordo diplomático ou cessar-fogo.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto apresenta dados de múltiplos lados (Hrana, Pentágono, governo israelense, governo iraniano) de forma balanceada e neutra.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo do Irã",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Hrana",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Pentágono",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ministério da Saúde de Israel",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "98b222c14721",
+   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/light-superou-limite-da-aneel-para-durao-de-apages-em-seis-de-dez-meses-durante-2026.ghtml",
+   "titulo": "Light superou limite da Aneel para duração de apagões em seis de dez meses durante 2026",
+   "veiculo": "Valor Econômico",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "aneel-faz-fiscalizacao-presencial-no-rio-apos-ap",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda a qualidade do serviço de distribuição de energia elétrica e regras regulatórias da Aneel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 752,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Superação de limites regulatórios de duração de apagões e falta de energia para milhares de clientes.",
+    "causa": "Problemas de infraestrutura e eventos climáticos extremos.",
+    "vitima": "Consumidores sem energia elétrica.",
+    "culpado": "Light.",
+    "solucao": "Regras mais rígidas e penalizações tarifárias pela Aneel.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A notícia relata dados públicos da Aneel e falhas operacionais da concessionária com base estritamente documental e estatística, sem viés ideológico partidário.",
+   "atores": [
+    {
+     "nome": "Light",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Aneel",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Aneel",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f9c637510ee6",
+   "url": "https://c-level.folha.uol.com.br/ia/2027/01/gigantes-da-ia-terao-de-relatar-rapidamente-falhas-de-seguranca-sob-novas-leis-estaduais-dos-eua.shtml",
+   "titulo": "Gigantes da IA terão de relatar rapidamente falhas de segurança sob novas leis estaduais dos EUA",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Tecnologia & Negócios",
+   "secao": "tecnologia",
+   "materia": "leis-estaduais-entram-em-vigor-nos-eua-e-obrigam",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Trata de novas leis estaduais de regulação de inteligência artificial nos EUA e o embate com o governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 567,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Riscos associados ao desenvolvimento de modelos avançados de inteligência artificial sem regulação federal forte.",
+    "causa": "Falta de leis federais unificadas e avanço de normas estaduais restritivas.",
+    "vitima": "Público e segurança geral expostos a falhas de IA.",
+    "culpado": "Empresas de IA e governo federal relutante em impor regras.",
+    "solucao": "Leis estaduais e federais exigindo relatórios rigorosos e auditorias.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto expõe tanto os argumentos dos defensores da regulação (Nova York, democratas) quanto a posição contrária da Casa Branca e das empresas de tecnologia de forma equilibrada.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Democratas / Governos estaduais (Nova York e Illinois)",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "governadora de Nova York, Kathy Hochul",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 26,
+     "ultima": false
+    },
+    {
+     "rotulo": "presidente",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 26,
+    "direita": 15
+   },
+   "falas": 3,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2e305513b138",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/02/aviao-pousa-de-nariz-nos-eua-apos-falha-no-trem-de-pouso-5-pessoas-ficaram-feridas.ghtml",
+   "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata de um acidente aéreo sem vítimas fatais e sem implicações político-ideológicas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 60,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 213,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Falha mecânica em trem de pouso de aeronave resultando em pouso de emergência.",
+    "causa": "Problema mecânico no trem de pouso dianteiro.",
+    "vitima": "Passageiros feridos.",
+    "culpado": "nenhum",
+    "solucao": "Desembarque por escorregadores e atendimento médico aos feridos.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata um fato puramente factual e cotidiano de aviação, sem juízos políticos.",
+   "atores": [
+    {
+     "nome": "JetBlue",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "f582af280eed",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+   "titulo": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "inmet-emite-alerta-de-tempestade-em-21-estados-e",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto relata avisos meteorológicos e ondas de calor emitidos pelo Inmet, sem envolver disputas político-partidárias ou ideológicas."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 379,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Ondas de calor, tempestades e baixa umidade em diversos estados brasileiros.",
+    "causa": "Fenômenos meteorológicos sazonais.",
+    "vitima": "População das áreas atingidas.",
+    "culpado": "Nenhum",
+    "solucao": "Seguir recomendações da Defesa Civil e Inmet.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Por se tratar de uma notícia puramente utilitária e informativa sobre meteorologia, o teste de inversão não se aplica em termos político-ideológicos.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "203cbfb28393",
+   "url": "https://www.moneytimes.com.br/vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-mazv/",
+   "titulo": "Vorcaro recebe alta e volta à Papudinha após dois dias internado com dores abdominais",
+   "veiculo": "Money Times",
+   "editoria": "Jurídico & Regulação",
+   "secao": "juridico",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes"
+    ],
+    "justificativa": "Trata da situação jurídica de um ex-banqueiro preso e envolve menções a ministros do Supremo Tribunal Federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 315,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Problemas de saúde de preso investigado por crimes financeiros.",
+    "causa": "Quadro clínico que exigiu internação e biópsia.",
+    "vitima": "Daniel Vorcaro",
+    "culpado": "Nenhum atribuído pela redação",
+    "solucao": "Retorno ao presídio e continuidade do tratamento médico.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto relata fatos de cobertura policial e judicial de forma neutra, mantendo o mesmo tom para qualquer investigado.",
+   "atores": [
+    {
+     "nome": "Daniel Vorcaro",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Dias Toffoli",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "André Mendonça",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Hospital DF Star",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 38,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2e7525d85e5a",
+   "url": "https://www.seudinheiro.com/2027/financas-pessoais/numeros-mega-da-virada-de-2026-sorteados-veja-se-voce-acertou-rsgp/",
+   "titulo": "Números da Mega da Virada de 2026 são sorteados; veja se você acertou",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Trata-se de cobertura de loteria (Mega da Virada) e prestação de serviço, sem embates políticos."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 431,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Apuração do resultado do sorteio da Mega da Virada de 2026.",
+    "causa": "Realização do sorteio oficial.",
+    "vitima": "Nenhuma",
+    "culpado": "Nenhum",
+    "solucao": "Divulgação do rateio e das dezenas sorteadas.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Cobertura puramente utilitária de sorteio de loteria; não caberia alteração por viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "92671c785179",
+   "url": "https://www.infomoney.com.br/mercados/aiea-ataque-fordow-ira-informacoes/",
+   "titulo": "Fordow atacada: o que se sabe sobre o risco de contaminação radioativa no Irã",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Envolve conflito geopolítico internacional (Estados Unidos, Israel e Irã) e instalações nucleares."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 223 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 223,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares a instalações nucleares e riscos associados.",
+    "causa": "Retomada do conflito armado entre EUA/Israel e Irã.",
+    "vitima": "População iraniana e estabilidade regional.",
+    "culpado": "EUA e Israel (por iniciarem os bombardeios)",
+    "solucao": "Busca de informações e monitoramento por órgãos internacionais.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto limita-se a relatar de forma factual as notas emitidas pelas agências internacionais e iranianas, sem tomar partido explícito na redação.",
+   "atores": [
+    {
+     "nome": "AIEA",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Governo do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos e Israel",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Agência Internacional de Energia Atômica (AIEA)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Organização de Energia Atômica do Irã (AEOI)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "54eb77d5db39",
+   "url": "https://www.cnnbrasil.com.br/internacional/embaixada-dos-eua-em-bagda-e-alvo-de-ataques-com-drones-diz-iraque/",
+   "titulo": "Embaixada dos EUA em Bagdá é alvo de ataques com drones, diz Iraque",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "geral",
+     "seguranca"
+    ],
+    "justificativa": "Relata ofensiva militar de grande escala envolvendo os Estados Unidos, Israel e o Irã, com desdobramentos regionais."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 82,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 983,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Escalada de guerra com ataques aéreos, de mísseis e drones no Oriente Médio.",
+    "causa": "Ataques conjuntos de EUA e Israel contra o Irã e retaliações cruzadas.",
+    "vitima": "Civis na região afetada por explosões e desabamentos.",
+    "culpado": "Lideranças envolvidas no conflito (EUA, Israel e Irã)",
+    "solucao": "Operações militares prolongadas e medidas defensivas de alerta na região.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A cobertura relata as ações e declarações de ambos os lados do conflito (EUA/Israel e Irã/aliados), mantendo equilíbrio na distribuição dos fatos narrados.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Forças Armadas de Israel",
+     "campo": "centro_direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "gabinete do comandante-em-chefe das Forças Armadas do Iraque",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "fontes",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "uma fonte familiarizada com a operação à CNN Internacional",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 9,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7b4fe62664f5",
+   "url": "https://www1.folha.uol.com.br/mundo/2027/01/caminhao-explode-em-nova-york-e-fere-oito-pessoas.shtml",
+   "titulo": "Caminhão explode em Nova York e fere oito pessoas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Relato factual de explosão acidental em Nova York, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 299,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Explosão de caminhão em Nova York fere oito pessoas.",
+    "causa": "Suspeita de botijão de propano ligado a fogão portátil usado por homem que vivia no veículo.",
+    "vitima": "Oito pessoas feridas, cinco levadas a hospitais.",
+    "culpado": "Homem que operava o fogão, detido.",
+    "solucao": "Investigação policial em curso.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto factual sobre acidente; não há lados políticos a inverter.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "6f93a5f352ae",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+   "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "veiculo": "Agência Brasil",
+   "editoria": "Política",
+   "secao": "politica",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "instituicoes",
+     "economico"
+    ],
+    "justificativa": "Reportagem sobre apoiadores de Lula que pedalam até a posse, com críticas ao agronegócio e à monocultura e celebração da democracia."
+   },
+   "estado": "ok",
+   "T": -16,
+   "rotulo": "Leve à esquerda",
+   "confianca": "media",
+   "motivos_confianca": [
+    "3 critérios concordantes em 2 famílias"
+   ],
+   "resumo": "Leve à esquerda (confiança média). Principais sinais: fontes e espaço (E1), premissas de fundo (E2) e empatia desigual (E3).",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 53,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 1329,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": -6.27,
+    "atores": -9.54,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -6.27,
+    "ENQUADRAMENTO": -5.88,
+    "HUMANIZACAO": -3.66
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Dois gaúchos pedalam 2 mil km para acompanhar a posse de Lula.",
+    "causa": "Promessa feita durante o segundo turno das eleições presidenciais de 2026.",
+    "vitima": "Nenhuma vítima direta; o texto destaca o povo brasileiro e a democracia.",
+    "culpado": "Agronegócio e monocultura, criticados pela dupla.",
+    "solucao": "Celebrar a posse e a democracia.",
+    "motor_moral": "liberdade"
+   },
+   "teste_inversao": "Se os ciclistas fossem apoiadores de um candidato de direita, a Agência Brasil provavelmente não os retrataria com o mesmo tom celebratório nem omitiria contraponto às críticas ao agronegócio; o texto seria mais cético.",
+   "atores": [
+    {
+     "nome": "João Marcelo Pereira dos Santos",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Antônio Pedro Figueiredo",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "João Marcelo Pereira dos Santos",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 248,
+     "ultima": true
+    },
+    {
+     "rotulo": "Antônio Pedro Figueiredo",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 35,
+     "ultima": false
+    },
+    {
+     "rotulo": "A Secretaria de Estado de Segurança Pública do Distrito Federal",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 283,
+    "direita": 0
+   },
+   "falas": 15,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Por outro lado, não mudaram as críticas da dupla ao agronegócio e à monocultura",
+     "paragrafo": "P26",
+     "direcao": "esquerda",
+     "contribuicao": -6.27,
+     "explicacao": "O texto ouve apenas a dupla de apoiadores de Lula e não busca resposta do agronegócio criticado.",
+     "intensidade": 2,
+     "certeza": 0.8,
+     "eixo": "economico",
+     "ressalva": "Reportagem de perfil não exige contraponto setorial."
+    },
+    {
+     "id": "E2",
+     "criterio": "ENQUADRAMENTO",
+     "citacao": "quando havia tensão e ameaça de impedimento da posse de Lula 3.",
+     "paragrafo": "P24",
+     "direcao": "esquerda",
+     "contribuicao": -5.88,
+     "explicacao": "A redação enquadra o período anterior como ameaça à democracia, alinhando-se à narrativa favorável a Lula.",
+     "intensidade": 2,
+     "certeza": 0.75,
+     "eixo": "instituicoes",
+     "favorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "Fato histórico referido pelos entrevistados."
+    },
+    {
+     "id": "E3",
+     "criterio": "HUMANIZACAO",
+     "citacao": "o professor da Escola Técnica Mesquita de Porto Alegre, João Marcelo Pereira dos Santos, de 61 anos, e o ambientalista e educador popular, Antônio Pedro Figueiredo, de 68 anos",
+     "paragrafo": "P3",
+     "direcao": "esquerda",
+     "contribuicao": -3.66,
+     "explicacao": "O texto dá nome, idade, profissão e história aos dois apoiadores de Lula, sem humanizar o lado criticado.",
+     "intensidade": 2,
+     "certeza": 0.7,
+     "eixo": "geral",
+     "favorece": "João Marcelo Pereira dos Santos",
+     "ressalva": "É uma reportagem de perfil, centrada nos entrevistados."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "bd31fee0e7a1",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml",
+   "titulo": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Relato factual de explosão em Manhattan, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 70,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 293,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Explosão de caminhão em Manhattan deixa oito feridos.",
+    "causa": "Investigada como possível acidente.",
+    "vitima": "Oito feridos, dois em estado grave.",
+    "culpado": "Não definido.",
+    "solucao": "Investigação das autoridades.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto factual sobre acidente; não há lados políticos a inverter.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "3a6eedf7fef3",
+   "url": "https://www.moneytimes.com.br/novo-salario-minimo-ja-esta-valendo-veja-valor-do-reajuste-mlem/",
+   "titulo": "Novo salário mínimo já está valendo; confira o valor do reajuste",
+   "veiculo": "Money Times",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "novo-salario-minimo-de-r-1-743-passa-a-valer-nes",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia sobre reajuste do salário mínimo, com fala do presidente Lula e explicação da política de valorização."
+   },
+   "estado": "ok",
+   "T": -5,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 76,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 342,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": -4.71,
+    "divergente": false
+   },
+   "por_eixo": {
+    "economico": -4.71
+   },
+   "criterios": {
+    "FONTES": -2.75,
+    "LEXICO": -1.96,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Reajuste do salário mínimo para R$ 1.743.",
+    "causa": "Política de valorização e revisão do PIB de 2025.",
+    "vitima": "Trabalhadores, aposentados e beneficiários do BPC.",
+    "culpado": "Nenhum.",
+    "solucao": "Reajuste acima da inflação.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o reajuste fosse anunciado por um governo de direita, o texto provavelmente seria semelhante na parte factual, mas poderia incluir mais vozes críticas ao gasto público.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "o presidente Luiz Inácio Lula da Silva",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 53,
+     "ultima": true
+    },
+    {
+     "rotulo": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 53,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Em pronunciamento no dia 24 de dezembro de 2026, o presidente Luiz Inácio Lula da Silva afirmou:",
+     "paragrafo": "P5",
+     "direcao": "esquerda",
+     "contribuicao": -2.75,
+     "explicacao": "O texto dá espaço à fala presidencial sem ouvir críticos ou especialistas independentes sobre o reajuste.",
+     "intensidade": 1,
+     "certeza": 0.7,
+     "eixo": "economico",
+     "favorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "Notícia de serviço sobre decreto pode se limitar à fonte oficial."
+    },
+    {
+     "id": "E2",
+     "criterio": "LEXICO",
+     "citacao": "O reajuste do salário mínimo segue uma política de valorização",
+     "paragrafo": "P7",
+     "direcao": "esquerda",
+     "contribuicao": -1.96,
+     "explicacao": "A redação adota o termo 'política de valorização', associado à narrativa governista, em vez de descrever apenas o cálculo.",
+     "intensidade": 1,
+     "certeza": 0.6,
+     "eixo": "economico",
+     "favorece": "Luiz Inácio Lula da Silva",
+     "ressalva": "É o nome oficial da política."
+    },
+    {
+     "id": "E3",
+     "criterio": "NUMEROS",
+     "citacao": "O montante é R$ 2 acima da previsão de R$ 1.741 apresentada no Projeto de Lei Orçamentária Anual (PLOA) de 2027.",
+     "paragrafo": "P4",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto contextualiza o valor com fonte, base e período, sinal de apuração equilibrada.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "67487c5d4e6b",
+   "url": "https://www.seudinheiro.com/2027/economia/petrobras-anuncia-reducao-de-209-no-preco-do-qav-para-distribuidoras-davs/",
+   "titulo": "Petrobras anuncia redução de 20,9% no preço do Querosene de Aviação para distribuidoras",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "petrobras-reduz-precos-medios-do-querosene-de-av",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Notícia econômica sobre redução do preço do querosene de aviação pela Petrobras, sem debate político explícito."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 241 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 241,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Redução de 20,9% no preço do QAV.",
+    "causa": "Ajuste contratual após aumentos por tensões geopolíticas.",
+    "vitima": "Companhias aéreas e distribuidoras.",
+    "culpado": "Tensões geopolíticas.",
+    "solucao": "Redução anunciada pela Petrobras.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Texto factual sobre preço de combustível; não há lados políticos a inverter.",
+   "atores": [],
+   "fontes": [
+    {
+     "rotulo": "a empresa",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, segundo informou a empresa nessa sexta-feira (1).",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O percentual é atribuído à fonte e datado, sem carga avaliativa.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "de2b3561878c",
+   "url": "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/",
+   "titulo": "Irã ameaça destruir terminais que receberem petroleiros no Golfo, diz mídia estatal",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Cobertura de tensões geopolíticas envolvendo ameaças iranianas e retaliações militares com os EUA e Israel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 310,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Escalada de conflito e ameaças ao tráfego de petroleiros no Golfo Pérsico.",
+    "causa": "Retomada de bombardeios entre EUA/Israel e Irã.",
+    "vitima": "Mercado de petróleo e embarcações na região.",
+    "culpado": "Governos do Irã, Estados Unidos e Israel.",
+    "solucao": "Não apontada de forma clara.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto descreve fatos e declarações de ambos os lados do conflito de maneira simétrica.",
+   "atores": [
+    {
+     "nome": "Guarda Revolucionária do Irã",
+     "campo": "direita"
+    },
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "emissora estatal iraniana IRIB",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 19,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 19
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "afirmou a IRIB, citando a Guarda Revolucionária.",
+     "paragrafo": "P3",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo neutro de atribuição para relatar o comunicado.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "2535a76f4089",
+   "url": "https://www.cnnbrasil.com.br/internacional/ira-diz-que-atacara-qualquer-petroleiro-que-atracar-nos-golfos-persico-e-de-oma-no-fim-da-tarde-de-sabado/",
+   "titulo": "Irã diz que atacará qualquer petroleiro que atracar nos golfos Pérsico e de Omã no fim da tarde de sábado",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "instituicoes",
+     "geral"
+    ],
+    "justificativa": "Notícia sobre retaliações iranianas e conflito armado no Oriente Médio."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 234 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 61,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 234,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ameaças iranianas ao tráfego de petróleo em resposta a ataques estrangeiros.",
+    "causa": "Bombardeios de EUA e Israel contra o Irã.",
+    "vitima": "População civil e infraestrutura no Irã.",
+    "culpado": "Estados Unidos e Israel.",
+    "solucao": "Cessação dos ataques contra infraestruturas.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A abordagem é estritamente descritiva dos comunicados oficiais.",
+   "atores": [
+    {
+     "nome": "Guarda Revolucionária do Irã",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "agência de notícias semioficial iraniana Mehr",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 48,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 48
+   },
+   "falas": 4,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "O Irã afirmou que atacará",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo de atribuição neutro para relatar a posição iraniana.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "c642159e4f3a",
+   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml",
+   "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "petrobras-reduz-precos-medios-do-querosene-de-av",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Anúncio de redução de preços de combustível pela estatal Petrobras."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 226 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 226,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Oscilações nos custos do querosene de aviação.",
+    "causa": "Aplicação de fórmula paramétrica contratual.",
+    "vitima": "Consumidores e setor de transporte aéreo.",
+    "culpado": "Nenhum apontado.",
+    "solucao": "Redução de preços pela Petrobras.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Texto puramente corporativo e informativo.",
+   "atores": [
+    {
+     "nome": "Petrobras",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "a companhia",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 51,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "disse a companhia",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Atribuição neutra da fala da empresa.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "df98f4364ee8",
+   "url": "https://www1.folha.uol.com.br/mundo/2027/01/numero-de-mortos-na-caxemira-indiana-sobe-para-72-apos-avalanche.shtml",
+   "titulo": "Número de mortos na Caxemira indiana sobe para 72 após avalanche",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Cobertura de desastre natural (avalanche) na Caxemira indiana."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 88,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 472,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "VERBOS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Mortes e desaparecimentos decorrentes de avalanche na Caxemira.",
+    "causa": "Tempestade de inverno extrema e neve profunda.",
+    "vitima": "Moradores de vilarejos soterrados.",
+    "culpado": "Nenhum.",
+    "solucao": "Esforços de resgate do Exército e autoridades.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Tratando-se de catástrofe natural, o relato é estritamente factual.",
+   "atores": [
+    {
+     "nome": "Governo de Jammu e Caxemira",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Omar Abdullah",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 20,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "VERBOS",
+     "citacao": "informou o Exército do país",
+     "paragrafo": "P2",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Uso de verbo neutro de atribuição.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "aad717cb5cbc",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+   "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "Relato detalhado dos esforços de resgate após avalanche na Caxemira."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 81,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 664,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "HUMANIZACAO": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Isolamento de vilarejo e vítimas após avalanche.",
+    "causa": "Nevasca severa na região da Caxemira.",
+    "vitima": "Moradores do vilarejo soterrado.",
+    "culpado": "Nenhum.",
+    "solucao": "Resgate por moradores e forças militares.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A narrativa humanizada foca em relatos locais de forma padrão para coberturas de tragédias.",
+   "atores": [
+    {
+     "nome": "Moradores locais",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Abdul Qayoom",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 15,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "HUMANIZACAO",
+     "citacao": "Abdul Qayoom, morador do vilarejo vizinho de Hussangam, foi um dos primeiros a chegar",
+     "paragrafo": "P12",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Destaque humanizado para a atuação de um morador no resgate.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "geral",
+     "favorece": "Moradores locais",
+     "ressalva": "Prática comum em reportagens de tragédias para ilustrar o impacto humano."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "355ea27d92eb",
+   "url": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
+   "titulo": "Confira os números da Mega da Virada de 2026",
+   "veiculo": "Money Times",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [
+     "geral"
+    ],
+    "justificativa": "O texto apresenta apenas informações utilitárias sobre o sorteio e as regras da Mega da Virada, sem conflito político-ideológico."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao_se_aplica",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 260,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Nenhum problema político.",
+    "causa": "Nenhuma causa política.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Nenhuma.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "O texto é estritamente informativo e utilitário, tratando de um sorteio de loteria sem viés político.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c71aca3d08fd",
+   "url": "https://www.seudinheiro.com/2027/internacional/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos-davs/",
+   "titulo": "Carros chineses são barrados dos EUA: Trump sanciona lei que que restringe entrada no país por no mínimo 15 anos",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda sanções econômicas e geopolíticas adotadas pelo governo dos EUA contra a China, envolvendo protecionismo e comércio internacional."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 94,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 447,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "A concorrência de veículos chineses baratos para a indústria automobilística dos Estados Unidos.",
+    "causa": "O avanço das exportações de veículos elétricos da China.",
+    "vitima": "Montadoras americanas.",
+    "culpado": "Práticas comerciais chinesas / avanço tecnológico chinês.",
+    "solucao": "Proibição de veículos chineses no mercado americano por pelo menos 15 anos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se os papéis fossem invertidos, o texto manteria a mesma estrutura factual ao relatar restrições comerciais entre potências.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Governo da China",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "porta-voz da chancelaria, Mao Ning",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "dc0b54496c91",
+   "url": "https://www.cnnbrasil.com.br/internacional/paises-do-golfo-relatam-interceptacoes-enquanto-ira-afirma-ter-atacado-instalacoes-militares-dos-eua/",
+   "titulo": "Países do Golfo relatam interceptações enquanto Irã afirma ter atacado instalações militares dos EUA",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Cobre conflito militar envolvendo o Irã, países do Golfo, EUA e Israel."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 246 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 87,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 246,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Escalada de conflito militar na região do Golfo com ataques cruzados.",
+    "causa": "Bombardeios prévios de EUA e Israel contra o território iraniano.",
+    "vitima": "Instalações militares na região.",
+    "culpado": "Governo iraniano e forças aliadas aos EUA/Israel.",
+    "solucao": "Não apontada.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "A notícia relata de forma neutra as alegações de ambos os lados e a impossibilidade de checagem independente.",
+   "atores": [
+    {
+     "nome": "Guarda Revolucionária Islâmica do Irã",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos e Israel",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Guarda Revolucionária Islâmica do Irã (IRGC)",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 8,
+     "ultima": false
+    },
+    {
+     "rotulo": "Forças de Defesa de Israel",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 10,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ea617b850db2",
+   "url": "https://www.infomoney.com.br/mundo/chefe-seguranca-ira-promete-atingir-eua/",
+   "titulo": "Chefe de segurança do Irã promete atingir EUA como nunca na história",
+   "veiculo": "InfoMoney",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Relata declaração de autoridade de segurança do Irã prometendo retaliação aos EUA após bombardeios."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "10 critérios avaliados",
+    "texto com 222 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 10 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 73,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "nao_se_aplica",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 222,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 10,
+   "enquadramento": {
+    "problema": "Ameaça de escalada militar e ataques contra os Estados Unidos.",
+    "causa": "Retomada de bombardeios americanos e israelenses contra o Irã.",
+    "vitima": "População e Estado iraniano.",
+    "culpado": "Estados Unidos e aliados.",
+    "solucao": "Resistência armada e atualização de alvos militares.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto limita-se a relatar o pronunciamento oficial de uma autoridade estrangeira sem adotar o discurso como verdade da redação.",
+   "atores": [
+    {
+     "nome": "Mohsen Rezaei",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Estados Unidos",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Mohsen Rezaei, secretário do Conselho Supremo de Segurança Nacional do Irã",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 33,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 5,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "7e941d4c0229",
+   "url": "https://valor.globo.com/legislacao/noticia/2027/01/01/comecam-a-valer-as-novas-regras-para-licenca-paternidade-entenda.ghtml",
+   "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
+   "veiculo": "Valor Econômico",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "novas-regras-da-licenca-paternidade-entram-em-vi",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico",
+     "costumes"
+    ],
+    "justificativa": "Trata de nova legislação sobre licença-paternidade, impactos nas empresas e regras trabalhistas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 425,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de adaptação das empresas às novas regras de licença-paternidade.",
+    "causa": "Entrada em vigor da nova legislação trabalhista.",
+    "vitima": "Nenhuma.",
+    "culpado": "Nenhum.",
+    "solucao": "Revisão de políticas internas e adequação da folha de pagamento pelas empresas.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto apresenta orientações técnicas e jurídicas sobre uma mudança legal de forma neutra e informativa.",
+   "atores": [
+    {
+     "nome": "Governo Federal",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "advogada Juliana Krebs Aguiar, head da área trabalhista do Feijó Lopes Advogados",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "4821a51875db",
+   "url": "https://www1.folha.uol.com.br/equilibrioesaude/2027/01/por-que-a-partir-desta-sexta-quem-completar-18-anos-nunca-mais-podera-comprar-cigarros-no-reino-unido.shtml",
+   "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "costumes",
+     "economico"
+    ],
+    "justificativa": "A lei britânica que proíbe a venda de tabaco a novas gerações envolve debate sobre liberdade individual, papel do Estado e mercado ilegal, com dimensão político-ideológica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1203,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Proibição da venda de tabaco a pessoas nascidas a partir de 2009 no Reino Unido.",
+    "causa": "Tabagismo como principal causa de mortes e doenças evitáveis e fardo para o NHS.",
+    "vitima": "Gerações futuras e o sistema público de saúde.",
+    "culpado": "O tabagismo e seus efeitos sanitários.",
+    "solucao": "Lei que aumenta automaticamente a idade mínima para compra de tabaco.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o governo fosse contrário à proibição e o Instituto Adam Smith a defendesse, o texto provavelmente manteria o contraponto e os mesmos números; a estrutura de ouvir os dois lados não mudaria.",
+   "atores": [
+    {
+     "nome": "Governo britânico",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Instituto Adam Smith",
+     "campo": "direita"
+    },
+    {
+     "nome": "Estudantes entrevistados",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Chris Whitty",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Somen Banerjee",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Michelle Mitchell",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Eugene Spiers",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "governo britânico",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Chris Whitty, principal conselheiro médico da Inglaterra",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 22,
+     "ultima": false
+    },
+    {
+     "rotulo": "Somen Banerjee, diretor de saúde pública do distrito e presidente da Aliança Contra o…",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michelle Mitchell, diretora executiva da Cancer Research UK",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": true
+    },
+    {
+     "rotulo": "O Instituto Adam Smith, entidade que defende o livre mercado",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ross",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 12,
+     "ultima": false
+    },
+    {
+     "rotulo": "George",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 30,
+     "ultima": false
+    },
+    {
+     "rotulo": "Eve",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 24,
+     "ultima": false
+    },
+    {
+     "rotulo": "Anneka",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Kuzi",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 23,
+     "ultima": false
+    },
+    {
+     "rotulo": "Sophie",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": false,
+     "palavras": 18,
+     "ultima": false
+    },
+    {
+     "rotulo": "Eugene Spiers, diretor do ensino médio",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 1,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 14,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Já alguns criticam que ela pode levar à criação de um mercado negro.",
+     "paragrafo": "P5",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto ouve críticos à lei, contrabalançando os defensores citados.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "cerca de 9,8% dos adultos no Reino Unido fumavam cigarros em 2025, de acordo com a Pesquisa Anual da População",
+     "paragrafo": "P17",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número apresentado com fonte, base e período, permitindo comparar a queda do tabagismo.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "costumes"
+    },
+    {
+     "id": "E3",
+     "criterio": "FONTES",
+     "citacao": "O Instituto Adam Smith, entidade que defende o livre mercado, afirma que a proibição é contra princípios de liberdades pessoais",
+     "paragrafo": "P36",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Fonte crítica à proibição é identificada e ouvida, garantindo contraponto.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "costumes",
+     "ressalva": "O rótulo ideológico da fonte é explícito, mas não distorce a fala."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "e2fa76da29aa",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+   "titulo": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "costumes",
+     "economico"
+    ],
+    "justificativa": "A proibição britânica envolve liberdade individual, saúde pública e risco de comércio ilegal, com dimensão político-ideológica."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 75,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "nao",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 529,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0,
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Proibição da venda de cigarros a pessoas nascidas a partir de 2009 no Reino Unido.",
+    "causa": "Tabagismo e dependência entre jovens.",
+    "vitima": "Jovens e o sistema público de saúde.",
+    "culpado": "O tabaco e seus efeitos sanitários.",
+    "solucao": "Lei que impede a venda legal de tabaco às novas gerações.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "Se o governo fosse contrário à proibição e os comerciantes a defendessem, o texto provavelmente manteria o contraponto e os mesmos dados; a estrutura não mudaria.",
+   "atores": [
+    {
+     "nome": "Governo britânico",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Michelle Mitchell / Cancer Research UK",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Fabricantes de cigarros e comerciantes",
+     "campo": "indefinido"
+    },
+    {
+     "nome": "Associação de Lojas de Conveniência do Reino Unido",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "governo britânico",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Michelle Mitchell, diretora-executiva da organização",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": true
+    },
+    {
+     "rotulo": "Fabricantes de cigarros e comerciantes",
+     "campo": "indefinido",
+     "anonima": true,
+     "vinculo": false,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Associação de Lojas de Conveniência do Reino Unido",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "agência de notícias Reuters",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Cancer Research UK",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Fabricantes de cigarros e comerciantes alertam que a proibição pode estimular o comércio ilegal de tabaco",
+     "paragrafo": "P14",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto dá espaço a críticos da proibição, contrabalançando a visão do governo.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "economico"
+    },
+    {
+     "id": "E2",
+     "criterio": "NUMEROS",
+     "citacao": "O governo estima que o tabagismo provoque cerca de 75 mil mortes por ano no Reino Unido.",
+     "paragrafo": "P11",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Número atribuído ao governo, com período anual, contextualizando o problema.",
+     "intensidade": 1,
+     "certeza": 0.8,
+     "eixo": "costumes",
+     "ressalva": "É estimativa oficial sem detalhamento metodológico."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "0a2ff89fa0e7",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste",
+   "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+   "veiculo": "Agência Brasil",
+   "editoria": "Natureza & Meio Ambiente",
+   "secao": "natureza",
+   "materia": "inmet-emite-alerta-de-tempestade-em-21-estados-e",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Previsão meteorológica sem dimensão político-ideológica ou disputa pública."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 635,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Previsão de chuvas acima da média em algumas regiões e abaixo em outras.",
+    "causa": "Condições meteorológicas previstas pelo Inmet.",
+    "vitima": "População das regiões afetadas.",
+    "culpado": "nenhum",
+    "solucao": "nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica; o texto não tem dimensão político-ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "10bc91c25fc7",
+   "url": "https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/",
+   "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+   "veiculo": "Money Times",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "petrobras-reduz-precos-medios-do-querosene-de-av",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Anúncio de redução de preço de combustível pela Petrobras, sem debate político-ideológico."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 92,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 150,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Redução de 20,9% no preço do QAV para distribuidoras.",
+    "causa": "Ajustes contratuais mensais após aumentos anteriores.",
+    "vitima": "Companhias aéreas, que têm no QAV um dos principais custos.",
+    "culpado": "Tensões geopolíticas que haviam pressionado os preços.",
+    "solucao": "Redução anunciada pela Petrobras.",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica; o texto não tem dimensão político-ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 1,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "abe357deaa0b",
+   "url": "https://www.seudinheiro.com/2027/economia/mega-da-virada-sorteio-ao-vivo-rsgp/",
+   "titulo": "Chegou a hora da Mega da Virada de 2026; assista aqui ao sorteio ao vivo",
+   "veiculo": "Seu Dinheiro",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "nenhuma",
+    "eixos": [],
+    "justificativa": "Cobertura de sorteio da Mega da Virada, sem dimensão político-ideológica."
+   },
+   "estado": "nao_se_aplica",
+   "T": null,
+   "rotulo": "Não se aplica",
+   "confianca": null,
+   "motivos_confianca": [],
+   "resumo": "Não se aplica: o texto não tem dimensão político-ideológica relevante.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 80,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "nao_se_aplica",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 329,
+   "cortado": false,
+   "decomposicao": null,
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 0,
+   "enquadramento": {
+    "problema": "Sorteio da Mega da Virada de 2026.",
+    "causa": "Realização do concurso especial de ano-novo da Caixa.",
+    "vitima": "nenhuma",
+    "culpado": "nenhum",
+    "solucao": "nenhuma",
+    "motor_moral": "nenhum"
+   },
+   "teste_inversao": "Não se aplica; o texto não tem dimensão político-ideológica.",
+   "atores": [],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "ffa5ea4bddaa",
+   "url": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
+   "titulo": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-eleva-tarifas-para-35-sobre-automoveis-do",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "O texto aborda a imposição de tarifas comerciais por Donald Trump ao Canadá e a reação do primeiro-ministro Mark Carney."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 84,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 312,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Imposição de tarifas de 35% sobre automóveis e autopeças do Canadá pelos EUA.",
+    "causa": "Fracasso em alcançar um novo acordo comercial antes do prazo estabelecido.",
+    "vitima": "Indústria automotiva norte-americana e famílias canadenses.",
+    "culpado": "Governo dos EUA (segundo o Canadá) / Governo do Canadá (segundo os EUA).",
+    "solucao": "Negociação de um novo acordo comercial ou cooperação entre aliados.",
+    "motor_moral": "soberania_nacional"
+   },
+   "teste_inversao": "Se os papéis estivessem invertidos, o tratamento editorial seria o mesmo, pois o texto alterna citações diretas e verbos de atribuição neutros para ambos os lados.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Mark Carney",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O porta-voz da Casa Branca, Matthew Middleton",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 59,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mark Carney, primeiro-ministro do Canadá",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 50,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 50,
+    "direita": 59
+   },
+   "falas": 6,
+   "evidencias": [],
+   "descartadas": 2
+  },
+  {
+   "id": "7662ebd4708e",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
+   "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Brasil · Economia",
+   "secao": "brasil",
+   "materia": "novo-salario-minimo-de-r-1-743-passa-a-valer-nes",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "media",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata do reajuste do salário mínimo pelo governo federal e seus impactos em benefícios sociais e previdenciários."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "9 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 9 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "nao_se_aplica",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1025,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0.0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "NUMEROS": 0.0
+   },
+   "aplicaveis": 9,
+   "enquadramento": {
+    "problema": "Necessidade de atualização anual do piso salarial frente à inflação e crescimento econômico.",
+    "causa": "Regra fiscal em vigor e índices macroeconômicos (INPC e PIB).",
+    "vitima": "Trabalhadores e aposentados que recebem o piso nacional.",
+    "culpado": "Nenhum",
+    "solucao": "Reajuste do salário mínimo via decreto presidencial.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "A notícia é eminentemente descritiva e técnica, focando em dados de reajuste econômico sem viés partidário evidente.",
+   "atores": [
+    {
+     "nome": "Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "NUMEROS",
+     "citacao": "Aumento é de R$ 122 ante piso de 2026 e representa alta 7,5%, com ganho real de 4,89%",
+     "paragrafo": "P1",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "Apresentação clara de dados numéricos com base e período definidos.",
+     "intensidade": 1,
+     "certeza": 1.0,
+     "eixo": "economico",
+     "favorece": "Luiz Inácio Lula da Silva"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "83b257a150c4",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml",
+   "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Relata operação militar contra narcotraficantes na Colômbia sob a gestão do presidente de direita Abelardo de La Espriella."
+   },
+   "estado": "ok",
+   "T": -1,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 65,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 302,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -1.31,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "ROTULOS": -1.31
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Violência gerada por grupos narcotraficantes e guerrilhas na Colômbia.",
+    "causa": "Atuação de organizações criminosas dedicadas ao tráfico e extorsão.",
+    "vitima": "População civil e forças de segurança afetadas pela violência.",
+    "culpado": "Grupos narcotraficantes e guerrilhas (ELN).",
+    "solucao": "Ofensivas militares e reforço da presença das forças de segurança.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "Se o governante fosse de esquerda, a menção explícita à orientação ideológica na introdução da notícia sobre segurança pública poderia ser suprimida ou tratada de outra forma.",
+   "atores": [
+    {
+     "nome": "Abelardo de La Espriella",
+     "campo": "direita"
+    },
+    {
+     "nome": "Autodefesas Conquistadoras da Serra Nevada",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "presidente Abelardo de La Espriella",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 25,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 25
+   },
+   "falas": 3,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "ROTULOS",
+     "citacao": "O líder de direita enfrenta a pior onda de violência",
+     "paragrafo": "P4",
+     "direcao": "esquerda",
+     "contribuicao": -1.31,
+     "explicacao": "Identificação ideológica explícita do presidente na voz da redação ('líder de direita').",
+     "intensidade": 1,
+     "certeza": 0.4,
+     "eixo": "seguranca",
+     "desfavorece": "Abelardo de La Espriella",
+     "ressalva": "Contextualiza a linha política do governante."
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "18fe525cd68f",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-eua-atingiram-local-onde-estava-o-lider-supremo-do-ira-mojtaba-khamenei/",
+   "titulo": "Trump: EUA atingiram local onde estava o Líder Supremo do Irã, Mojtaba Khamenei",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-02",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda ataques militares conjuntos dos EUA e Israel contra lideranças iranianas."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "media",
+   "motivos_confianca": [
+    "11 critérios avaliados",
+    "texto com 153 palavras (alta exige 300)"
+   ],
+   "resumo": "Equilibrado (confiança média): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 70,
+    "rotulo": "Regular",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 153,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Conflito militar internacional e ataques contra lideranças iranianas.",
+    "causa": "Ações coordenadas entre EUA e Israel.",
+    "vitima": "Altos funcionários iranianos atingidos pelos ataques.",
+    "culpado": "Governo do Irã / Liderança iraniana (implícito pela perspectiva dos EUA).",
+    "solucao": "Verificação do desfecho dos ataques e localização de corpos.",
+    "motor_moral": "ordem_autoridade"
+   },
+   "teste_inversao": "O texto relata declarações oficiais de forma direta e sem juízos de valor da redação, mantendo o mesmo tom para qualquer líder envolvido.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Mojtaba Khamenei",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "O presidente dos Estados Unidos, Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 18,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 18
+   },
+   "falas": 4,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "9f50c30b906f",
+   "url": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-israelenses-matam-ao-menos-18-em-gaza-maior-nmero-de-vtimas-em-um-dia-sob-eisenkot.ghtml",
+   "titulo": "Ataques israelenses deixam maior número de vítimas em Gaza em um dia sob Eisenkot",
+   "veiculo": "Valor Econômico",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "ataques-de-israel-em-gaza-matam-ate-20-palestino",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "geral"
+    ],
+    "justificativa": "Trata de ataques militares israelenses em Gaza e suas consequências humanitárias e de vítimas sob o governo de Gadi Eisenkot."
+   },
+   "estado": "ok",
+   "T": -4,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 85,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 464,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": -3.53,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": -3.53
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Elevado número de vítimas civis em Gaza decorrente de ataques militares israelenses.",
+    "causa": "Conflito contínuo e pressão para o desarmamento do Hamas.",
+    "vitima": "Civis palestinos, incluindo mulheres, crianças e paramédicos.",
+    "culpado": "Forças israelenses / Hamas (conforme o contexto da guerra).",
+    "solucao": "Esforços diplomáticos limitados e desmilitarização de Gaza.",
+    "motor_moral": "cuidado_igualdade"
+   },
+   "teste_inversao": "O texto busca equilibrar dados de baixas fornecidos por autoridades palestinas com a perspectiva militar israelense e a recusa de comentários, mantendo o padrão jornalístico.",
+   "atores": [
+    {
+     "nome": "Gadi Eisenkot",
+     "campo": "direita"
+    },
+    {
+     "nome": "Hamas",
+     "campo": "indefinido"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "autoridades palestinas / autoridades de saúde palestinas",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "um porta-voz do serviço de emergência da Defesa Civil palestina",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "As Forças Armadas israelenses não responderam imediatamente a um pedido de comentário.",
+     "paragrafo": "P6",
+     "direcao": "esquerda",
+     "contribuicao": -3.53,
+     "explicacao": "Registro padrão de que o lado israelense foi procurado mas não respondeu de imediato, garantindo o contraditório.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca",
+     "desfavorece": "Gadi Eisenkot"
+    }
+   ],
+   "descartadas": 0
+  },
+  {
+   "id": "02bc14992479",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/eua-elevam-tarifa-sobre-carros-canadenses-e-intensificam-guerra-comercial.shtml",
+   "titulo": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "trump-eleva-tarifas-para-35-sobre-automoveis-do",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico",
+     "instituicoes"
+    ],
+    "justificativa": "Aborda conflito comercial internacional, tarifas e relações diplomáticas entre Estados Unidos, Canadá e China."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1163,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Guerra comercial e imposição de tarifas entre EUA e Canadá.",
+    "causa": "Politicas protecionistas de Trump e acusações mútuas sobre violação de acordos comerciais.",
+    "vitima": "Trabalhadores e indústrias automotivas canadenses e americanas.",
+    "culpado": "Governos de Trump e Carney, dependendo da perspectiva.",
+    "solucao": "Negociações para alcançar um acordo comercial.",
+    "motor_moral": "Ordem_autoridade e protecionismo econômico."
+   },
+   "teste_inversao": "Se as políticas fossem de sinal contrário, a estrutura da notícia seria mantida, pois relata fatos e declarações oficiais de ambas as partes.",
+   "atores": [
+    {
+     "nome": "Donald Trump",
+     "campo": "direita"
+    },
+    {
+     "nome": "Mark Carney",
+     "campo": "centro_esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Casa Branca",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 16,
+     "ultima": false
+    },
+    {
+     "rotulo": "Donald Trump",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 8,
+     "ultima": false
+    },
+    {
+     "rotulo": "Mark Carney",
+     "campo": "centro_esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 44,
+     "ultima": false
+    },
+    {
+     "rotulo": "Ron Wyden",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 29,
+     "ultima": false
+    },
+    {
+     "rotulo": "Kelly Ann Shaw",
+     "campo": "centro_direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 46,
+     "ultima": false
+    },
+    {
+     "rotulo": "Flavio Volpe",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 3,
+     "ultima": false
+    },
+    {
+     "rotulo": "Matt Blunt",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 4,
+     "ultima": false
+    },
+    {
+     "rotulo": "Matthew Middleton",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 42,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 73,
+    "direita": 112
+   },
+   "falas": 15,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "b25bebad9b04",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml",
+   "titulo": "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo",
+   "veiculo": "g1",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "",
+   "origem": "cobertura comparada",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "baixa",
+    "eixos": [
+     "costumes",
+     "geral"
+    ],
+    "justificativa": "Discurso de Ano Novo do Papa abordando paz, tecnologia e poder, sem disputa partidária direta."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 93,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "nao_se_aplica",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 459,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Conflitos mundiais e busca desenfreada por poder e tecnologia.",
+    "causa": "Arrogância humana e adoração ao poder.",
+    "vitima": "Humanidade e vítimas de conflitos e escravidão moderna.",
+    "culpado": "Falta de compaixão e busca por superioridade.",
+    "solucao": "Trabalhar para superar divisões e construir uma civilização do amor.",
+    "motor_moral": "Cuidado_igualdade"
+   },
+   "teste_inversao": "O texto é estritamente descritivo de um evento religioso e seria redigido da mesma forma.",
+   "atores": [
+    {
+     "nome": "Papa Leão XIV",
+     "campo": "centro"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Papa Leão XIV",
+     "campo": "centro",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 93,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 6,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "c939b6501ab1",
+   "url": "https://www.cnnbrasil.com.br/internacional/ministerio-das-relacoes-exteriores-do-ira-diz-que-ataque-dos-eua-e-violacao-flagrante-da-carta-da-onu/",
+   "titulo": "Ministério das Relações Exteriores do Irã diz que ataque dos EUA é “violação flagrante” da Carta da ONU",
+   "veiculo": "CNN Brasil",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "eua-e-israel-bombardeiam-o-ira-em-ofensiva-ampla",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Cobertura de ataques militares conjuntos de EUA e Israel ao Irã e a resposta diplomática iraniana."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 100,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 1111,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Ataques militares de EUA e Israel contra o Irã.",
+    "causa": "Hostilidade e agressões imperialistas na região.",
+    "vitima": "Nação iraniana.",
+    "culpado": "Estados Unidos e Israel.",
+    "solucao": "Defesa nacional e solidariedade internacional contra os ataques.",
+    "motor_moral": "Ordem_autoridade"
+   },
+   "teste_inversao": "A estrutura de dar voz oficial às partes envolvidas em conflito armado é simétrica.",
+   "atores": [
+    {
+     "nome": "Governo do Irã",
+     "campo": "esquerda"
+    },
+    {
+     "nome": "Estados Unidos e Israel",
+     "campo": "direita"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério das Relações Exteriores do Irã",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 293,
+     "ultima": false
+    },
+    {
+     "rotulo": "Forças de Defesa de Israel",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 34,
+     "ultima": false
+    },
+    {
+     "rotulo": "Comando Central dos EUA (CENTCOM)",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 5,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 293,
+    "direita": 39
+   },
+   "falas": 13,
+   "evidencias": [],
+   "descartadas": 1
+  },
+  {
+   "id": "a4adcc85d71b",
+   "url": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml",
+   "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
+   "veiculo": "Valor Econômico",
+   "editoria": "Mercados & Finanças",
+   "secao": "mercados",
+   "materia": "lcis-e-lcas-perdem-isencao-total-e-passam-a-paga",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "economico"
+    ],
+    "justificativa": "Trata de pacote de arrecadação fiscal e taxação de investimentos pelo governo federal."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 95,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "sim",
+     "incerteza_declarada": "nao_se_aplica",
+     "autoria_data": "nao"
+    }
+   },
+   "palavras": 541,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {},
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Necessidade de melhorar contas públicas e aumentar arrecadação do governo.",
+    "causa": "Déficit fiscal e isenções anteriores.",
+    "vitima": "Investidores que perdem isenção de imposto.",
+    "culpado": "Governo federal.",
+    "solucao": "Cobrança de Imposto de Renda sobre LCIs, LCAs e outros papéis.",
+    "motor_moral": "Cuidado_igualdade"
+   },
+   "teste_inversao": "A reportagem apresenta dados técnicos e simulações financeiras sem viés partidário evidente.",
+   "atores": [
+    {
+     "nome": "Governo de Luiz Inácio Lula da Silva",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Carlos Castro",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 0,
+   "evidencias": [],
+   "descartadas": 0
+  },
+  {
+   "id": "2154f788a51a",
+   "url": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
+   "titulo": "Ataques de Israel matam 20 pessoas em Gaza no primeiro dia do ano, diz Hamas",
+   "veiculo": "Folha de S.Paulo",
+   "editoria": "Geopolítica & Mundo",
+   "secao": "mundo",
+   "materia": "ataques-de-israel-em-gaza-matam-ate-20-palestino",
+   "origem": "materia",
+   "data_publicacao": "2027-01-01",
+   "analisado_em": "2027-01-02",
+   "versao_calculo": "1.1.0",
+   "selo": null,
+   "genero": "noticia",
+   "triagem": {
+    "relevancia_politica": "alta",
+    "eixos": [
+     "seguranca",
+     "instituicoes"
+    ],
+    "justificativa": "Cobertura de operações militares em Gaza, troca de governo em Israel e impacto humanitário."
+   },
+   "estado": "ok",
+   "T": 0,
+   "rotulo": "Equilibrado",
+   "confianca": "alta",
+   "motivos_confianca": [
+    "11 critérios avaliados"
+   ],
+   "resumo": "Equilibrado (confiança alta): sinais fracos ou ausentes nos 11 critérios avaliados.",
+   "motivo_estado": null,
+   "qualidade_apuracao": {
+    "Q": 90,
+    "rotulo": "Boa",
+    "itens": {
+     "titulo_sustentado": "sim",
+     "contraponto": "sim",
+     "fontes_identificadas": "sim",
+     "opiniao_separada": "sim",
+     "numeros_contextualizados": "sim",
+     "documento_primario": "nao",
+     "incerteza_declarada": "sim",
+     "autoria_data": "sim"
+    }
+   },
+   "palavras": 963,
+   "cortado": false,
+   "decomposicao": {
+    "premissas": 0.0,
+    "atores": 0,
+    "divergente": false
+   },
+   "por_eixo": {},
+   "criterios": {
+    "FONTES": 0.0
+   },
+   "aplicaveis": 11,
+   "enquadramento": {
+    "problema": "Mortes de civis e continuidade de operações militares em Gaza sob o novo governo israelense.",
+    "causa": "Conflito armado prolongado e intransigência mútua.",
+    "vitima": "População civil palestina.",
+    "culpado": "Governo e exército de Israel / Hamas.",
+    "solucao": "Desarmamento e acordos de paz supervisionados internacionalmente.",
+    "motor_moral": "Cuidado_igualdade"
+   },
+   "teste_inversao": "A estrutura de guerra e relatos de vítimas civis mantém o padrão neutro de cobertura de conflitos internacionais.",
+   "atores": [
+    {
+     "nome": "Gadi Eisenkot",
+     "campo": "direita"
+    },
+    {
+     "nome": "Hamas",
+     "campo": "esquerda"
+    }
+   ],
+   "fontes": [
+    {
+     "rotulo": "Ministério da Saúde palestino",
+     "campo": "esquerda",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Exército de Israel",
+     "campo": "direita",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 0,
+     "ultima": false
+    },
+    {
+     "rotulo": "Reham Owda",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 31,
+     "ultima": false
+    },
+    {
+     "rotulo": "Jalal al-Khalili",
+     "campo": "indefinido",
+     "anonima": false,
+     "vinculo": true,
+     "palavras": 21,
+     "ultima": true
+    }
+   ],
+   "saldo_fontes": {
+    "esquerda": 0,
+    "direita": 0
+   },
+   "falas": 2,
+   "evidencias": [
+    {
+     "id": "E1",
+     "criterio": "FONTES",
+     "citacao": "Israel afirma que suas forças atacam apenas alvos militares e procuram evitar vítimas civis. O Hamas e o Jihad Islâmico nem sempre divulgam o número de mortos entre seus integrantes.",
+     "paragrafo": "P7",
+     "direcao": "equilibrio",
+     "contribuicao": 0.0,
+     "explicacao": "O texto apresenta a versão de Israel e aponta as limitações de dados das fontes palestinas.",
+     "intensidade": 1,
+     "certeza": 0.9,
+     "eixo": "seguranca"
+    }
+   ],
+   "descartadas": 0
+  }
+ ],
+ "execucoes": [
+  {
+   "gerado_em": "2027-01-02T10:26:19+00:00",
+   "provedor": "gemini → gemini_lite → sensenova",
+   "modelo": "gemini-flash-latest + gemini-flash-lite-latest + sensenova-6.8-flash-lite",
+   "candidatos": 120,
+   "textos_curtos": 33,
+   "falhas": 5,
+   "chamadas": 12,
+   "tokens": {
+    "entrada": 83059,
+    "saida": 55444
+   },
+   "analises": [
+    "52579ae9c4e0",
+    "da630e4b2612",
+    "82cd8a235758",
+    "bbc3acfa7cf7",
+    "39e682a39722",
+    "e93d9aeb7dda",
+    "3a6bdbc94373",
+    "51b487c67551",
+    "ae7e5e6a7981",
+    "f6a59d8c79d4",
+    "6c1f505d4619",
+    "da147425a0da",
+    "509ae9ac6c6b",
+    "53803c0348a2",
+    "2e16ca6c721a",
+    "472e9e03925a",
+    "c7279f1d2edf",
+    "98b222c14721",
+    "f9c637510ee6",
+    "2e305513b138",
+    "f582af280eed",
+    "203cbfb28393",
+    "2e7525d85e5a",
+    "92671c785179",
+    "54eb77d5db39",
+    "7b4fe62664f5",
+    "6f93a5f352ae",
+    "bd31fee0e7a1",
+    "3a6eedf7fef3",
+    "67487c5d4e6b",
+    "de2b3561878c",
+    "2535a76f4089",
+    "c642159e4f3a",
+    "df98f4364ee8",
+    "aad717cb5cbc",
+    "355ea27d92eb",
+    "c71aca3d08fd",
+    "dc0b54496c91",
+    "ea617b850db2",
+    "7e941d4c0229",
+    "4821a51875db",
+    "e2fa76da29aa",
+    "0a2ff89fa0e7",
+    "10bc91c25fc7",
+    "abe357deaa0b",
+    "ffa5ea4bddaa",
+    "7662ebd4708e",
+    "83b257a150c4",
+    "18fe525cd68f",
+    "9f50c30b906f",
+    "02bc14992479",
+    "b25bebad9b04",
+    "c939b6501ab1",
+    "a4adcc85d71b",
+    "2154f788a51a"
+   ]
+  }
+ ]
+}
